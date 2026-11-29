@@ -44,3 +44,10 @@ python3 edit/audio.py out/mix.wav
 RENDER_CRF=20 python3 edit/render.py out/video_noaudio.txt --workers 4 --seg 90
 PY=python3 bash tools/terminar_ls.sh PID_RENDER Locomotora_Lake_Stevens 31976 154.4 159.2
 ```
+
+## Entrega (29 de noviembre de 2026)
+
+- 4 partes en máxima calidad (CRF 20): 316,6 · 314,5 · 317,5 · 312,8 MiB, 31 976 fotogramas, voz a −14,0 LUFS.
+- Archivo único optimizado (H.264 High, 2 pasadas a 2400 kb/s): 331 MiB, 1065,9 s; PSNR frente a las partes, por
+  número de fotograma, entre 32 y 43 dB.
+- Miniaturas, descripción y créditos completos enviados a Ali.
