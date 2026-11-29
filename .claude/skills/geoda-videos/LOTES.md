@@ -70,7 +70,7 @@ En los próximos ángulos: si hay pocos BOFU, agregar BOFU extra igual (guiones 
 ## Lote 5
 | # | Video | Formato | Duración | CTA | Nota |
 |---|---|---|---|---|---|
-| ✓ | GEO-MOFU-A3-05 (hecho) | Faceless / motion graphics | 33-40 s | Envío a toda Colombia | Faceless/motion: gráficos sobre fotos reales (ref. `pipeline/motion_v3.py`). |
+| ✓ | GEO-MOFU-A3-05 (hecho, v2 en 3D) | Faceless / motion graphics | 33-40 s | Envío a toda Colombia | Faceless/motion: gráficos sobre fotos reales (ref. `pipeline/motion_v3.py`). |
 | 2 | GEO-MOFU-A3-06 | Founder | 36 s | Se agota rápido | Founder: el brief dice que NO se inventa. Pedir a Camilo el video real del fundador o su autorización para clonar avatar y voz; sin eso, dejarlo pendiente. |
 | 3 | GEO-BOFU-A3-07 | UGC con avatar IA | 21 s | Se agota rápido | UGC: voz en off storytime, la avatar no mueve los labios (ref. `pipeline/build_a101_v2.py`). |
 | 4 | GEO-TOFU-A4-01 | Duración / báscula | 27 s | 1 piedra te dura 1 año (ahorro) | Duración/báscula: producto real en la báscula (foto real animada). |

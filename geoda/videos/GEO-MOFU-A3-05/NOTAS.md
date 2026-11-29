@@ -32,3 +32,5 @@ Montaje: `python3 build.py` (renderiza las escenas con mg305.py si faltan).
 - Cierre K6 en 3D: mapa de Colombia en relieve con pines que caen en 13 ciudades, camión que recorre la ruta y GEODA real al frente.
   Cierre K2 sin cambios (GEODA real con moño junto al árbol). Plano real en la mano sin cambios.
 - Cámara siempre en movimiento (entrada rápida, órbita, acercamiento, sacudón en los impactos); la acción va de ~600 px hacia abajo.
+- Render: `cd <trabajo>/m3d && cp <repo>/geoda/videos/GEO-MOFU-A3-05/jobs.txt . && while read s d; do echo "{\"mod\":\"a305\",\"scene\":\"$s\",\"dur\":$d}" > jobs/$s.json; done < jobs.txt && ./runjobs.sh <trabajo>/a305/tmp3d`
+  (~12 min las 15 escenas, 3 en paralelo), luego `python3 build.py`. 4 versiones de 32,9 a 39,6 s; movimiento medio 12-14 (v1: 9); -14 LUFS.

@@ -64,13 +64,13 @@ function snowFX(scene, n = 120, seed = 5) {
   const r = seeded(seed), P = []; for (let i = 0; i < n; i++) P.push([(r() - 0.5) * 7, r() * 9, -3 + r() * 5, 0.4 + r() * 0.7, r() * 6]);
   return t => { P.forEach(([x, y, z, v, ph], i) => setInst(m, i, x + 0.2 * Math.sin(t + ph), ((y - t * v) % 9 + 9) % 9 - 0.5, z, 1)); m.instanceMatrix.needsUpdate = true; };
 }
-function mistFX(scene, n = 90, color = 0xd5e6f7, opacity = 0.35, seed = 9, sp0 = 2.5, spr = 2.5) {
+function mistFX(scene, n = 90, color = 0xd5e6f7, opacity = 0.35, seed = 9, sp0 = 2.5, spr = 2.5, sz = 2.4) {
   const m = inst(n, new THREE.SphereGeometry(0.16, 12, 10), new THREE.MeshStandardMaterial({ color, transparent: true, opacity, roughness: 1, depthWrite: false })); scene.add(m);
   const r = seeded(seed), P = []; for (let i = 0; i < n; i++) P.push([r(), (r() - 0.5) * 0.7, (r() - 0.5) * 0.7, sp0 + r() * spr]);
   return (t, t0, origin, dir) => {
     P.forEach(([ph, a, b, sp], i) => {
       const u = t < t0 ? -1 : ((t - t0) * 0.9 + ph) % 1; if (u < 0) { setInst(m, i, 0, -50, 0, 0); return; }
-      const d = u * sp; setInst(m, i, origin.x + dir.x * d + a * d * 0.6, origin.y + dir.y * d + b * d * 0.6 + 0.3 * u, origin.z + dir.z * d + a * d * 0.3, 0.4 + 2.4 * u);
+      const d = u * sp; setInst(m, i, origin.x + dir.x * d + a * d * 0.6, origin.y + dir.y * d + b * d * 0.6 + 0.3 * u, origin.z + dir.z * d + a * d * 0.3, 0.4 + sz * u);
     }); m.instanceMatrix.needsUpdate = true;
   };
 }
@@ -192,7 +192,7 @@ async function rowScene(ctx, d, row, intro) {
   }
   if (row === 3) {   // aparece un spray que rocía (izq.) / una gota cae sobre la piedra (der.)
     const can = L.makeCan(1.6, 0x8fb3d6); can.position.set(XL - 0.75, 0.56, 0.6); can.rotation.z = -0.25; scene.add(can);
-    const mist = mistFX(scene, 70, 0x8fc0ea, 0.42, 9, 1.0, 1.5);
+    const mist = mistFX(scene, 55, 0x8fc0ea, 0.42, 9, 0.7, 0.7, 1.5);
     const dr = L.drop3D(0.22); scene.add(dr); const rg = ring(scene, 0x8cc6ee);
     extra = t => { const u = back((t - tL + 0.25) / 0.35); can.visible = t > tL - 0.25; can.scale.setScalar(Math.max(1e-3, u));
       mist(t, tL, new THREE.Vector3(XL - 0.55, 2.15, 0.6), new THREE.Vector3(1, 0.12, 0.35).normalize());
@@ -222,7 +222,7 @@ async function rowScene(ctx, d, row, intro) {
 export const S = {
   async ha(ctx, d) {   // la piedra real y un frasco chocan en el centro: destello, onda y 'VS' que cae
     const { scene } = ctx; const geo = await L.makeGeoda(2.6); const bot = L.makeRollon(2.4); scene.add(geo, bot);
-    const vs = L.text3D('VS', 0.95, C.yel, null, C.navy); scene.add(vs); const rg = ring(scene); const fx = burstFX(scene); const fl = flash(ctx);
+    const vs = L.text3D('VS', 0.8, C.yel, null, C.navy); scene.add(vs); const rg = ring(scene); const fx = burstFX(scene); const fl = flash(ctx);
     const upd = L.floaters(scene, 22, 2); const rig = camRig(ctx); const hit = 0.42;
     return t => {
       const u = easeOut(t / hit);
@@ -232,18 +232,18 @@ export const S = {
       geo.rotation.z = t > hit ? -0.12 * Math.exp(-(t - hit) * 5) * Math.sin((t - hit) * 20) : 0; bot.rotation.z = t > hit ? 0.25 * Math.exp(-(t - hit) * 4) * Math.sin((t - hit) * 18) : -0.05;
       const w = t - hit; fl(w > 0 && w < 0.25 ? 0.85 * (1 - w / 0.25) : 0);
       rg.visible = w > 0 && w < 0.6; rg.position.set(-0.1, 1.4, 0.4); rg.scale.setScalar(0.2 + 1.9 * easeOut(w / 0.6)); rg.material.opacity = 1 - clamp(w / 0.6);
-      vs.visible = w > 0.05; vs.position.set(-0.1, 3.25 + 3 * (1 - back((w - 0.05) / 0.4)), 0.9); vs.rotation.set(0.15 * Math.sin(t * 3), 0.35 * Math.sin(t * 2.2), -0.08);
+      vs.visible = w > 0.05; vs.position.set(-0.1, 3.02 + 3 * (1 - back((w - 0.05) / 0.4)), 0.9); vs.rotation.set(0.15 * Math.sin(t * 3), 0.35 * Math.sin(t * 2.2), -0.08);
       fx(t, hit, -0.1, 1.5, 0.6); upd(t);
       rig(t, { orb0: 0, inT: 0.01, orb: 0.14, orbF: 0.9, drift: 0.04, push: 0.35, shake: [hit, 0.25], ty: 2.3, tx: -0.1 });
     };
   },
   async hb(ctx, d) {   // lupa gigante sobre la etiqueta genérica 'ALUMBRE' + señal de alerta
-    const { scene } = ctx; const bot = L.makeRollon(3.6); bot.position.set(-0.2, 0, 0); scene.add(bot);
+    const { scene } = ctx; const bot = L.makeRollon(3.4); bot.position.set(-0.2, -0.1, 0); scene.add(bot);
     const mg = magnifier(0.62); scene.add(mg); const ws = warnSign(0.62); scene.add(ws); const upd = L.floaters(scene, 20, 4); const rig = camRig(ctx);
     return t => {
       const u = easeOut(t / 0.75); mg.position.set(2.6 - 2.85 * u + 0.12 * Math.sin(t * 2.4), 1.08 + 0.1 * Math.sin(t * 1.9), 1.3); mg.rotation.set(0.15 * Math.sin(t * 1.5), -0.25 + 0.2 * Math.sin(t), 0);
       bot.rotation.y = 0.15 * Math.sin(t * 1.4); popIn(ws, t, 0.85, 0.35, 0.62); ws.position.set(1.0, 2.95 + 0.06 * Math.sin(t * 5), 0.8); ws.rotation.z = t > 0.85 ? 0.2 * Math.sin((t - 0.85) * 16) * Math.exp(-(t - 0.85) * 2) : 0; ws.rotation.y = 0.3 * Math.sin(t * 2);
-      upd(t); rig(t, { orb0: 0.35, orb: 0.08, drift: -0.05, push: 0.8, ty: 2.15, tx: 0 });
+      upd(t); rig(t, { orb0: 0.35, orb: 0.08, drift: -0.05, push: 0.45, ty: 2.15, tx: 0 });
     };
   },
   async hc(ctx, d) {   // regalo que cae, tiembla, se abre la tapa y salta un '?' (Navidad)
@@ -251,11 +251,11 @@ export const S = {
     const gf = gift(1.15); scene.add(gf); const q = L.text3D('?', 1.4, C.yel, null, C.navy); scene.add(q); const sn = snowFX(scene); const fx = burstFX(scene, 36, 8, [C.yel, 0xffffff, 0xd42a35]);
     const rig = camRig(ctx); const op = 0.85;
     return t => {
-      const fall = clamp(t / 0.35); gf.position.set(-0.1, 3.5 * (1 - fall * fall), 0); gf.rotation.y = 0.4 + 0.3 * Math.sin(t * 1.2);
+      const fall = clamp(t / 0.35); gf.position.set(-0.1, 1.2 * (1 - fall * fall), 0); gf.rotation.y = 0.4 + 0.3 * Math.sin(t * 1.2);
       const sq = t > 0.35 && t < 0.6 ? 1 - 0.12 * Math.sin((t - 0.35) / 0.25 * Math.PI) : 1; gf.scale.set(1.15 / Math.sqrt(sq), 1.15 * sq, 1.15 / Math.sqrt(sq));
       gf.rotation.z = t > 0.5 && t < op ? 0.08 * Math.sin(t * 50) : 0;
       const lu = clamp((t - op) / 0.5); const lid = gf.userData.lid; lid.position.set(-1.4 * easeOut(lu), 1.36 + 2.2 * easeOut(lu) - 2.5 * lu * lu * 0.4, 0.3 * lu); lid.rotation.set(0, 0, 1.8 * easeOut(lu));
-      q.visible = t > op + 0.05; const qu = back((t - op - 0.05) / 0.45); q.position.set(-0.1, 1.9 + 1.35 * qu, 0.4); q.scale.setScalar(Math.max(1e-3, qu)); q.rotation.y = 0.6 * Math.sin(t * 2.5); q.rotation.z = 0.15 * Math.sin(t * 3);
+      q.visible = t > op + 0.05; const qu = back((t - op - 0.05) / 0.45); q.position.set(-0.1, 1.9 + 1.1 * qu, 0.4); q.scale.setScalar(Math.max(1e-3, qu)); q.rotation.y = 0.6 * Math.sin(t * 2.5); q.rotation.z = 0.15 * Math.sin(t * 3);
       fx(t, op + 0.05, -0.1, 1.9, 0.2); sn(t);
       rig(t, { orb0: -0.3, orb: 0.1, drift: 0.05, push: 0.4, ty: 2.4, tx: -0.1, shake: [0.35, 0.12] });
     };
@@ -265,7 +265,7 @@ export const S = {
     const mist = mistFX(scene, 110, 0x8fc0ea, 0.42); const q = L.text3D('?', 1.1, C.yel, null, C.navy); scene.add(q); const upd = L.floaters(scene, 18, 6); const rig = camRig(ctx);
     return t => {
       can.rotation.y = 0.4 * Math.sin(t * 1.2); const tip = new THREE.Vector3(-1.0 + Math.sin(0.22) * 3.0 * 0.95, 3.0 * 0.95 * Math.cos(0.22), 0.1);
-      mist(t, 0.1, tip, new THREE.Vector3(0.9, 0.25, 0.25).normalize());
+      mist(t, 0.1, tip, new THREE.Vector3(0.9, 0.1, 0.3).normalize());
       q.visible = t > 0.9; const qu = back((t - 0.9) / 0.4); q.position.set(1.05, 1.3 + 0.12 * Math.sin(t * 3), 0.6); q.scale.setScalar(Math.max(1e-3, qu)); q.rotation.y = 0.5 * Math.sin(t * 2); q.rotation.z = -0.15;
       upd(t); rig(t, { orb0: -0.3, orb: 0.1, drift: 0.06, push: 0.5, ty: 2.2, tx: -0.1 });
     };
