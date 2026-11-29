@@ -172,6 +172,8 @@ El montador (`pipeline/builder.py`) ya trae estas reglas por defecto.
     Siempre: cámara en movimiento (entrada rápida, órbita, acercamiento, sacudón en los impactos), objetos que caen/rebotan/
     giran, luces y sombras, texto 3D con relieve, partículas (cristales, confeti, nieve), íconos 3D (✓, X, gota, candado,
     nube) y un detalle sorpresa por plano. La acción va de ~600 px hacia abajo para dejar arriba el título y el subtítulo.
+50. **En los videos POV nunca se dice la palabra "POV"** (Camilo, 29-nov). La voz arranca directo con la frase ("Por fin tienes…",
+    "Abriste el bolso…"); "POV:" va solo en el texto en pantalla del hook.
 
 ## Entrega
 34. Carpeta `GEODA_60/TOFU|MOFU|BOFU/A1…` con las versiones vigentes, `CTA_alternos/` para los re-exports de CTA y un

@@ -34,7 +34,7 @@ Los personajes pueden cambiar entre videos; dentro de un video cada personaje co
 | Celular (Pixar, solo ojos) | Fenrir (gemini-3.8-flash-tts) | tose entre nubes de perfume, indignado y cómico | A3-04 |
 | Isabela, UGC mamá (M, ~30, Bogotá) · ref. `personajes/isabela/isabela_ref.png` | Sulafat (gemini-3.8-flash-tts) | storytime cómplice y orgullosa; consejo urgente de amiga al final | A3-07 |
 | Narrador motion 3D (H) | Algieba (gemini-3.8-flash-tts) | directo, con punch y humor | A3-09 |
-| Voz POV (M, ~27) | Vindemiatrix (gemini-3.8-flash-tts) | POV de TikTok, íntima y con humor; perfil sin frases entre comillas (si no, las lee) | A3-10 |
+| Voz POV (M, ~27) | Vindemiatrix (gemini-3.8-flash-tts) | POV de TikTok, íntima y con humor; perfil sin frases entre comillas (si no, las lee); nunca decir "POV" (regla 50) | A3-10 |
 
 Cada lote tiene dos voces sugeridas en LOTES.md (una M y una H).
 Agregar aquí cada personaje nuevo (y su voz) al crearlo, para que otros videos lo repitan igual.

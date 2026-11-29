@@ -6,7 +6,7 @@ AQUI = os.path.dirname(os.path.abspath(__file__))
 spec = importlib.util.spec_from_file_location('b106', f'{AQUI}/build_a106.py'); m = importlib.util.module_from_spec(spec)
 args = sys.argv[1:]; sys.argv = ['x']; spec.loader.exec_module(m)
 B, k2 = m.B, m.k2
-k2['version'] = 2
+k2['version'] = 3   # v3: sin decir 'POV' en la voz
 def vd(key): return B.dur_of(f'{m.VO}/{key}_t.wav') + 0.12
 k2['hooks']['HC'] = dict(vo='HC', dur=vd('HC'), subs=False, text=('POV: te abrazan', 'y no pegas los brazos 🙌'),
                          line='POV: te abrazan... y ya no tienes que pegar los brazos.', hook_slots=[1090, 1060])

@@ -20,7 +20,7 @@ def vd(k, extra=0.0):
     return round(B.dur_of(f'{VO}/{k}_t.wav') + 0.12 + extra, 2)
 
 base = dict(
-    id='GEO_BOFU_A3_10', fmt='POV', version=1, tmp=TMP, out_dir=OUT, vo_dir=VO,
+    id='GEO_BOFU_A3_10', fmt='POV', version=2, tmp=TMP, out_dir=OUT, vo_dir=VO,
     min_face=50, ai_label=False, hook_text_until=3.0, music=f'{AU}/music_805.mp3', music_vol=0.09,
     hooks={
         'HA': dict(vo='HA', dur=vd('HA'), subs=False, text=('POV: por fin tienes una', 'piedra de alumbre de verdad'),

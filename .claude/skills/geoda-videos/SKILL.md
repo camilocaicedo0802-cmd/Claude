@@ -46,6 +46,7 @@ Habla siempre en español, con frases simples. Al final de **cada respuesta** ma
 - **Nada de escenas estáticas**: TODOS los planos se mueven (personas, fondos y producto). Nunca una foto fija con zoom.
   **Motion graphics = 3D** (regla 49): Three.js en local con `pipeline/m3d/` (ej. `geoda/videos/GEO-MOFU-A3-05/`), GEODA 3D con la
   etiqueta real, cámara siempre en movimiento, rebotes, partículas, texto 3D; nada de gráficos planos.
+- **POV: la voz nunca dice "POV"** (regla 50); "POV:" solo en el texto en pantalla.
   Producto real: foto real animada (`pipeline/motion_v3.py`: giro, destellos, brillo) o fondo en video + producto real
   compuesto cuadro a cuadro (`tools/endcard_anim.py fondo.mp4 salida.mp4 dur alto base [x1,x2] [tubo]`). Cierre listo:
   `geoda/kit/producto/endcard_bano_anim.mp4` (10 s, producto en caja 259,960,801,1600).

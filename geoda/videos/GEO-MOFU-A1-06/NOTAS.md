@@ -49,3 +49,8 @@
 ## Pantalla completa (Camilo: nada de fondo borroso) · HA v9, HC v2, HD v2
 - HA: texto del hook arriba (sobre la piedra) y subtítulos a la izquierda sobre el cajón (sub_cx 215, escala 0,8).
 - HC: texto sobre los brazos del abrazo (debajo de las caras). HD: texto angosto arriba a la izquierda (hook_cx 360).
+
+## v10 (hook A) y v3 (hooks C y D) — 29-nov
+- Camilo: en los videos POV nunca se dice la palabra "POV" (regla 50). Se cortó "Pob" del inicio de HA, HC y HD (misma toma);
+  el texto en pantalla sigue diciendo "POV: …". HA dura ahora 2,25 s y se repartieron 0,9 s en los planos con acción y el cierre
+  para seguir en 30,2 s (MOFU). HB no cambia (no decía POV).

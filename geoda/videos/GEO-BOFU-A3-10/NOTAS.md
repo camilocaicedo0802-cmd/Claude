@@ -10,3 +10,7 @@
 - 4 versiones (18,9 / 19,4 / 19,1 / 18,7 s): HA (K5) GEODA en la mano · HB (K5) bolso regado · HC (K2, hook nuevo) regalos bajo
   el árbol · HD (K2, hook nuevo) te llegó el pedido y lo pagaste al recibirlo.
 - QA: movimiento ≥ 3; textos fuera del producto; -14 LUFS. Costo: 3 imágenes + 3 clips Kling = US$1,21.
+
+## v2 — 29-nov
+- Camilo: en los videos POV nunca se dice la palabra "POV" (regla 50). Se cortó "Pob" del inicio de los 4 hooks (misma toma);
+  el texto en pantalla sigue con "POV: …". Duraciones 18,0-19,0 s.
