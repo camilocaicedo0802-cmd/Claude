@@ -1,0 +1,184 @@
+{
+ "i7_ref": {
+  "endpoint": "marketing-studio/image",
+  "request_id": "01a22589-92d5-7c6c-9385-4e2d7ab37301",
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a22589-92d5-7c6c-9385-4e2d7ab37301/c5020a42-af1a-4c06-ab3e-4e84ecb54674.png"
+  ],
+  "body": {
+   "resolution": "1k",
+   "aspect_ratio": "9:16",
+   "quality": "medium",
+   "enhance_prompt": false,
+   "prompt": "Realistic smartphone UGC photo, vertical 9:16, soft window light. ISABELA: a 30-year-old Colombian woman, light-tan skin, shoulder-length wavy dark-brown hair with soft caramel highlights, warm brown eyes, natural makeup, small gold hoop earrings, wearing a mustard-yellow knit sweater. She stands in her cozy modern Bogotá apartment living room with plants and a window, friendly relaxed smile with lips closed, looking at the camera, upper body. Natural skin texture, not a model. No text, no logos."
+  }
+ },
+ "i7_recibo": {
+  "endpoint": "marketing-studio/image",
+  "request_id": "01a2258a-6bcc-7d41-86d9-25c687fb2f90",
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a2258a-6bcc-7d41-86d9-25c687fb2f90/3085ad6d-608f-41db-b917-d6d02022c325.png"
+  ],
+  "body": {
+   "resolution": "1k",
+   "aspect_ratio": "9:16",
+   "quality": "medium",
+   "enhance_prompt": false,
+   "prompt": "Realistic smartphone UGC video still, vertical 9:16, soft natural window light, same woman as the reference image (ISABELA: 30-year-old Colombian woman, shoulder-length wavy dark-brown hair with caramel highlights, small gold hoop earrings, mustard-yellow knit sweater). Her mouth is CLOSED. FRAMING: the top 30% of the frame is plain wall or ceiling (space for text); her head is in the middle of the frame. In her bright kitchen she holds up a very long paper store receipt that unrolls down to the floor, about to tear it in half with both hands, playful confident smirk with lips closed. No text readable on the receipt, no logos.",
+   "image_urls": [
+    "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a22589-92d5-7c6c-9385-4e2d7ab37301/c5020a42-af1a-4c06-ab3e-4e84ecb54674.png"
+   ]
+  }
+ },
+ "i7_puerta": {
+  "endpoint": "marketing-studio/image",
+  "request_id": "01a2258a-6d1e-730e-a836-ca48806a48b8",
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a2258a-6d1e-730e-a836-ca48806a48b8/0d4dce92-017e-4401-a832-9596a3544dbe.png"
+  ],
+  "body": {
+   "resolution": "1k",
+   "aspect_ratio": "9:16",
+   "quality": "medium",
+   "enhance_prompt": false,
+   "prompt": "Realistic smartphone UGC video still, vertical 9:16, soft natural window light, same woman as the reference image (ISABELA: 30-year-old Colombian woman, shoulder-length wavy dark-brown hair with caramel highlights, small gold hoop earrings, mustard-yellow knit sweater). Her mouth is CLOSED. FRAMING: the top 30% of the frame is plain wall or ceiling (space for text); her head is in the middle of the frame. At the open door of her apartment she receives a plain brown cardboard box with no logos from a delivery man in a helmet whose face is not visible (only his arms and shoulder), she smiles happily with lips closed. No text, no logos.",
+   "image_urls": [
+    "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a22589-92d5-7c6c-9385-4e2d7ab37301/c5020a42-af1a-4c06-ab3e-4e84ecb54674.png"
+   ]
+  }
+ },
+ "i7_reciclaje": {
+  "endpoint": "marketing-studio/image",
+  "request_id": "01a2258a-6e65-7338-a7e5-8b763db6df73",
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a2258a-6e65-7338-a7e5-8b763db6df73/3b2c5994-4643-49b8-a6c1-eacfe51da8bf.png"
+  ],
+  "body": {
+   "resolution": "1k",
+   "aspect_ratio": "9:16",
+   "quality": "medium",
+   "enhance_prompt": false,
+   "prompt": "Realistic smartphone UGC video still, vertical 9:16, soft natural window light, same woman as the reference image (ISABELA: 30-year-old Colombian woman, shoulder-length wavy dark-brown hair with caramel highlights, small gold hoop earrings, mustard-yellow knit sweater). Her mouth is CLOSED. FRAMING: the top 30% of the frame is plain wall or ceiling (space for text); her head is in the middle of the frame. In her kitchen she tosses an empty plain white plastic deodorant bottle with NO label, no brand and no text into a blue recycling bin, satisfied smile with lips closed. No text, no logos.",
+   "image_urls": [
+    "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a22589-92d5-7c6c-9385-4e2d7ab37301/c5020a42-af1a-4c06-ab3e-4e84ecb54674.png"
+   ]
+  }
+ },
+ "i7_regalos": {
+  "endpoint": "marketing-studio/image",
+  "request_id": "01a2258a-6f95-7b4c-a930-cfd11ee97d30",
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a2258a-6f95-7b4c-a930-cfd11ee97d30/fbc43b6e-4443-447f-bfca-61d9857b2302.png"
+  ],
+  "body": {
+   "resolution": "1k",
+   "aspect_ratio": "9:16",
+   "quality": "medium",
+   "enhance_prompt": false,
+   "prompt": "Realistic smartphone UGC video still, vertical 9:16, soft natural window light, same woman as the reference image (ISABELA: 30-year-old Colombian woman, shoulder-length wavy dark-brown hair with caramel highlights, small gold hoop earrings, mustard-yellow knit sweater). Her mouth is CLOSED. FRAMING: the top 30% of the frame is plain wall or ceiling (space for text); her head is in the middle of the frame. In her cozy living room next to a decorated Christmas tree with warm lights, she sits on the floor wrapping a small gift box in red paper with a gold ribbon, smiling at the camera with lips closed. Other small wrapped gifts around. No text, no logos.",
+   "image_urls": [
+    "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a22589-92d5-7c6c-9385-4e2d7ab37301/c5020a42-af1a-4c06-ab3e-4e84ecb54674.png"
+   ]
+  }
+ },
+ "k_i7_recibo": {
+  "endpoint": "kling-video/v3.0/std/image-to-video",
+  "request_id": "01a2258b-1791-791d-93c6-6a8277ea763d",
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a2258b-1791-791d-93c6-6a8277ea763d/6526b691-10f1-4e7b-a2c2-1abd1f09c107.mp4"
+  ],
+  "body": {
+   "prompt": "She tears the long receipt in half with a quick satisfied motion and tosses the pieces aside, then smiles at the camera and shrugs. She keeps her mouth closed the whole time and does not talk. Realistic handheld smartphone UGC video, natural motion.",
+   "image_url": "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a2258a-6bcc-7d41-86d9-25c687fb2f90/3085ad6d-608f-41db-b917-d6d02022c325.png",
+   "duration": 5,
+   "sound": "off",
+   "cfg_scale": 0.5
+  }
+ },
+ "k_i7_puerta": {
+  "endpoint": "kling-video/v3.0/std/image-to-video",
+  "request_id": "01a2258b-18da-7ac7-b1a5-d0aad5a48830",
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a2258b-18da-7ac7-b1a5-d0aad5a48830/839c9577-06a5-4cab-b4d7-c9a9f40a5b17.mp4"
+  ],
+  "body": {
+   "prompt": "She takes the cardboard box from the delivery man's hands, holds it up happily and nods with a closed-mouth smile, the delivery man's arm leaves the frame. She keeps her mouth closed the whole time and does not talk. Realistic handheld smartphone UGC video, natural motion.",
+   "image_url": "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a2258a-6d1e-730e-a836-ca48806a48b8/0d4dce92-017e-4401-a832-9596a3544dbe.png",
+   "duration": 5,
+   "sound": "off",
+   "cfg_scale": 0.5
+  }
+ },
+ "k_i7_reciclaje": {
+  "endpoint": "kling-video/v3.0/std/image-to-video",
+  "request_id": "01a2258b-1a19-7385-a974-1eaa1fc2fbce",
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a2258b-1a19-7385-a974-1eaa1fc2fbce/71f1dc5c-5d71-41b2-aa28-fad8d8fc2e61.mp4"
+  ],
+  "body": {
+   "prompt": "She drops the empty plain white bottle into the blue recycling bin, it falls inside, she dusts off her hands and smiles proudly at the camera. She keeps her mouth closed the whole time and does not talk. Realistic handheld smartphone UGC video, natural motion.",
+   "image_url": "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a2258a-6e65-7338-a7e5-8b763db6df73/3b2c5994-4643-49b8-a6c1-eacfe51da8bf.png",
+   "duration": 5,
+   "sound": "off",
+   "cfg_scale": 0.5
+  }
+ },
+ "k_i7_regalos": {
+  "endpoint": "kling-video/v3.0/std/image-to-video",
+  "request_id": "01a2258b-1b4a-733b-b9a3-fca2b6192306",
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a2258b-1b4a-733b-b9a3-fca2b6192306/99c2e199-575b-4606-bd6a-5d2f85710c04.mp4"
+  ],
+  "body": {
+   "prompt": "She ties the gold ribbon on the red gift box, holds it up next to the Christmas tree and smiles warmly at the camera; the tree lights twinkle. She keeps her mouth closed the whole time and does not talk. Realistic handheld smartphone UGC video, natural motion.",
+   "image_url": "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a2258a-6f95-7b4c-a930-cfd11ee97d30/fbc43b6e-4443-447f-bfca-61d9857b2302.png",
+   "duration": 5,
+   "sound": "off",
+   "cfg_scale": 0.5
+  }
+ },
+ "k_i7_recibo2": {
+  "endpoint": "kling-video/v3.0/std/image-to-video",
+  "request_id": "01a22591-37bf-7ece-93f9-813180f49362",
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a22591-37bf-7ece-93f9-813180f49362/05af7bfc-dc57-4bf4-ab49-23c01c32e5fe.mp4"
+  ],
+  "body": {
+   "prompt": "She quickly tears the long receipt in half and drops the pieces, then raises her eyebrows proudly at the camera. IMPORTANT: her lips stay pressed together the whole time, a gentle closed-lip smile, her teeth are never visible, she does not talk and does not laugh. Realistic handheld smartphone UGC video, natural motion.",
+   "image_url": "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a2258a-6bcc-7d41-86d9-25c687fb2f90/3085ad6d-608f-41db-b917-d6d02022c325.png",
+   "duration": 5,
+   "sound": "off",
+   "cfg_scale": 0.7
+  }
+ },
+ "k_i7_reciclaje2": {
+  "endpoint": "kling-video/v3.0/std/image-to-video",
+  "request_id": "01a22591-3b01-7d75-a393-4c4cb8cc45b4",
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a22591-3b01-7d75-a393-4c4cb8cc45b4/e5acdba4-52fe-40f4-80e9-280dd898b0b6.mp4"
+  ],
+  "body": {
+   "prompt": "She drops the empty plain white bottle into the blue recycling bin, it falls inside, she dusts off her hands and nods proudly at the camera. IMPORTANT: her lips stay pressed together the whole time, a gentle closed-lip smile, her teeth are never visible, she does not talk and does not laugh. Realistic handheld smartphone UGC video, natural motion.",
+   "image_url": "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a2258a-6e65-7338-a7e5-8b763db6df73/3b2c5994-4643-49b8-a6c1-eacfe51da8bf.png",
+   "duration": 5,
+   "sound": "off",
+   "cfg_scale": 0.7
+  }
+ },
+ "k_i7_regalos2": {
+  "endpoint": "kling-video/v3.0/std/image-to-video",
+  "request_id": "01a22591-3c8b-7c42-a5bd-b6c7789d37b7",
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a22591-3c8b-7c42-a5bd-b6c7789d37b7/4df142f2-3c6c-4885-9388-ab63a69b831b.mp4"
+  ],
+  "body": {
+   "prompt": "She ties the gold ribbon on the red gift box, lifts it next to the Christmas tree and looks at the camera with a calm closed-lip smile; the tree lights twinkle. IMPORTANT: her lips stay pressed together the whole time, a gentle closed-lip smile, her teeth are never visible, she does not talk and does not laugh. Realistic handheld smartphone UGC video, natural motion.",
+   "image_url": "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a2258a-6f95-7b4c-a930-cfd11ee97d30/fbc43b6e-4443-447f-bfca-61d9857b2302.png",
+   "duration": 5,
+   "sound": "off",
+   "cfg_scale": 0.7
+  }
+ },
+ "nota": "k_i7_recibo/reciclaje/regalos (1.ª versión) descartados: sonrisa con dientes; se usan las versiones 2 (labios cerrados). Reutilizados: k_m_tres (A1-08), xmas_ec_bow (A2-02). Insertos 3D: m3d_a307.js.",
+ "costo_usd": 2.77
+}

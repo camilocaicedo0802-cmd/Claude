@@ -67,12 +67,18 @@ En los próximos ángulos: si hay pocos BOFU, agregar BOFU extra igual (guiones 
 | ✓ | GEO-TOFU-A3-04 (hecho) | Estilo Pixar (3D) | 27-29 s | Navidad / regalo | Pixar: Geo (la piedra) diseñado a partir de fotos reales de la piedra (misma forma y color); frascos genéricos sin marca; cerrar con 2 s de producto real. |
 - **Voces sugeridas:** Autonoe (M) y Enceladus (H)
 
+## BOFU extra ángulo A3 (regla 46, 29-nov)
+| # | Video | Formato | Duración | CTA | Nota |
+|---|---|---|---|---|---|
+| ✓ | GEO-BOFU-A3-09 (hecho) | Motion graphics 3D | 18-21 s | Envío gratis / Navidad | Todo 3D local, US$0. |
+| ✓ | GEO-BOFU-A3-10 (hecho) | POV con producto real | 19 s | Paga contraentrega / Navidad | Solo manos; 3 clips nuevos. |
+
 ## Lote 5
 | # | Video | Formato | Duración | CTA | Nota |
 |---|---|---|---|---|---|
 | ✓ | GEO-MOFU-A3-05 (hecho, v2 en 3D) | Faceless / motion graphics | 33-40 s | Envío a toda Colombia | Faceless/motion: gráficos sobre fotos reales (ref. `pipeline/motion_v3.py`). |
 | 2 | GEO-MOFU-A3-06 | Founder | 36 s | Se agota rápido | Founder: el brief dice que NO se inventa. Pedir a Camilo el video real del fundador o su autorización para clonar avatar y voz; sin eso, dejarlo pendiente. |
-| 3 | GEO-BOFU-A3-07 | UGC con avatar IA | 21 s | Se agota rápido | UGC: voz en off storytime, la avatar no mueve los labios (ref. `pipeline/build_a101_v2.py`). |
+| ✓ | GEO-BOFU-A3-07 (hecho) | UGC con avatar IA | 19-23 s | Se agota rápido | UGC: voz en off storytime, la avatar no mueve los labios (ref. `pipeline/build_a101_v2.py`). |
 | 4 | GEO-TOFU-A4-01 | Duración / báscula | 27 s | 1 piedra te dura 1 año (ahorro) | Duración/báscula: producto real en la báscula (foto real animada). |
 | 5 | GEO-TOFU-A4-02 | Street interview | 27 s | Black Friday | Street: WAN 3.0 con audio nativo y ruido de calle (ref. `pipeline/build_a104.py`; se puede reutilizar `kit/personajes/calle/`). |
 - **Voces sugeridas:** Despina (M) y Iapetus (H)

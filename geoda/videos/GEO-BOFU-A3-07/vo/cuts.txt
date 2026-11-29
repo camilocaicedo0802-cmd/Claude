@@ -1,0 +1,1 @@
+vo.wav: HA 0.28-2.84, HB 3.71-5.89, HC 6.67-9.72, HD 10.53-13.40, B1 14.14-17.56, B1b 18.00-21.96, B2 42.2-43.4 (tramo 'Paga dos, lleva tres' de K2: en su frase sonaba 'llevo a tres'), B3 24.66-26.61, B4 27.36-29.29, B5h 30.01-32.13, K4 33.26-36.85, K2 37.84-44.82. B5 = HB; B5ab (HA) = HB + 0,15 s + B5h.

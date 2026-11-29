@@ -1,0 +1,91 @@
+{
+ "p10_bolso": {
+  "endpoint": "marketing-studio/image",
+  "request_id": "01a22589-9414-74d3-a51b-d1a1410a8994",
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a22589-9414-74d3-a51b-d1a1410a8994/bf7bfab0-aac8-406e-b778-9f76b33d32a4.png"
+  ],
+  "body": {
+   "resolution": "1k",
+   "aspect_ratio": "9:16",
+   "quality": "medium",
+   "enhance_prompt": false,
+   "prompt": "Realistic first-person POV smartphone photo, vertical 9:16, natural daylight. Two hands (a woman's, light-tan skin) hold open a beige leather handbag seen from above; inside, a generic white roll-on deodorant bottle with NO brand, no label, no text lies uncapped and has leaked: a wet glossy stain on the lining, a wet phone and a lipstick and keys with drops. The handbag fills the lower two thirds of the frame; the top third shows a blurred office floor. No text, no logos."
+  }
+ },
+ "p10_regalos": {
+  "endpoint": "marketing-studio/image",
+  "request_id": "01a22589-9549-7bfc-9a89-636955ed120d",
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a22589-9549-7bfc-9a89-636955ed120d/5fa4a9e2-b3af-4f54-9736-cc66e333dcd8.png"
+  ],
+  "body": {
+   "resolution": "1k",
+   "aspect_ratio": "9:16",
+   "quality": "medium",
+   "enhance_prompt": false,
+   "prompt": "Realistic first-person POV smartphone photo, vertical 9:16, warm evening light. Two hands (a woman's, light-tan skin) place a small gift box wrapped in red paper with a gold ribbon under a decorated Christmas tree with warm fairy lights, next to two more small wrapped gifts. Cozy Colombian living room, the tree and gifts in the lower two thirds of the frame, soft bokeh lights above. No text, no logos, no brand."
+  }
+ },
+ "p10_axila": {
+  "endpoint": "marketing-studio/image",
+  "request_id": "01a225b6-6112-7da5-a826-80021c24d605",
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a225b6-6112-7da5-a826-80021c24d605/1d9118c8-5544-4172-b3f4-5589f25fc1ce.png"
+  ],
+  "body": {
+   "resolution": "1k",
+   "aspect_ratio": "9:16",
+   "quality": "medium",
+   "enhance_prompt": false,
+   "image_urls": [
+    "https://d3snorpfx4xhv8.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/00cb1085-fa0c-4a03-a446-05649f4e916e.jpeg"
+   ],
+   "prompt": "Realistic close-up smartphone photo, vertical 9:16, soft natural bathroom light. A young woman's raised arm and clean smooth underarm (light-tan skin, wearing a white tank top strap), seen close from the side; her other hand holds a white cylindrical deodorant stick with a translucent milky-white crystal dome on top, the same shape as the reference product, turned so that its plain white BACK faces the camera (no label, no text visible), and the crystal dome touches the underarm. The underarm skin is clean, no residue, no white marks. Her face is not visible. The top third of the frame is a plain soft wall. No text, no logos."
+  }
+ },
+ "k_p10_bolso": {
+  "endpoint": "kling-video/v3.0/std/image-to-video",
+  "request_id": "01a2258a-70ce-75a0-83c5-3837fd3eef9f",
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a2258a-70ce-75a0-83c5-3837fd3eef9f/5bb834a3-4e7f-455f-ba89-3f1784c25e11.mp4"
+  ],
+  "body": {
+   "prompt": "First-person POV: the hands open the handbag wider and tilt it toward the camera, the leaked liquid glistens and a drop falls from the wet phone; slight handheld shake. The bottle stays generic with no label. Realistic handheld smartphone video, natural motion.",
+   "image_url": "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a22589-9414-74d3-a51b-d1a1410a8994/bf7bfab0-aac8-406e-b778-9f76b33d32a4.png",
+   "duration": 5,
+   "sound": "off",
+   "cfg_scale": 0.5
+  }
+ },
+ "k_p10_regalos": {
+  "endpoint": "kling-video/v3.0/std/image-to-video",
+  "request_id": "01a2258a-720b-7f7e-aa5e-9c8980a1f6f8",
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a2258a-720b-7f7e-aa5e-9c8980a1f6f8/e667fc3d-7097-4420-9267-adc316ca4599.mp4"
+  ],
+  "body": {
+   "prompt": "First-person POV: the hands gently push the red gift box under the Christmas tree next to the others and adjust the gold ribbon; the tree lights twinkle softly; slight handheld camera movement. Realistic handheld smartphone video, natural motion.",
+   "image_url": "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a22589-9549-7bfc-9a89-636955ed120d/5fa4a9e2-b3af-4f54-9736-cc66e333dcd8.png",
+   "duration": 5,
+   "sound": "off",
+   "cfg_scale": 0.5
+  }
+ },
+ "k_p10_axila": {
+  "endpoint": "kling-video/v3.0/std/image-to-video",
+  "request_id": "01a225b6-eb43-7664-ad7d-ce90d50f4772",
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a225b6-eb43-7664-ad7d-ce90d50f4772/66b43f1a-2042-4ef8-97b4-7f8f1b2cb757.mp4"
+  ],
+  "body": {
+   "prompt": "Her hand slowly glides the stick up and down over the clean underarm twice, the translucent crystal dome touching the skin. It is NOT a roll-on and NOT a cream: it leaves no residue at all, the skin stays completely clean, no white mark, no foam. The stick keeps its plain white back to the camera. Smooth realistic handheld smartphone video, soft light.",
+   "image_url": "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a225b6-6112-7da5-a826-80021c24d605/1d9118c8-5544-4172-b3f4-5589f25fc1ce.png",
+   "duration": 5,
+   "sound": "off",
+   "cfg_scale": 0.6
+  }
+ },
+ "nota": "k_p10_axila: solo 0,2-2,2 s (desde 2,5 s Kling pinta una raya blanca). Reutilizados: k_a9_b2, k_a9_dom (A1-09), k_c_b3 y k_d3_spray (A3-03), kit k_tapa y k_grifo_m, endcard_bano_anim, xmas_ec_bow.",
+ "costo_usd": 1.21
+}

@@ -343,3 +343,6 @@ export const S = {
     };
   },
 };
+
+// piezas reutilizables por otros módulos de escenas (A3-07, A3-09…)
+export { canvasTex, rr, fitText, card, pedestal, camRig, inst, setInst, burstFX, snowFX, mistFX, flash, ring, cloud, padlock, warnSign, magnifier, gift, shower, truck, monthTile, towel, arena, rise, popIn, flipIn, XL, XR };
