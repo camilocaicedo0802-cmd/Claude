@@ -44,3 +44,10 @@ python3 edit/audio.py out/mix.wav
 RENDER_CRF=20 python3 edit/render.py out/video_noaudio.txt --workers 4 --seg 90
 PY=python3 bash tools/terminar_pa.sh PID_RENDER Puente_Abrelatas 33279
 ```
+
+## Entrega (29 de noviembre de 2026)
+
+- 4 partes en máxima calidad (CRF 20): 319,6 · 316,7 · 317,8 · 314,8 MiB, 33 279 fotogramas en total, voz a −14,0 LUFS.
+- Archivo único optimizado (H.264 High, 2 pasadas a 2400 kb/s): 344 MiB, 1109,3 s; PSNR frente a las partes, por
+  número de fotograma, entre 37 y 46 dB.
+- Miniaturas, descripción y créditos completos en `entrega/` (las miniaturas no se suben al repositorio).

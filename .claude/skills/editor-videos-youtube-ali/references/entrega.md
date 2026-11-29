@@ -36,6 +36,13 @@ ffmpeg -ss T -i OPTIMIZADO -ss T -i MAESTRO -frames:v 1 -lavfi '[0:v][1:v]psnr' 
 ```
 Saca también un fotograma del tramo re-renderizado para confirmar que entró el cambio.
 
+Si `terminar` ya borró el máster, compara el optimizado con las partes **por número de fotograma**, no por tiempo:
+`select=eq(n\,N)` en cada archivo (N dentro de la parte = N global − fotogramas de las partes anteriores), un PNG de
+cada uno y `psnr` entre los dos PNG (> 30 dB; en la intro rápida sale 37–42 dB). Con `-ss` la parte 1 da un falso
+≈23 dB, porque su video empieza en 0,066 s y queda desfasada uno o dos fotogramas. Y nunca `trim` + `psnr` sobre los
+dos videos a la vez: el filtro guarda en memoria los fotogramas de un lado mientras el otro avanza y el proceso muere
+por falta de memoria (pasó en Puente abrelatas).
+
 ## Descripción para YouTube (`entrega/descripcion_youtube.txt`)
 
 ```
