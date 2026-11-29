@@ -165,6 +165,13 @@ El montador (`pipeline/builder.py`) ya trae estas reglas por defecto.
 48. **Imágenes superpuestas sin fondo y lejos de la cara** (Camilo, 27-nov). Productos y objetos que se superponen al video van
     recortados (sin fondo blanco ni tarjeta), con sombra suave, y nunca sobre la cara de quien habla, tampoco en los
     acercamientos (zona libre: abajo a la izquierda / abajo a la derecha, por encima de la zona segura inferior).
+49. **Motion graphics en 3D, dinámicos y entretenidos** (Camilo, 29-nov, A3-05). Nada de gráficos planos 2D: los motion
+    se hacen en 3D real con Three.js en local (`pipeline/m3d/`: `lib.js` piezas comunes, una escena por plano, `runjobs.sh`
+    renderiza en paralelo en el Chromium del entorno, costo US$0). La GEODA se modela en 3D con la etiqueta REAL de la foto
+    (torno con la silueta de la foto; girarla máx. ±40° para que la etiqueta no se deforme); frascos genéricos sin marca.
+    Siempre: cámara en movimiento (entrada rápida, órbita, acercamiento, sacudón en los impactos), objetos que caen/rebotan/
+    giran, luces y sombras, texto 3D con relieve, partículas (cristales, confeti, nieve), íconos 3D (✓, X, gota, candado,
+    nube) y un detalle sorpresa por plano. La acción va de ~600 px hacia abajo para dejar arriba el título y el subtítulo.
 
 ## Entrega
 34. Carpeta `GEODA_60/TOFU|MOFU|BOFU/A1…` con las versiones vigentes, `CTA_alternos/` para los re-exports de CTA y un

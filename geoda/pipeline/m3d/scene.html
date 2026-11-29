@@ -1,0 +1,10 @@
+<!doctype html><html><head><script type="importmap">{"imports":{"three":"./node_modules/three/build/three.module.js","three/addons/":"./node_modules/three/examples/jsm/"}}</script></head>
+<body><script type="module">
+import * as L from './lib.js';
+let upd, ctx;
+window.setup = async (p) => {
+  await L.loadFont(); const mod = await import(`./${p.mod}.js`);
+  ctx = L.init(p.init || {}); upd = await mod.S[p.scene](ctx, p.dur); upd(0); ctx.render();
+};
+window.renderAt = t => { upd(t); ctx.render(); };
+</script></body></html>

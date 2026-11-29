@@ -20,9 +20,16 @@ ln -sf "$R/kit/producto/label_real.png" "$W/labelfix/label_real.png"
 ln -sf "$R/kit/producto/endcard_bano_real.png" "$W/hf/fixed/"
 for f in "$R"/kit/broll/*; do ln -sf "$f" "$W/hf/fixed/"; done
 echo "$W" > ~/.geoda_work
+# motion graphics 3D (regla 49): Three.js local; los módulos de escenas de cada video se enlazan como m3d/<mod>.js
+mkdir -p "$W/m3d/assets" "$W/m3d/jobs"
+cp -f "$R"/pipeline/m3d/*.js "$R"/pipeline/m3d/*.html "$R"/pipeline/m3d/*.py "$R"/pipeline/m3d/*.sh "$R"/pipeline/m3d/package.json "$W/m3d/"
+cp -f "$R"/pipeline/m3d/assets/* "$W/m3d/assets/"
+for f in "$R"/videos/*/m3d_*.js; do [ -f "$f" ] && cp -f "$f" "$W/m3d/$(basename "$f" | sed 's/^m3d_//')"; done
 # dependencias (normalmente ya están)
 python3 -c "import cv2, numpy, PIL" 2>/dev/null || pip install -q opencv-python-headless numpy pillow
 command -v ffmpeg >/dev/null || (apt-get update -qq && apt-get install -y -qq ffmpeg)
 [ -f /usr/share/fonts/opentype/inter/InterDisplay-Black.otf ] || (apt-get update -qq && apt-get install -y -qq fonts-inter)
 [ -f /usr/share/fonts/truetype/noto/NotoColorEmoji.ttf ] || (apt-get update -qq && apt-get install -y -qq fonts-noto-color-emoji)
+cp -f /usr/share/fonts/opentype/inter/InterDisplay-Black.otf "$W/m3d/assets/font.ttf"
+[ -d "$W/m3d/node_modules/three" ] || (cd "$W/m3d" && npm install -q --no-audit --no-fund)
 echo "GEODA listo en $W (código y kit enlazados desde $R)"

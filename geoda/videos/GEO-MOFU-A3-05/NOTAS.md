@@ -18,3 +18,17 @@
   queda arriba del choque; movimiento ≥ 3 cada 0,4 s; -14 LUFS (dos pasadas).
 
 Montaje: `python3 build.py` (renderiza las escenas con mg305.py si faltan).
+
+## v2 (Camilo: "los motion más dinámicos, entretenidos y en 3D") — regla 49
+- Todas las escenas rehechas en 3D real con Three.js en local (`m3d_a305.js` + `pipeline/m3d/`), costo US$0. Misma voz y guion.
+- GEODA modelada en 3D con la etiqueta REAL de la foto (torno con su silueta; gira máx. ±40°); frascos genéricos "ALUMBRE" sin marca.
+- Hooks: A choque piedra vs frasco con destello, onda y "VS" 3D que cae; B lupa 3D sobre "ALUMBRE" + señal de alerta 3D;
+  C regalo navideño que cae, se abre y salta un "?" 3D con nieve y confeti; D spray que rocía una nube + "?" 3D.
+- Cuerpo: tres empaques "ALUMBRE" caen en una plataforma que gira y reciben una X 3D; arena "Frasco vs Piedra" (pedestales que suben)
+  con tarjetas que giran al entrar por cada diferencia (1 · Líquido vs sólido, 2 · Derrames: el frasco se cae y riega un charco
+  mientras la piedra sigue firme, 3 · Sin perfume: nube rosada vs nube tachada, 4 · Rocía vs moja: spray que rocía vs gota que cae
+  sobre la piedra, 5 · La última: candados que tiemblan y la luz baja); anillo de 12 meses que gira y se marca alrededor de la
+  piedra; cuidados: toalla que seca las gotas, X sobre la ducha y la piedra salta a una repisa seca.
+- Cierre K6 en 3D: mapa de Colombia en relieve con pines que caen en 13 ciudades, camión que recorre la ruta y GEODA real al frente.
+  Cierre K2 sin cambios (GEODA real con moño junto al árbol). Plano real en la mano sin cambios.
+- Cámara siempre en movimiento (entrada rápida, órbita, acercamiento, sacudón en los impactos); la acción va de ~600 px hacia abajo.

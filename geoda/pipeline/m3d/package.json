@@ -1,0 +1,1 @@
+{ "name": "geoda-m3d", "private": true, "description": "Motion graphics 3D GEODA (Three.js render local)", "dependencies": { "three": "0.170.0" } }
