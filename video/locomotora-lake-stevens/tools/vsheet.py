@@ -2,7 +2,7 @@ import subprocess, sys, os
 from PIL import Image, ImageDraw, ImageFont
 out, step = sys.argv[1], float(sys.argv[2])
 files = sys.argv[3:]
-f = ImageFont.truetype("/home/user/ls/assets/fonts/JetBrainsMono.ttf", 14)
+f = ImageFont.truetype("assets/fonts/JetBrainsMono.ttf", 14)
 rows = []
 for fn in files:
     d = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", fn], capture_output=True, text=True).stdout.strip() or 0)
