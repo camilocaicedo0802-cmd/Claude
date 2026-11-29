@@ -24,6 +24,9 @@ tarjetas «CAPÍTULO N»: no repetir ese esquema.
 - `locrights.py` marcó una foto de la LoC con derechos «None» después de lanzar el render: se cambió y se
   re-renderizó solo ese tramo pasando `T0 T1` a `terminar` (sin parar el render). Comprueba los derechos de todas
   las fotos de la LoC **antes** de lanzar el render.
+- No muevas ni borres ningún archivo de `assets/` mientras el render corre: el render había cargado el montaje
+  viejo, no encontró la foto retirada y se cayó entero (todos los trozos a medias). Cambia el montaje, deja el
+  archivo en su sitio hasta que termine y re-renderiza el tramo con `T0 T1`.
 - Mixkit: las primeras hojas salen de las búsquedas, pero `mklic.py` sobre toda la base descubre muchos más clips
   *videoFree*; vale la pena una hoja solo con esos (`mkids_sheet.py`).
 - Revisar las miniaturas: un diagrama usado de fondo arrastró sus propios rótulos; dibujar la escena limpia.
