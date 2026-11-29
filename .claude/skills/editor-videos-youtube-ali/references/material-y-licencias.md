@@ -19,6 +19,7 @@ clara, metraje de los videos de referencia, películas caseras sin licencia expl
 
 ## Comprobaciones de derechos que se hicieron en este chat
 
+- **Library of Congress, tamaño:** `loc.py get` a veces baja solo 1024 px (Highsmith): pide 2600 px por IIIF, `https://tile.loc.gov/image-services/iiif/{svc}/full/2600,/0/default.jpg`. Comprueba también que el archivo no esté truncado (`Image.open(f).load()`): uno rompió las hojas de `mids.py`.
 - **Library of Congress:** que el resultado sea "unrestricted" en la búsqueda solo significa que se puede
   ver en línea, no que esté libre. Para fotos posteriores a 1930 lee el campo `rights_advisory` del
   ítem (`<url>?fo=json`). La colección Vergara dice "Publication may be restricted": se quitó de Atlantic
@@ -56,6 +57,7 @@ clara, metraje de los videos de referencia, películas caseras sin licencia expl
 | Mixkit | Solo clips con *Stock Video Free License* (`data-license="videoFree"` en la página). Los *videoRestricted* (muchos de nieve, fuego, fogatas) no se usan. | `tools/mk.py search/sheet/get` (busca, hace hojas con las vistas previas de 360p, comprueba la licencia en la página y baja el 1080p); `tools/mklic.py` revisa licencias sin descargar. Una consulta por segundo. |
 | Freepik (MCP de Magnific) | `content_type=video`, `license=free`, `ai_generated=excluded`. Licencia gratuita de Freepik: **atribución obligatoria** al autor y a Freepik en la descripción y en los créditos. Nada premium ni generado con IA. | `stock_search` → revisar la vista previa → `stock_download` (con `max_bytes` para no bajar 4K) y comprobar con `stock_get` que `is_ai_generated` es falso. |
 | Gobierno de EE. UU. | Obras federales (DOT, FHWA, NTSB, Ejército en DVIDS, NPS): dominio público. Cuidado con la música de fondo y con material de terceros dentro del video. | Bajar el original y usar solo la imagen; la música propia del clip nunca. |
+| DVIDS (dvidshub.net) | Video del Departamento de Defensa: buzos, lanchas, sonar, maniobras. Solo si la página del video dice «PUBLIC DOMAIN». Muchos traen rótulos, entrevistas o el logo «AFN»/«OKINAWA» en una esquina: elegir tramos limpios en una hoja de fotogramas y recortar con zoom. Rotular «imagen ilustrativa» si no es la misión de la historia. | `tools/dvget.py` (comprueba PUBLIC DOMAIN y baja el mp4 de 1080p o el original), `vsheet.py` (hoja cada 2–4 s), `dvcut.sh ID INICIO DUR`. Buscar ids con `wmvid.py` en Commons (los títulos llevan el id entre paréntesis) y bajar de DVIDS: Commons da 429 enseguida. |
 | Recreaciones propias | Animaciones hechas con el motor (vehículos, trenes, gatos hidráulicos…), rotuladas «RECREACIÓN». | Suman movimiento, pero **no cuentan** como video para el 50 %: ese 50 % es de clips reales. |
 
 Nunca: los videos del protagonista o de terceros con derechos (por ejemplo, las grabaciones de 11foot8.com

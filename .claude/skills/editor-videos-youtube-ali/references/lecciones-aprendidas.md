@@ -16,6 +16,18 @@ Cómo se aplica: sección 0 de `montaje-y-retencion.md` y la tabla de video de `
 Hasta Columbia River Highway los episodios eran casi todo fotos (≈170 imágenes y menos de 10 clips) con
 tarjetas «CAPÍTULO N»: no repetir ese esquema.
 
+## La locomotora de Lake Stevens (noviembre 2026)
+
+- Historia sin material propio (un objeto bajo el agua que nadie ha visto): la mitad de video salió de Mixkit
+  (lago, muelles, burbujas, fuego, bosque) y de DVIDS (buzos y lanchas de la Marina, «imagen ilustrativa»); el
+  accidente, el lodo, el sonar y las sondas, de recreaciones en `gfx18.py`.
+- `locrights.py` marcó una foto de la LoC con derechos «None» después de lanzar el render: se cambió y se
+  re-renderizó solo ese tramo pasando `T0 T1` a `terminar` (sin parar el render). Comprueba los derechos de todas
+  las fotos de la LoC **antes** de lanzar el render.
+- Mixkit: las primeras hojas salen de las búsquedas, pero `mklic.py` sobre toda la base descubre muchos más clips
+  *videoFree*; vale la pena una hoja solo con esos (`mkids_sheet.py`).
+- Revisar las miniaturas: un diagrama usado de fondo arrastró sus propios rótulos; dibujar la escena limpia.
+
 ## Pedidos y comunicación
 
 - Ali escribe "okay, envíame el video cuando esté listo" y "¿ya está listo el video?" varias veces mientras
