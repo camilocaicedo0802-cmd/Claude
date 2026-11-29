@@ -1,0 +1,88 @@
+23852 trabajador dirige camión
+23174 trabajador guía camión en estacionamiento
+31267 cajas en carretilla
+31346 cajas en camión de reparto
+100338 camión cruza puente alto
+42367 autopista con pasos elevados (Texas)
+40668 vías y carreteras desde arriba
+1606 tren urbano bajo un puente
+41540 autopista ciudad aérea
+49204 tren de carga sobre autopista aéreo
+48912 tren de carga sobre rieles
+47940 playa de trenes de carga aérea
+48871 ruedas de tren de carga
+49205 tren de carga aéreo a lo largo
+49207 tren con grava (balasto) aéreo
+47939 tren de carga cerca de almacenes
+17228 conducir camión de noche con celular GPS
+36173 conductor pone mapa en el celular
+41582 pareja viaja en furgoneta
+13976 manos al volante
+42039 tráfico nocturno desde el coche
+52454 POV autopista con camión
+2722 pareja sigue el mapa
+22149 GPS en el celular
+14981 hombre programa GPS en el coche
+15741 pareja mira GPS en el celular
+22150 conducir con GPS en el parabrisas
+27764 GPS en el tablero
+56 tráfico ciudad aéreo de día
+1755 cruce concurrido timelapse
+59 tráfico ciudad aéreo
+1652 tráfico de noche junto a fábrica
+24505 tráfico desenfocado
+1439 señala planos
+23170 obreros con planos
+49192 excavadora carga camión
+14729 trabajo con concreto
+4461 tren de carga de EE. UU. pasando
+33010 grava (piedra) textura
+42368 autopista soleada POV
+52450 carretera curva con camión
+41389 carretera aérea con camiones
+506 autopista entre árboles aérea
+48922 cámara de seguridad gira y sigue
+2374 obturador de cámara
+48529 lente de cámara gira
+1512 cámara profesional en trípode
+4272 semáforo dirige tráfico (EE. UU.)
+60 cruce concurrido aéreo
+57 cruce en cámara rápida
+27104 autopistas y puentes de LA
+17420 nudo de autopistas
+41160 calles de gran ciudad de noche
+4069 excavadora pone roca en camión
+4180 viajeros en estación de Nueva York
+2741 camión naranja de carga
+52010 cruce de autopista con camiones aéreo
+52028 paso elevado aéreo
+1919 camiones en carretera con niebla
+28787 camión en autopista
+44284 camiones cruzando autopista
+26005 camiones por bosque aéreo
+23011 camión llega al almacén
+52013 camión rojo visto desde arriba
+100340 camión cruza puente largo
+15182 mudándose a casa nueva con cajas
+15149 cajas en casa nueva
+2302 pareja mueve una mesa
+42127 pareja ordena cajas
+15886 pareja entre cajas de mudanza
+2293 pareja durante la mudanza
+6778 tren en movimiento junto a la vía
+27768 tren por ruta rural
+1600 tren eléctrico elevado
+28181 tren de pasajeros pasa despacio
+25132 vista de la vía desde el tren
+40969 boxeador noqueado
+40967 boxeadores
+127 semáforo cambia a rojo timelapse
+39825 semáforo peatonal cuenta atrás
+4343 tráfico en un cruce
+2013 cruce de noche
+3304 atasco en carretera
+2486 tráfico en calle en pendiente
+41558 camioneta por carretera en el bosque
+49681 hombre maneja camioneta
+47470 ruedas de camión sobre obstáculos
+41584 joven maneja de viaje

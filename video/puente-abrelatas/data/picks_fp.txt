@@ -1,0 +1,107 @@
+6357328 camión POV carretera (cabina)
+2811011 ambulancia emblema noche
+3310292 cámara de video primer plano
+3310263 cámara en trípode
+3293865 interfaz REC (overlay)
+59225 lente de cámara
+3318367 boxeo (invicto)
+6357298 camión en carretera
+5225 hora pico faros
+28254 tráfico con semáforos
+4403 autopista llena (Houston)
+2793736 conductora toca claxon
+2844714 conductora golpea volante
+2854825 llaves casa nueva
+2807918 pareja entra a casa nueva
+28234 cruce aéreo
+3543611 cruce aéreo ciudad
+28240 coches en cruce cenital
+28277 autopista interestatal aérea
+172375 cuenta atrás 1 min (50 s)
+1908623 familia se muda
+1907240 pareja cajas mudanza
+5841778 pareja protege sofá
+1908633 familia cajas mudanza
+477534 pareja carga caja grande
+2557711 pareja sentada entre cajas
+7162 filmar con celular de noche
+1712417 hombre graba con celular
+28950 foto con celular de noche
+28426 metal rasgado primer plano
+4753 tráfico centro ciudad
+52182 mano tamborilea volante de noche
+4527 luces de coches desenfocadas
+4504 tráfico calle lluvia
+5342 avenida con semáforos
+174076 revisa ruedas
+3537873 tren de carga largo aéreo
+3543357 tren de carga cruza
+3543898 ruedas de tren de carga pasando
+3535450 autopista aérea con camiones
+5344 autopista ciudad
+2789598 firma documento
+6853 pareja preocupada finanzas
+6915 pareja revisa facturas
+6854 mujer mira facturas
+2747949 llena formulario seguro
+2820468 explica factura
+2773194 revisión de camión en almacén
+473335 pila de cajas casa vacía
+477542 pareja entra con cajas
+478662 familia se muda con cajas (exterior)
+3543816 camión blanco carretera bosque aéreo
+2871038 autopista aérea
+29021 furgón blanco visto desde arriba
+2850776 periódico enrollado
+474576 estacionamiento vacío
+474577 estacionamiento lateral
+92417 dron sigue tren urbano
+92447 dron sobre vías y estación
+2816074 lápiz dibuja línea
+144767 marca con lápiz
+2784906 luces de policía
+2860319 faros en la oscuridad
+5845 tranvía pasa bajo puente ferroviario
+5769 tren sobre puente ciudad
+5803 tren cruza puente de celosía
+28099 puente ferroviario sobre autopista aéreo
+779330 cámara de vigilancia en edificio
+779329 cámara de vigilancia 2
+3543634 conducir de noche POV
+4207 cronómetro en marcha
+5347 silueta ciudad atardecer
+6337605 obrero mide con cinta
+5841752 pareja mide pared con cinta
+3344050 televisor antiguo con estática
+6458484 mesa de Acción de Gracias
+6458496 familia Acción de Gracias
+6357247 rueda de camión tuercas
+6357306 camión en carretera contrapicado
+6357307 camión averiado triángulo
+6357333 camión y remolque con conos
+5235 semáforo bajo paso elevado
+3543982 semáforo rojo al atardecer
+2361984 destellos de emergencia de noche
+3543352 tren cruza puente contrapicado
+6357330 cabina de camión conduciendo
+6357264 interior de cabina de camión
+6357327 conducir camino rural POV
+3384737 vía de tren cenital
+3535479 tren en bosque de otoño aéreo
+92460 dron sobre playa de vías
+6357323 volante y tablero de camión
+202254 trabajador mayor en cabina
+6357295 camionero en cabina
+6357332 manos al volante
+2861449 manos al volante camión
+6357322 camionero en carretera
+2819895 hombre descansa en cabina
+6357299 conduce camión
+2861497 volante camión
+2861473 volante camión 2
+2873401 manos volante camión 3
+2800665 hombre conduce camión
+6357331 camión en retrovisor
+2824046 retrovisor en carretera
+6357276 reflejo en espejo
+88689 dron sobre autopistas elevadas
