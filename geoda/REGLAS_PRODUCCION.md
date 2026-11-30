@@ -110,7 +110,8 @@ El montador (`pipeline/builder.py`) ya trae estas reglas por defecto.
 36. **Avatar siempre en video** (desde el A1-06): nunca imágenes fijas de una persona/avatar; cada vez que sale, es un clip
     haciendo una acción. Solo tramos con la boca cerrada mientras suena una voz que no es suya (o tomas de espaldas, de lejos
     o en primera persona). Fotos fijas solo para producto, fondos y gráficos.
-37. **Siglas y palabras en inglés** se pronuncian completas y como suenan en español: "POV" se dice "pov" (una palabra), nunca deletreado.
+37. **Siglas y palabras en inglés** se pronuncian completas y como suenan en español, nunca deletreadas. Excepción: "POV" no se
+    dice nunca (regla 50), solo va en el texto en pantalla.
 38. **Nada se repite entre el hook y el cuerpo**: si el guion pone la misma frase en el hook y en el primer plano, en esa
     variante la frase queda solo en el hook y ese plano se QUITA (no se dejan planos sin voz); para no salir del rango de
     duración se alargan un poco los demás planos con acción y el cierre.
