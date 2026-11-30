@@ -1,0 +1,32 @@
+{
+ "f41_ref": {
+  "endpoint": "marketing-studio/image",
+  "request_id": "01a22d44-e7b6-7ccc-b34e-f38a75cf1200",
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a22d44-e7b6-7ccc-b34e-f38a75cf1200/f0c0d326-5929-4245-adfc-ce73491f5b85.png"
+  ],
+  "body": {
+   "resolution": "1k",
+   "aspect_ratio": "9:16",
+   "quality": "medium",
+   "enhance_prompt": false,
+   "prompt": "Realistic smartphone UGC photo, vertical 9:16, warm natural kitchen light. FELIPE: a 32-year-old Colombian man, light-brown skin, short dark curly hair, neat short beard, friendly brown eyes, wearing a navy-blue t-shirt and a grey apron. He stands behind the counter of a modern Bogotá apartment kitchen; on the counter in front of him there is a small digital kitchen scale. He looks at the camera with a calm confident closed-mouth smile. Upper body, his head in the middle of the frame, the top 30% of the frame is plain wall and kitchen cabinets. Natural skin texture, not a model. No text, no logos."
+  }
+ },
+ "k_f41": {
+  "endpoint": "kling-video/v3.0/std/image-to-video",
+  "request_id": "01a22d4b-34c5-7a46-be2a-8bcc6dd2cded",
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a22d4b-34c5-7a46-be2a-8bcc6dd2cded/8bb6b6e8-7eb0-4690-aef0-b32c21fec9a5.mp4"
+  ],
+  "body": {
+   "prompt": "He picks up a small white cylindrical deodorant stick with a translucent crystal dome from the counter next to the kitchen scale and holds it up next to his face toward the camera, its plain white back facing the camera (no label visible), then nods confidently and gives a thumbs up with the other hand. IMPORTANT: his lips stay closed the whole time, calm closed-mouth smile, he does not talk. Realistic handheld smartphone UGC video, natural motion.",
+   "image_url": "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a22d44-e7b6-7ccc-b34e-f38a75cf1200/f0c0d326-5929-4245-adfc-ce73491f5b85.png",
+   "duration": 5,
+   "sound": "off",
+   "cfg_scale": 0.7
+  }
+ },
+ "nota": "k_f41: solo 0-1,7 s (después levanta un frasco con letras falsas). Reutilizados: k_a9_b2 (A1-09), kit k_grifo_m y k_tapa, axila_vaiven (A3-03), endcard_bano_anim, xmas_ec_bow. Escenas 3D: m3d_a401.js.",
+ "costo_usd": 0.4
+}
