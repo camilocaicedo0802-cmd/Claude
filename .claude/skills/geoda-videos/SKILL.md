@@ -118,9 +118,8 @@ sin CTA en el nombre (cada versión tiene su propio hook). Corrección de algo y
 copia con `python3 geoda/pipeline/tools/nombre_entrega.py --copiar <carpeta_mp4> <GEODA_60/ETAPA/A#>` (ángulos en `LOTES.md`).
 
 ## 2b2. Voz y personas que hablan (reglas 45, 47 y 48)
-- **Regla 51 (1-dic): las voces se hacen con Higgsfield** (`generate_audio`: elevenlabs_v4 con voz preset o clonada, o
-  seed_audio con `audio_references` para clonar). Narración natural, expresiva y envolvente (ver REGLAS 51). Revisar antes
-  `mcp__Higgsfield__balance` (la API REST no tiene voz; si no hay créditos, avisar a Camilo, no usar Gemini).
+- **Regla 51 (1-dic): voces con Gemini** (Higgsfield/Seedance se probó y se descartó). Cada perfil pide narración natural,
+  expresiva y envolvente, con pausas, cambios de ritmo, énfasis en preguntas y emoción según el momento (ver REGLAS 51).
 - Voz: Gemini TTS gemini-3.8-flash-tts (no lite), perfil de director con expresividad concreta, una toma por personaje;
   sin cambiar tono ni acelerar. Nada de voces nativas de WAN 3.0 (suenan robóticas).
 - Hablar a cámara: voz de TTS → alibaba/wan-3.0/reference-to-video (image_urls + audio_urls, duración entera = audio

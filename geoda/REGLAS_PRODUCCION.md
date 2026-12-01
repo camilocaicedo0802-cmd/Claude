@@ -176,13 +176,12 @@ El montador (`pipeline/builder.py`) ya trae estas reglas por defecto.
 50. **En los videos POV nunca se dice la palabra "POV"** (Camilo, 29-nov). La voz arranca directo con la frase ("Por fin tienes…",
     "Abriste el bolso…"); "POV:" va solo en el texto en pantalla del hook.
 
-51. **Voces con Higgsfield** (Camilo, 1-dic). Desde el A4-02/A4-03 las voces se generan en Higgsfield (ElevenLabs v4 /
-    Seed Audio; la API REST no tiene modelos de voz: se usan las herramientas de Higgsfield, que gastan créditos de la cuenta).
-    La voz debe ser completamente natural y humana: narración fluida, expresiva y envolvente, entonaciones naturales, pausas y
-    cambios de ritmo, énfasis en las preguntas, suspenso, sorpresa, emoción o intriga según el momento; cercana, auténtica y
-    dinámica, como una persona que cuenta una historia y mantiene al espectador conectado de principio a fin. Nunca robótica,
-    monótona ni artificial. Siguen valiendo: una voz por personaje en todo el video (si hay que completar a un personaje ya
-    grabado, se clona su voz desde su propia toma), español latino (Colombia), "GEODA" bien dicho, verificación por STT.
+51. **Voces naturales con Gemini** (Camilo, 1-dic). Se probó Higgsfield (Seedance 2.5 con voz nativa, US$0,118/s: natural, pero no
+    copia una voz de referencia) y Camilo decidió seguir con **Gemini TTS** (regla 47: gemini-3.8-flash-tts; si no hay cupo,
+    gemini-3.1-flash-tts-preview completo para todo el video). El perfil de cada voz pide: voz completamente natural y humana,
+    narración fluida, expresiva y envolvente, entonaciones naturales, pausas y cambios de ritmo, énfasis en las preguntas,
+    suspenso, sorpresa, emoción o intriga según el momento; cercana, auténtica y dinámica, como una persona que cuenta una
+    historia y mantiene al espectador conectado de principio a fin. Nunca robótica, monótona ni artificial.
 
 ## Entrega
 34. Carpeta `GEODA_60/TOFU|MOFU|BOFU/A1…` con las versiones vigentes, `CTA_alternos/` para los re-exports de CTA y un

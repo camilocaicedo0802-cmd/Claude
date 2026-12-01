@@ -13,3 +13,8 @@
 - Textos del guion que repiten la voz (ENERO, FEBRERO, 'Sigue ahí', '1 piedra dura 1 año') se dejan solo como subtítulo (regla 11);
   🪨 como ícono en 'Y la piedra... casi igual'.
 - Costo de lo nuevo: 6 imágenes (US$0,34) + 30 s de Kling (US$2,13) = US$2,47.
+
+- Voz (1-dic): Camilo pidió probar Higgsfield; la API de secretos de red no tiene texto a voz, así que se probó Seedance 2.5 (video con
+  voz nativa, 480p US$0,118/s): natural (9/10, acento colombiano) pero no copia una voz de referencia. Se generó una toma de 30 s
+  del narrador (`sd43_a`, US$3,53) antes de que Camilo decidiera seguir con Gemini: no se usa. El perfil ya incluye su dirección
+  de voz natural y expresiva (regla 51).

@@ -42,3 +42,5 @@ Montaje: `python3 build.py` (tomas en `assets.json` → `G/hf`; ambiente en `G/a
 - Hook A a **1,2x** por pedido de Camilo (imagen y voz juntas con atempo, sin cambiar el tono; `speed=1.2` y el texto del hook
   hasta el s3 real con `hook_text_until=3.6`). Queda en ~25 s.
 - Camilo aprobó pasar también B, C y D a 1,2x: las 4 versiones quedan entre ~23 y ~25 s (el HD conserva su acercamiento, que sí habla).
+- Cierre (1-dic): prueba con Seedance 2.5 y la voz de la presentadora como referencia (`sd42_cta`, US$1,65): natural y "Geoda" bien,
+  pero otra voz. Camilo decidió regrabar el cierre con su misma voz de Gemini (Pulcherrima, 3.1) cuando vuelva el cupo.
