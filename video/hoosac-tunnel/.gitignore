@@ -1,0 +1,9 @@
+assets/
+work/
+out/
+venv/
+chunks/
+__pycache__/
+*.mp4
+*.wav
+*.jpg

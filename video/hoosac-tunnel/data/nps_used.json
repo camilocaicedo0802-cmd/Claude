@@ -1,0 +1,37 @@
+{
+ "copper": {
+  "id": "1C3C6F3B-2207-417E-B1EB-952A6AC84384",
+  "title": "Mining Copper Introduction Video",
+  "credit": "NPS",
+  "page": "https://www.nps.gov/media/video/view.htm?id=1C3C6F3B-2207-417E-B1EB-952A6AC84384",
+  "park": "Keweenaw National Historical Park"
+ },
+ "abandoned": {
+  "id": "E9C93D5A-E7B0-4036-BF51-A20BC942FA21",
+  "title": "Abandoned Mine Restoration",
+  "credit": "NPS",
+  "page": "https://www.nps.gov/media/video/view.htm?id=E9C93D5A-E7B0-4036-BF51-A20BC942FA21",
+  "park": "Great Basin National Park"
+ },
+ "yule": {
+  "id": "E682F187-49F6-43D3-9748-938A0333A6D9",
+  "title": "Steamtown Holiday Yule Log",
+  "credit": "NPS/Alan Schulze",
+  "page": "https://www.nps.gov/media/video/view.htm?id=E682F187-49F6-43D3-9748-938A0333A6D9",
+  "park": "Steamtown National Historic Site"
+ },
+ "baldwin": {
+  "id": "74AFEA46-E8B2-49CA-BBF7-95B1E31AC66C",
+  "title": "Sounds of the Baldwin 26 Locomotive",
+  "credit": "NPS",
+  "page": "https://www.nps.gov/media/video/view.htm?id=74AFEA46-E8B2-49CA-BBF7-95B1E31AC66C",
+  "park": "Steamtown National Historic Site"
+ },
+ "steameng": {
+  "id": "EE5457B1-DC6A-44C3-9EC0-3C416C15AB8D",
+  "title": "How Does it Work: Steam Engines",
+  "credit": "NPS Video",
+  "page": "https://www.nps.gov/media/video/view.htm?id=EE5457B1-DC6A-44C3-9EC0-3C416C15AB8D",
+  "park": "Steamtown National Historic Site"
+ }
+}
