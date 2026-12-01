@@ -35,3 +35,9 @@
   compras al año' (factura larguísima que cae al piso).
 
 Montaje: `python3 build.py` (tomas en `assets.json` → `G/hf`; ambiente en `G/a402/amb/amb_calle_<HK>.mp3`).
+
+## Ajuste de Camilo sobre la previa (1-dic)
+- Hook A: se quitó el acercamiento final a la presentadora (salía callada, 0:02). El plano completo termina con la pregunta
+  (clip 0,23-2,44 s, antes de que el entrevistado abra la boca) y `vo/HA_t.wav` se recortó igual.
+- Hook A a **1,2x** por pedido de Camilo (imagen y voz juntas con atempo, sin cambiar el tono; `speed=1.2` y el texto del hook
+  hasta el s3 real con `hook_text_until=3.6`). Queda en ~25 s. B, C y D siguen a 1x (el HD conserva su acercamiento, que sí habla).

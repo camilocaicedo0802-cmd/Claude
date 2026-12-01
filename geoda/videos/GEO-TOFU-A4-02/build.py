@@ -37,7 +37,7 @@ base = dict(
     id='GEO_TOFU_A4_02', fmt='STREET', version=1, tmp=TMP, out_dir=OUT, vo_dir=VO,
     min_face=50, ai_label=False, hook_text_until=3.0, music=f'{AU}/music_805.mp3', music_vol=0.07,
     hooks={
-        'HA': dict(vo='HA', dur=vd('HA'), subs=False, text=('¿Cuántos desodorantes', 'compras al año?'),
+        'HA': dict(vo='HA', dur=round(B.dur_of(f'{VO}/HA_t.wav') + 0.02, 2), subs=False, text=('¿Cuántos desodorantes', 'compras al año?'),   # v2: termina con la pregunta (clip 0,23-2,44)
                    line='¿Cuántos desodorantes se compra usted en un año?'),
         'HB': dict(vo='HB', dur=vd('HB'), subs=False, text=('¿Cuánto gastas en', 'desodorante al año? $$$'),
                    line='¿Cuánta plata se le va en desodorante al año?'),
@@ -80,10 +80,9 @@ def build_shots(cfg, hk):
     w = lambda k: f'{HF}/{CL[k][0]}_0.mp4'
     ss = lambda k: round(CL[k][1] - (0.02 if k.startswith('H') else 0.05), 2)   # la voz entra +0,02 (hook) / +0,05 (cuerpo)
     sh = {}
-    # HA: plano completo hasta 2,35 s del clip; luego acercamiento a la presentadora (él abre la boca al final)
-    a = 2.35 - ss('HA')
-    sh['HA'] = [B.shot(T, 's42_ha_a', w('HA'), a, ss=ss('HA'), z0=1.0, z1=1.03) + (BOX['HA'],),
-                B.shot(T, f's42_ha_b_{d["HA"]:.2f}', w('HA'), d['HA'] - a, ss=2.35, z0=2.0, z1=2.05, fx=0.1, fy=0.44, sharpen=True) + (BOX['HA2'],)]
+    # HA v2 (Camilo): sin el acercamiento final (la presentadora salía callada); el plano completo termina con la pregunta,
+    # antes de que el entrevistado abra la boca (2,45 s del clip)
+    sh['HA'] = [B.shot(T, f's42_ha_{d["HA"]:.2f}', w('HA'), d['HA'], ss=ss('HA'), z0=1.0, z1=1.04) + (BOX['HA'],)]
     sh['HB'] = [B.shot(T, f's42_hb_{d["HB"]:.2f}', w('HB'), d['HB'], ss=ss('HB'), z0=1.0, z1=1.05) + (BOX['HB'],)]
     sh['HC'] = [B.shot(T, f's42_hc_{d["HC"]:.2f}', w('HC'), d['HC'], ss=ss('HC'), z0=1.0, z1=1.05) + (BOX['HC'],)]
     a = 3.35 - ss('HD')
@@ -115,5 +114,7 @@ if __name__ == '__main__':
     plan = {'HA': base, 'HB': base, 'HC': k5, 'HD': k5}
     for hk in sys.argv[1:] or list(plan):
         cfg = copy.deepcopy(plan[hk]); cfg['sfx'] = {hk: [(0.0, f'{AMB}/amb_calle_{hk}.mp3', 0.30)]}
+        if hk == 'HA':   # v2 (Camilo): el Hook A va a 1,2x (imagen y voz juntas, sin cambiar el tono); el texto del hook sigue hasta el s3 real
+            cfg.update(speed=1.2, hook_text_until=3.6, version=2)
         print(hk, 'dur %.1f' % (cfg['hooks'][hk]['dur'] + sum(r['dur'] for r in cfg['body'])))
         B.build(cfg, hk, build_shots(cfg, hk))
