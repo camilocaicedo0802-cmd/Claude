@@ -1,0 +1,880 @@
+[
+ {
+  "src_in": 0.64,
+  "src_out": 5.36,
+  "tl_in": 0.0,
+  "words": [
+   {
+    "text": "Oigan,",
+    "start": 0.722,
+    "end": 0.983
+   },
+   {
+    "text": "una",
+    "start": 1.164,
+    "end": 1.284
+   },
+   {
+    "text": "de",
+    "start": 1.324,
+    "end": 1.385
+   },
+   {
+    "text": "las",
+    "start": 1.405,
+    "end": 1.505
+   },
+   {
+    "text": "cosas",
+    "start": 1.545,
+    "end": 1.806
+   },
+   {
+    "text": "que",
+    "start": 1.846,
+    "end": 1.946
+   },
+   {
+    "text": "más",
+    "start": 2.107,
+    "end": 2.267
+   },
+   {
+    "text": "me",
+    "start": 2.308,
+    "end": 2.348
+   },
+   {
+    "text": "ha",
+    "start": 2.368,
+    "end": 2.408
+   },
+   {
+    "text": "llamado",
+    "start": 2.408,
+    "end": 2.689
+   },
+   {
+    "text": "la",
+    "start": 2.729,
+    "end": 2.769
+   },
+   {
+    "text": "atención",
+    "start": 2.809,
+    "end": 3.05
+   },
+   {
+    "text": "y",
+    "start": 3.07,
+    "end": 3.09
+   },
+   {
+    "text": "que",
+    "start": 3.933,
+    "end": 4.033
+   },
+   {
+    "text": "me",
+    "start": 4.153,
+    "end": 4.234
+   },
+   {
+    "text": "llena",
+    "start": 4.334,
+    "end": 4.635
+   },
+   {
+    "text": "mucho",
+    "start": 4.795,
+    "end": 5.237
+   }
+  ]
+ },
+ {
+  "src_in": 5.91,
+  "src_out": 6.93,
+  "tl_in": 4.72,
+  "words": [
+   {
+    "text": "de",
+    "start": 5.959,
+    "end": 6.039
+   },
+   {
+    "text": "ternura",
+    "start": 6.139,
+    "end": 6.781
+   }
+  ]
+ },
+ {
+  "src_in": 7.6,
+  "src_out": 10.7,
+  "tl_in": 5.74,
+  "words": [
+   {
+    "text": "y",
+    "start": 7.731,
+    "end": 7.751
+   },
+   {
+    "text": "de",
+    "start": 7.792,
+    "end": 7.872
+   },
+   {
+    "text": "gratitud",
+    "start": 7.932,
+    "end": 8.878
+   },
+   {
+    "text": "trabajando",
+    "start": 9.12,
+    "end": 9.542
+   },
+   {
+    "text": "con",
+    "start": 9.583,
+    "end": 9.703
+   },
+   {
+    "text": "marketing",
+    "start": 9.703,
+    "end": 10.186
+   },
+   {
+    "text": "es",
+    "start": 10.307,
+    "end": 10.428
+   },
+   {
+    "text": "que",
+    "start": 10.508,
+    "end": 10.589
+   }
+  ]
+ },
+ {
+  "src_in": 11.11,
+  "src_out": 16.58,
+  "tl_in": 8.84,
+  "words": [
+   {
+    "text": "muchas",
+    "start": 11.172,
+    "end": 11.452
+   },
+   {
+    "text": "personas",
+    "start": 11.472,
+    "end": 11.953
+   },
+   {
+    "text": "obviamente",
+    "start": 12.013,
+    "end": 12.494
+   },
+   {
+    "text": "tenemos",
+    "start": 12.794,
+    "end": 13.295
+   },
+   {
+    "text": "temor",
+    "start": 13.355,
+    "end": 13.776
+   },
+   {
+    "text": "a",
+    "start": 13.956,
+    "end": 13.976
+   },
+   {
+    "text": "la",
+    "start": 14.036,
+    "end": 14.076
+   },
+   {
+    "text": "imagen,",
+    "start": 14.136,
+    "end": 14.657
+   },
+   {
+    "text": "a",
+    "start": 14.797,
+    "end": 14.817
+   },
+   {
+    "text": "que",
+    "start": 14.898,
+    "end": 14.958
+   },
+   {
+    "text": "nos",
+    "start": 14.998,
+    "end": 15.138
+   },
+   {
+    "text": "vean,",
+    "start": 15.158,
+    "end": 15.458
+   },
+   {
+    "text": "a",
+    "start": 15.519,
+    "end": 15.539
+   },
+   {
+    "text": "cómo",
+    "start": 15.639,
+    "end": 15.819
+   },
+   {
+    "text": "vamos",
+    "start": 15.879,
+    "end": 16.079
+   },
+   {
+    "text": "a",
+    "start": 16.119,
+    "end": 16.139
+   },
+   {
+    "text": "salir",
+    "start": 16.18,
+    "end": 16.48
+   }
+  ]
+ },
+ {
+  "src_in": 17.84,
+  "src_out": 18.79,
+  "tl_in": 14.31,
+  "words": [
+   {
+    "text": "y",
+    "start": 17.982,
+    "end": 18.002
+   },
+   {
+    "text": "nos",
+    "start": 18.062,
+    "end": 18.223
+   },
+   {
+    "text": "cuesta",
+    "start": 18.303,
+    "end": 18.683
+   }
+  ]
+ },
+ {
+  "src_in": 19.2,
+  "src_out": 20.27,
+  "tl_in": 15.26,
+  "words": [
+   {
+    "text": "presentar",
+    "start": 19.224,
+    "end": 19.725
+   },
+   {
+    "text": "nuestra",
+    "start": 19.845,
+    "end": 20.185
+   }
+  ]
+ },
+ {
+  "src_in": 20.58,
+  "src_out": 21.25,
+  "tl_in": 16.33,
+  "words": [
+   {
+    "text": "imagen",
+    "start": 20.706,
+    "end": 21.147
+   }
+  ]
+ },
+ {
+  "src_in": 21.95,
+  "src_out": 23.52,
+  "tl_in": 17.0,
+  "words": [
+   {
+    "text": "al",
+    "start": 22.088,
+    "end": 22.168
+   },
+   {
+    "text": "mundo,",
+    "start": 22.208,
+    "end": 22.449
+   },
+   {
+    "text": "a",
+    "start": 22.489,
+    "end": 22.509
+   },
+   {
+    "text": "las",
+    "start": 22.529,
+    "end": 22.629
+   },
+   {
+    "text": "cámaras",
+    "start": 22.689,
+    "end": 23.089
+   },
+   {
+    "text": "y",
+    "start": 23.11,
+    "end": 23.13
+   },
+   {
+    "text": "a",
+    "start": 23.17,
+    "end": 23.19
+   },
+   {
+    "text": "todo.",
+    "start": 23.23,
+    "end": 23.41
+   }
+  ]
+ },
+ {
+  "src_in": 26.5,
+  "src_out": 27.94,
+  "tl_in": 18.57,
+  "words": [
+   {
+    "text": "por",
+    "start": 26.49,
+    "end": 26.571
+   },
+   {
+    "text": "lo",
+    "start": 26.591,
+    "end": 26.651
+   },
+   {
+    "text": "menos",
+    "start": 26.692,
+    "end": 26.873
+   },
+   {
+    "text": "hoy",
+    "start": 26.873,
+    "end": 26.994
+   },
+   {
+    "text": "estoy",
+    "start": 26.994,
+    "end": 27.155
+   },
+   {
+    "text": "presenciando",
+    "start": 27.175,
+    "end": 27.839
+   }
+  ]
+ },
+ {
+  "src_in": 28.3,
+  "src_out": 32.04,
+  "tl_in": 20.01,
+  "words": [
+   {
+    "text": "una",
+    "start": 28.364,
+    "end": 28.484
+   },
+   {
+    "text": "persona",
+    "start": 28.564,
+    "end": 29.005
+   },
+   {
+    "text": "que",
+    "start": 29.145,
+    "end": 29.266
+   },
+   {
+    "text": "no",
+    "start": 29.586,
+    "end": 29.706
+   },
+   {
+    "text": "importa",
+    "start": 29.787,
+    "end": 30.388
+   },
+   {
+    "text": "si",
+    "start": 30.648,
+    "end": 30.749
+   },
+   {
+    "text": "lo",
+    "start": 30.789,
+    "end": 30.849
+   },
+   {
+    "text": "haces",
+    "start": 30.869,
+    "end": 31.109
+   },
+   {
+    "text": "bien",
+    "start": 31.21,
+    "end": 31.49
+   },
+   {
+    "text": "o",
+    "start": 31.57,
+    "end": 31.59
+   },
+   {
+    "text": "mal",
+    "start": 31.691,
+    "end": 31.971
+   }
+  ]
+ },
+ {
+  "src_in": 32.67,
+  "src_out": 36.33,
+  "tl_in": 23.75,
+  "words": [
+   {
+    "text": "sino",
+    "start": 32.813,
+    "end": 33.114
+   },
+   {
+    "text": "el",
+    "start": 33.334,
+    "end": 33.454
+   },
+   {
+    "text": "amor",
+    "start": 33.494,
+    "end": 33.795
+   },
+   {
+    "text": "y",
+    "start": 33.835,
+    "end": 33.855
+   },
+   {
+    "text": "la",
+    "start": 33.895,
+    "end": 33.955
+   },
+   {
+    "text": "disposición",
+    "start": 34.015,
+    "end": 34.657
+   },
+   {
+    "text": "con",
+    "start": 34.817,
+    "end": 34.937
+   },
+   {
+    "text": "la",
+    "start": 34.977,
+    "end": 35.058
+   },
+   {
+    "text": "que",
+    "start": 35.138,
+    "end": 35.238
+   },
+   {
+    "text": "quieres",
+    "start": 35.398,
+    "end": 35.699
+   },
+   {
+    "text": "hacerlo",
+    "start": 35.739,
+    "end": 36.18
+   }
+  ]
+ },
+ {
+  "src_in": 38.14,
+  "src_out": 39.7,
+  "tl_in": 27.41,
+  "words": [
+   {
+    "text": "te",
+    "start": 38.196,
+    "end": 38.256
+   },
+   {
+    "text": "importa",
+    "start": 38.296,
+    "end": 38.577
+   },
+   {
+    "text": "tu",
+    "start": 38.637,
+    "end": 38.698
+   },
+   {
+    "text": "trabajo,",
+    "start": 38.758,
+    "end": 39.139
+   },
+   {
+    "text": "te",
+    "start": 39.219,
+    "end": 39.299
+   },
+   {
+    "text": "gusta",
+    "start": 39.339,
+    "end": 39.6
+   }
+  ]
+ },
+ {
+  "src_in": 45.94,
+  "src_out": 46.36,
+  "tl_in": 28.97,
+  "words": [
+   {
+    "text": "hay",
+    "start": 45.98,
+    "end": 46.32
+   }
+  ]
+ },
+ {
+  "src_in": 46.92,
+  "src_out": 48.7,
+  "tl_in": 29.39,
+  "words": [
+   {
+    "text": "penas,",
+    "start": 46.96,
+    "end": 47.5
+   },
+   {
+    "text": "sí,",
+    "start": 47.66,
+    "end": 48.0
+   },
+   {
+    "text": "hay",
+    "start": 48.1,
+    "end": 48.66
+   }
+  ]
+ },
+ {
+  "src_in": 48.97,
+  "src_out": 49.57,
+  "tl_in": 31.17,
+  "words": [
+   {
+    "text": "miedo,",
+    "start": 49.02,
+    "end": 49.52
+   }
+  ]
+ },
+ {
+  "src_in": 49.97,
+  "src_out": 50.37,
+  "tl_in": 31.77,
+  "words": [
+   {
+    "text": "pero",
+    "start": 50.012,
+    "end": 50.253
+   }
+  ]
+ },
+ {
+  "src_in": 51.67,
+  "src_out": 52.53,
+  "tl_in": 32.17,
+  "words": [
+   {
+    "text": "el",
+    "start": 51.778,
+    "end": 51.918
+   },
+   {
+    "text": "amor",
+    "start": 51.998,
+    "end": 52.53
+   }
+  ]
+ },
+ {
+  "src_in": 52.94,
+  "src_out": 54.49,
+  "tl_in": 33.03,
+  "words": [
+   {
+    "text": "con",
+    "start": 53.003,
+    "end": 53.144
+   },
+   {
+    "text": "lo",
+    "start": 53.204,
+    "end": 53.285
+   },
+   {
+    "text": "que",
+    "start": 53.385,
+    "end": 53.466
+   },
+   {
+    "text": "lo",
+    "start": 53.526,
+    "end": 53.607
+   },
+   {
+    "text": "quiere",
+    "start": 53.747,
+    "end": 54.009
+   },
+   {
+    "text": "hacer",
+    "start": 54.029,
+    "end": 54.431
+   }
+  ]
+ },
+ {
+  "src_in": 54.95,
+  "src_out": 56.0,
+  "tl_in": 34.58,
+  "words": [
+   {
+    "text": "es",
+    "start": 55.075,
+    "end": 55.196
+   },
+   {
+    "text": "muy",
+    "start": 55.316,
+    "end": 55.457
+   },
+   {
+    "text": "lindo",
+    "start": 55.558,
+    "end": 55.92
+   }
+  ]
+ },
+ {
+  "src_in": 59.07,
+  "src_out": 61.19,
+  "tl_in": 35.63,
+  "words": [
+   {
+    "text": "está",
+    "start": 59.187,
+    "end": 59.428
+   },
+   {
+    "text": "confiando",
+    "start": 59.509,
+    "end": 60.113
+   },
+   {
+    "text": "también",
+    "start": 60.173,
+    "end": 60.455
+   },
+   {
+    "text": "en",
+    "start": 60.495,
+    "end": 60.575
+   },
+   {
+    "text": "nosotros",
+    "start": 60.596,
+    "end": 61.179
+   }
+  ]
+ },
+ {
+  "src_in": 61.36,
+  "src_out": 62.36,
+  "tl_in": 37.75,
+  "words": [
+   {
+    "text": "como",
+    "start": 61.386,
+    "end": 61.63
+   },
+   {
+    "text": "su",
+    "start": 61.772,
+    "end": 61.853
+   },
+   {
+    "text": "equipo",
+    "start": 61.914,
+    "end": 62.319
+   }
+  ]
+ },
+ {
+  "src_in": 63.9,
+  "src_out": 65.38,
+  "tl_in": 38.75,
+  "words": [
+   {
+    "text": "no",
+    "start": 64.004,
+    "end": 64.085
+   },
+   {
+    "text": "lo",
+    "start": 64.146,
+    "end": 64.227
+   },
+   {
+    "text": "vamos",
+    "start": 64.267,
+    "end": 64.51
+   },
+   {
+    "text": "a",
+    "start": 64.551,
+    "end": 64.571
+   },
+   {
+    "text": "dejar",
+    "start": 64.591,
+    "end": 64.854
+   },
+   {
+    "text": "en",
+    "start": 64.975,
+    "end": 65.056
+   },
+   {
+    "text": "mal",
+    "start": 65.117,
+    "end": 65.319
+   }
+  ]
+ },
+ {
+  "src_in": 65.98,
+  "src_out": 67.42,
+  "tl_in": 40.23,
+  "words": [
+   {
+    "text": "vamos",
+    "start": 66.022,
+    "end": 66.223
+   },
+   {
+    "text": "a",
+    "start": 66.263,
+    "end": 66.283
+   },
+   {
+    "text": "tratar",
+    "start": 66.323,
+    "end": 66.624
+   },
+   {
+    "text": "de",
+    "start": 66.664,
+    "end": 66.724
+   },
+   {
+    "text": "que",
+    "start": 66.804,
+    "end": 66.905
+   },
+   {
+    "text": "le",
+    "start": 66.965,
+    "end": 67.025
+   },
+   {
+    "text": "salga",
+    "start": 67.065,
+    "end": 67.346
+   }
+  ]
+ },
+ {
+  "src_in": 68.23,
+  "src_out": 71.88,
+  "tl_in": 41.67,
+  "words": [
+   {
+    "text": "lo",
+    "start": 68.329,
+    "end": 68.409
+   },
+   {
+    "text": "más",
+    "start": 68.59,
+    "end": 68.79
+   },
+   {
+    "text": "perfecto",
+    "start": 68.871,
+    "end": 69.432
+   },
+   {
+    "text": "posible",
+    "start": 69.493,
+    "end": 69.994
+   },
+   {
+    "text": "porque",
+    "start": 70.195,
+    "end": 70.415
+   },
+   {
+    "text": "queremos",
+    "start": 70.475,
+    "end": 70.756
+   },
+   {
+    "text": "hacer",
+    "start": 70.756,
+    "end": 70.957
+   },
+   {
+    "text": "las",
+    "start": 70.977,
+    "end": 71.077
+   },
+   {
+    "text": "cosas",
+    "start": 71.117,
+    "end": 71.318
+   },
+   {
+    "text": "con",
+    "start": 71.338,
+    "end": 71.478
+   },
+   {
+    "text": "excelencia",
+    "start": 71.499,
+    "end": 71.88
+   }
+  ]
+ }
+]

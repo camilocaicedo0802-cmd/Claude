@@ -1,0 +1,275 @@
+[
+ {
+  "text": " Aquí",
+  "startMs": 0,
+  "endMs": 1840,
+  "timestampMs": 920,
+  "confidence": 0.205
+ },
+ {
+  "text": " están",
+  "startMs": 1840,
+  "endMs": 2340,
+  "timestampMs": 2090,
+  "confidence": 0.628
+ },
+ {
+  "text": " disquechándole",
+  "startMs": 2340,
+  "endMs": 3300,
+  "timestampMs": 2820,
+  "confidence": 0.71
+ },
+ {
+  "text": " gasolina",
+  "startMs": 3300,
+  "endMs": 3960,
+  "timestampMs": 3630,
+  "confidence": 0.98
+ },
+ {
+  "text": " Audi",
+  "startMs": 3960,
+  "endMs": 5500,
+  "timestampMs": 4730,
+  "confidence": 0.312
+ },
+ {
+  "text": " Tesla",
+  "startMs": 5500,
+  "endMs": 6820,
+  "timestampMs": 6160,
+  "confidence": 0.653
+ },
+ {
+  "text": " El",
+  "startMs": 11380,
+  "endMs": 12300,
+  "timestampMs": 11840,
+  "confidence": 0.685
+ },
+ {
+  "text": " video",
+  "startMs": 12300,
+  "endMs": 13220,
+  "timestampMs": 12760,
+  "confidence": 0.903
+ },
+ {
+  "text": " Tratamos",
+  "startMs": 13220,
+  "endMs": 14360,
+  "timestampMs": 13790,
+  "confidence": 0.734
+ },
+ {
+  "text": " de",
+  "startMs": 14360,
+  "endMs": 14500,
+  "timestampMs": 14430,
+  "confidence": 0.997
+ },
+ {
+  "text": " que",
+  "startMs": 14500,
+  "endMs": 14600,
+  "timestampMs": 14550,
+  "confidence": 0.999
+ },
+ {
+  "text": " sea",
+  "startMs": 14600,
+  "endMs": 14860,
+  "timestampMs": 14730,
+  "confidence": 0.998
+ },
+ {
+  "text": " chistoso",
+  "startMs": 14860,
+  "endMs": 15440,
+  "timestampMs": 15150,
+  "confidence": 0.998
+ },
+ {
+  "text": " Pues",
+  "startMs": 16460,
+  "endMs": 17380,
+  "timestampMs": 16920,
+  "confidence": 0.992
+ },
+ {
+  "text": " obviamente",
+  "startMs": 17380,
+  "endMs": 17940,
+  "timestampMs": 17660,
+  "confidence": 0.92
+ },
+ {
+  "text": " al",
+  "startMs": 17940,
+  "endMs": 18300,
+  "timestampMs": 18120,
+  "confidence": 0.411
+ },
+ {
+  "text": " Tesla",
+  "startMs": 18300,
+  "endMs": 18500,
+  "timestampMs": 18400,
+  "confidence": 0.998
+ },
+ {
+  "text": " no",
+  "startMs": 18500,
+  "endMs": 19000,
+  "timestampMs": 18750,
+  "confidence": 0.707
+ },
+ {
+  "text": " se",
+  "startMs": 19000,
+  "endMs": 19280,
+  "timestampMs": 19140,
+  "confidence": 0.967
+ },
+ {
+  "text": " le",
+  "startMs": 19280,
+  "endMs": 19440,
+  "timestampMs": 19360,
+  "confidence": 0.999
+ },
+ {
+  "text": " aplica",
+  "startMs": 19440,
+  "endMs": 19860,
+  "timestampMs": 19650,
+  "confidence": 0.99
+ },
+ {
+  "text": " Gasolina,",
+  "startMs": 19860,
+  "endMs": 20880,
+  "timestampMs": 20370,
+  "confidence": 0.809
+ },
+ {
+  "text": " aunque",
+  "startMs": 20880,
+  "endMs": 21280,
+  "timestampMs": 21080,
+  "confidence": 1.0
+ },
+ {
+  "text": " he",
+  "startMs": 21280,
+  "endMs": 21440,
+  "timestampMs": 21360,
+  "confidence": 0.963
+ },
+ {
+  "text": " visto",
+  "startMs": 21440,
+  "endMs": 21680,
+  "timestampMs": 21560,
+  "confidence": 1.0
+ },
+ {
+  "text": " Rildon",
+  "startMs": 21680,
+  "endMs": 22140,
+  "timestampMs": 21910,
+  "confidence": 0.403
+ },
+ {
+  "text": " decir",
+  "startMs": 22140,
+  "endMs": 22400,
+  "timestampMs": 22270,
+  "confidence": 0.858
+ },
+ {
+  "text": " Escríbenos",
+  "startMs": 22400,
+  "endMs": 23360,
+  "timestampMs": 22880,
+  "confidence": 0.836
+ },
+ {
+  "text": " ahora",
+  "startMs": 23360,
+  "endMs": 23640,
+  "timestampMs": 23500,
+  "confidence": 0.999
+ },
+ {
+  "text": " Y",
+  "startMs": 23640,
+  "endMs": 24300,
+  "timestampMs": 23970,
+  "confidence": 0.897
+ },
+ {
+  "text": " ven,",
+  "startMs": 24300,
+  "endMs": 24560,
+  "timestampMs": 24430,
+  "confidence": 0.97
+ },
+ {
+  "text": " llámanos",
+  "startMs": 24660,
+  "endMs": 25260,
+  "timestampMs": 24960,
+  "confidence": 0.917
+ },
+ {
+  "text": " Posiblemente",
+  "startMs": 25260,
+  "endMs": 26960,
+  "timestampMs": 26110,
+  "confidence": 0.992
+ },
+ {
+  "text": " hoy",
+  "startMs": 26960,
+  "endMs": 27260,
+  "timestampMs": 27110,
+  "confidence": 0.99
+ },
+ {
+  "text": " te",
+  "startMs": 27260,
+  "endMs": 27480,
+  "timestampMs": 27370,
+  "confidence": 0.995
+ },
+ {
+  "text": " llevas",
+  "startMs": 27480,
+  "endMs": 27840,
+  "timestampMs": 27660,
+  "confidence": 0.995
+ },
+ {
+  "text": " uno",
+  "startMs": 27840,
+  "endMs": 28200,
+  "timestampMs": 28020,
+  "confidence": 0.7
+ },
+ {
+  "text": " conduciendo",
+  "startMs": 28200,
+  "endMs": 28880,
+  "timestampMs": 28540,
+  "confidence": 0.849
+ },
+ {
+  "text": " Solamente",
+  "startMs": 28880,
+  "endMs": 29820,
+  "timestampMs": 29350,
+  "confidence": 0.686
+ }
+]

@@ -1,0 +1,3397 @@
+{
+ "fps": 30,
+ "total": 1394,
+ "voice": {
+  "file": "recap/clips/IMG_7945.mp4",
+  "wav": "recap/clips/IMG_7945.wav",
+  "fg": "recap/clips/IMG_7945_fg.webm",
+  "pieces": [
+   {
+    "i": 0,
+    "from_": 0,
+    "dur": 142,
+    "srcIn": 0.64,
+    "srcOut": 5.36,
+    "zoom": 1.0
+   },
+   {
+    "i": 1,
+    "from_": 142,
+    "dur": 30,
+    "srcIn": 5.91,
+    "srcOut": 6.93,
+    "zoom": 1.12
+   },
+   {
+    "i": 2,
+    "from_": 172,
+    "dur": 93,
+    "srcIn": 7.6,
+    "srcOut": 10.7,
+    "zoom": 1.0
+   },
+   {
+    "i": 3,
+    "from_": 265,
+    "dur": 164,
+    "srcIn": 11.11,
+    "srcOut": 16.58,
+    "zoom": 1.12
+   },
+   {
+    "i": 4,
+    "from_": 429,
+    "dur": 29,
+    "srcIn": 17.84,
+    "srcOut": 18.79,
+    "zoom": 1.0
+   },
+   {
+    "i": 5,
+    "from_": 458,
+    "dur": 32,
+    "srcIn": 19.2,
+    "srcOut": 20.27,
+    "zoom": 1.12
+   },
+   {
+    "i": 6,
+    "from_": 490,
+    "dur": 20,
+    "srcIn": 20.58,
+    "srcOut": 21.25,
+    "zoom": 1.0
+   },
+   {
+    "i": 7,
+    "from_": 510,
+    "dur": 47,
+    "srcIn": 21.95,
+    "srcOut": 23.52,
+    "zoom": 1.12
+   },
+   {
+    "i": 8,
+    "from_": 557,
+    "dur": 43,
+    "srcIn": 26.5,
+    "srcOut": 27.94,
+    "zoom": 1.0
+   },
+   {
+    "i": 9,
+    "from_": 600,
+    "dur": 112,
+    "srcIn": 28.3,
+    "srcOut": 32.04,
+    "zoom": 1.12
+   },
+   {
+    "i": 10,
+    "from_": 712,
+    "dur": 110,
+    "srcIn": 32.67,
+    "srcOut": 36.33,
+    "zoom": 1.0
+   },
+   {
+    "i": 11,
+    "from_": 822,
+    "dur": 47,
+    "srcIn": 38.14,
+    "srcOut": 39.7,
+    "zoom": 1.12
+   },
+   {
+    "i": 12,
+    "from_": 869,
+    "dur": 13,
+    "srcIn": 45.94,
+    "srcOut": 46.36,
+    "zoom": 1.0
+   },
+   {
+    "i": 13,
+    "from_": 882,
+    "dur": 53,
+    "srcIn": 46.92,
+    "srcOut": 48.7,
+    "zoom": 1.12
+   },
+   {
+    "i": 14,
+    "from_": 935,
+    "dur": 18,
+    "srcIn": 48.97,
+    "srcOut": 49.57,
+    "zoom": 1.0
+   },
+   {
+    "i": 15,
+    "from_": 953,
+    "dur": 12,
+    "srcIn": 49.97,
+    "srcOut": 50.37,
+    "zoom": 1.12
+   },
+   {
+    "i": 16,
+    "from_": 965,
+    "dur": 26,
+    "srcIn": 51.67,
+    "srcOut": 52.53,
+    "zoom": 1.0
+   },
+   {
+    "i": 17,
+    "from_": 991,
+    "dur": 46,
+    "srcIn": 52.94,
+    "srcOut": 54.49,
+    "zoom": 1.12
+   },
+   {
+    "i": 18,
+    "from_": 1037,
+    "dur": 32,
+    "srcIn": 54.95,
+    "srcOut": 56.0,
+    "zoom": 1.0
+   },
+   {
+    "i": 19,
+    "from_": 1069,
+    "dur": 63,
+    "srcIn": 59.07,
+    "srcOut": 61.19,
+    "zoom": 1.12
+   },
+   {
+    "i": 20,
+    "from_": 1132,
+    "dur": 30,
+    "srcIn": 61.36,
+    "srcOut": 62.36,
+    "zoom": 1.0
+   },
+   {
+    "i": 21,
+    "from_": 1162,
+    "dur": 45,
+    "srcIn": 63.9,
+    "srcOut": 65.38,
+    "zoom": 1.12
+   },
+   {
+    "i": 22,
+    "from_": 1207,
+    "dur": 43,
+    "srcIn": 65.98,
+    "srcOut": 67.42,
+    "zoom": 1.0
+   },
+   {
+    "i": 23,
+    "from_": 1250,
+    "dur": 110,
+    "srcIn": 68.23,
+    "srcOut": 71.88,
+    "zoom": 1.12
+   }
+  ]
+ },
+ "broll": [
+  {
+   "file": "recap/clips/IMG_7932.mp4",
+   "trim": 276,
+   "from_": 217,
+   "dur": 36,
+   "push": 1.06
+  },
+  {
+   "file": "recap/clips/IMG_7951.mp4",
+   "trim": 132,
+   "from_": 378,
+   "dur": 51,
+   "push": 1.06
+  },
+  {
+   "file": "recap/clips/IMG_7940.mp4",
+   "trim": 3,
+   "from_": 514,
+   "dur": 18,
+   "push": 1.06
+  },
+  {
+   "file": "recap/clips/IMG_7932.mp4",
+   "trim": 402,
+   "from_": 532,
+   "dur": 26,
+   "push": 1.06
+  },
+  {
+   "file": "recap/clips/IMG_7943.mp4",
+   "trim": 66,
+   "from_": 601,
+   "dur": 69,
+   "push": 1.06
+  },
+  {
+   "file": "recap/clips/IMG_7940.mp4",
+   "trim": 108,
+   "from_": 670,
+   "dur": 46,
+   "push": 1.06
+  },
+  {
+   "file": "recap/clips/IMG_7951.mp4",
+   "trim": 168,
+   "from_": 776,
+   "dur": 45,
+   "push": 1.06
+  },
+  {
+   "file": "recap/clips/IMG_7932.mp4",
+   "trim": 726,
+   "from_": 992,
+   "dur": 47,
+   "push": 1.06
+  },
+  {
+   "file": "recap/clips/IMG_7932.mp4",
+   "trim": 36,
+   "from_": 1132,
+   "dur": 32,
+   "push": 1.06
+  },
+  {
+   "file": "recap/clips/IMG_7944.mp4",
+   "trim": 6,
+   "from_": 1165,
+   "dur": 43,
+   "push": 1.06
+  },
+  {
+   "file": "recap/clips/IMG_7932.mp4",
+   "trim": 609,
+   "from_": 1252,
+   "dur": 56,
+   "push": 1.06
+  },
+  {
+   "file": "recap/clips/IMG_7932.mp4",
+   "trim": 288,
+   "from_": 1362,
+   "dur": 32,
+   "push": 1.1
+  }
+ ],
+ "fg": [
+  {
+   "from_": 65,
+   "dur": 33,
+   "file": "recap/clips/fg_0.webm"
+  },
+  {
+   "from_": 332,
+   "dur": 46,
+   "file": "recap/clips/fg_1.webm"
+  },
+  {
+   "from_": 736,
+   "dur": 40,
+   "file": "recap/clips/fg_2.webm"
+  },
+  {
+   "from_": 936,
+   "dur": 18,
+   "file": "recap/clips/fg_3.webm"
+  },
+  {
+   "from_": 974,
+   "dur": 18,
+   "file": "recap/clips/fg_4.webm"
+  },
+  {
+   "from_": 1082,
+   "dur": 50,
+   "file": "recap/clips/fg_5.webm"
+  },
+  {
+   "from_": 1348,
+   "dur": 14,
+   "file": "recap/clips/fg_6.webm"
+  }
+ ],
+ "texts": [
+  {
+   "text": "Oigan,",
+   "font": "black",
+   "size": 250,
+   "x": 540,
+   "y": 1240,
+   "from_": 2,
+   "to": 15,
+   "fill": "lilac",
+   "align": "center",
+   "enter": "rise",
+   "exit": "blur",
+   "behind": false,
+   "opacity": 1.0,
+   "tremble": false,
+   "shine": false,
+   "glow": null,
+   "strike": null,
+   "letters": false,
+   "tilt": -18,
+   "drift": 0.03,
+   "track": 0.0,
+   "covers": [
+    0,
+    15
+   ],
+   "sfx": "big"
+  },
+  {
+   "text": "una de las cosas",
+   "font": "thin",
+   "size": 70,
+   "x": 120,
+   "y": 1080,
+   "from_": 15,
+   "to": 72,
+   "fill": "white",
+   "align": "left",
+   "enter": "tilt",
+   "exit": "blur",
+   "behind": false,
+   "opacity": 1.0,
+   "tremble": false,
+   "shine": false,
+   "glow": null,
+   "strike": null,
+   "letters": false,
+   "tilt": 0,
+   "drift": 0.03,
+   "track": 0.0,
+   "covers": [
+    15,
+    36
+   ],
+   "sfx": "type"
+  },
+  {
+   "text": "que más me ha llamado la",
+   "font": "thin",
+   "size": 62,
+   "x": 960,
+   "y": 1180,
+   "from_": 36,
+   "to": 72,
+   "fill": "white",
+   "align": "right",
+   "enter": "tilt",
+   "exit": "blur",
+   "behind": false,
+   "opacity": 1.0,
+   "tremble": false,
+   "shine": false,
+   "glow": null,
+   "strike": null,
+   "letters": false,
+   "tilt": 0,
+   "drift": 0.03,
+   "track": 0.0,
+   "covers": [
+    36,
+    65
+   ],
+   "sfx": "type"
+  },
+  {
+   "text": "atención",
+   "font": "serifI",
+   "size": 300,
+   "x": 540,
+   "y": 560,
+   "from_": 65,
+   "to": 98,
+   "fill": "ocean",
+   "align": "center",
+   "enter": "zoomBlur",
+   "exit": "blur",
+   "behind": true,
+   "opacity": 1.0,
+   "tremble": false,
+   "shine": false,
+   "glow": null,
+   "strike": null,
+   "letters": false,
+   "tilt": 0,
+   "drift": 0.03,
+   "track": 0.0,
+   "covers": [
+    65,
+    68
+   ],
+   "sfx": "big"
+  },
+  {
+   "text": "de",
+   "font": "thin",
+   "size": 70,
+   "x": 250,
+   "y": 1110,
+   "from_": 143,
+   "to": 175,
+   "fill": "white",
+   "align": "left",
+   "enter": "tilt",
+   "exit": "blur",
+   "behind": false,
+   "opacity": 1.0,
+   "tremble": false,
+   "shine": false,
+   "glow": null,
+   "strike": null,
+   "letters": false,
+   "tilt": 0,
+   "drift": 0.03,
+   "track": 0.0,
+   "covers": [
+    143,
+    145
+   ],
+   "sfx": "type"
+  },
+  {
+   "text": "ternura",
+   "font": "serifI",
+   "size": 280,
+   "x": 540,
+   "y": 1300,
+   "from_": 148,
+   "to": 175,
+   "fill": "rose",
+   "align": "center",
+   "enter": "letters",
+   "exit": "blur",
+   "behind": false,
+   "opacity": 1.0,
+   "tremble": false,
+   "shine": false,
+   "glow": null,
+   "strike": null,
+   "letters": true,
+   "tilt": 0,
+   "drift": 0.03,
+   "track": 0.0,
+   "covers": [
+    148,
+    151
+   ],
+   "sfx": "big"
+  },
+  {
+   "text": "y de",
+   "font": "thin",
+   "size": 70,
+   "x": 200,
+   "y": 1110,
+   "from_": 175,
+   "to": 217,
+   "fill": "white",
+   "align": "left",
+   "enter": "tilt",
+   "exit": "blur",
+   "behind": false,
+   "opacity": 1.0,
+   "tremble": false,
+   "shine": false,
+   "glow": null,
+   "strike": null,
+   "letters": false,
+   "tilt": 0,
+   "drift": 0.03,
+   "track": 0.0,
+   "covers": [
+    175,
+    181
+   ],
+   "sfx": "type"
+  },
+  {
+   "text": "gratitud.",
+   "font": "serifI",
+   "size": 270,
+   "x": 540,
+   "y": 1300,
+   "from_": 181,
+   "to": 217,
+   "fill": "gold",
+   "align": "center",
+   "enter": "letters",
+   "exit": "blur",
+   "behind": false,
+   "opacity": 1.0,
+   "tremble": false,
+   "shine": true,
+   "glow": null,
+   "strike": null,
+   "letters": true,
+   "tilt": 0,
+   "drift": 0.03,
+   "track": 0.0,
+   "covers": [
+    181,
+    184
+   ],
+   "sfx": "big"
+  },
+  {
+   "text": "trabajando con",
+   "font": "medium",
+   "size": 70,
+   "x": 110,
+   "y": 1130,
+   "from_": 217,
+   "to": 253,
+   "fill": "white",
+   "align": "left",
+   "enter": "slideL",
+   "exit": "blur",
+   "behind": false,
+   "opacity": 1.0,
+   "tremble": false,
+   "shine": false,
+   "glow": null,
+   "strike": null,
+   "letters": false,
+   "tilt": 0,
+   "drift": 0.03,
+   "track": 0.0,
+   "covers": [
+    217,
+    235
+   ],
+   "sfx": "type"
+  },
+  {
+   "text": "MARKETING",
+   "font": "black",
+   "size": 190,
+   "x": 540,
+   "y": 1310,
+   "from_": 235,
+   "to": 253,
+   "fill": "teal",
+   "align": "center",
+   "enter": "slideL",
+   "exit": "blur",
+   "behind": false,
+   "opacity": 1.0,
+   "tremble": false,
+   "shine": false,
+   "glow": null,
+   "strike": null,
+   "letters": false,
+   "tilt": 0,
+   "drift": 0.03,
+   "track": -0.01,
+   "covers": [
+    235,
+    238
+   ],
+   "sfx": "big"
+  },
+  {
+   "text": "tenemos",
+   "font": "thin",
+   "size": 66,
+   "x": 540,
+   "y": 175,
+   "from_": 315,
+   "to": 378,
+   "fill": "white",
+   "align": "center",
+   "enter": "tilt",
+   "exit": "blur",
+   "behind": false,
+   "opacity": 1.0,
+   "tremble": false,
+   "shine": false,
+   "glow": null,
+   "strike": null,
+   "letters": false,
+   "tilt": 0,
+   "drift": 0.03,
+   "track": 0.0,
+   "covers": [
+    315,
+    332
+   ],
+   "sfx": "type"
+  },
+  {
+   "text": "temor",
+   "font": "serif",
+   "size": 360,
+   "x": 540,
+   "y": 520,
+   "from_": 332,
+   "to": 378,
+   "fill": "ink",
+   "align": "center",
+   "enter": "zoomBlur",
+   "exit": "blur",
+   "behind": true,
+   "opacity": 1.0,
+   "tremble": true,
+   "shine": false,
+   "glow": null,
+   "strike": null,
+   "letters": false,
+   "tilt": 0,
+   "drift": 0.03,
+   "track": 0.0,
+   "covers": [
+    332,
+    335
+   ],
+   "sfx": "big"
+  },
+  {
+   "text": "a la imagen",
+   "font": "medium",
+   "size": 72,
+   "x": 540,
+   "y": 1150,
+   "from_": 350,
+   "to": 378,
+   "fill": "white",
+   "align": "center",
+   "enter": "rise",
+   "exit": "blur",
+   "behind": false,
+   "opacity": 1.0,
+   "tremble": false,
+   "shine": false,
+   "glow": null,
+   "strike": null,
+   "letters": false,
+   "tilt": 0,
+   "drift": 0.03,
+   "track": 0.0,
+   "covers": [
+    350,
+    378
+   ],
+   "sfx": "type"
+  },
+  {
+   "text": "nos cuesta",
+   "font": "medium",
+   "size": 72,
+   "x": 540,
+   "y": 1150,
+   "from_": 435,
+   "to": 458,
+   "fill": "white",
+   "align": "center",
+   "enter": "rise",
+   "exit": "blur",
+   "behind": false,
+   "opacity": 1.0,
+   "tremble": false,
+   "shine": false,
+   "glow": null,
+   "strike": null,
+   "letters": false,
+   "tilt": 0,
+   "drift": 0.03,
+   "track": 0.0,
+   "covers": [
+    433,
+    458
+   ],
+   "sfx": "type"
+  },
+  {
+   "text": "presentar nuestra",
+   "font": "thin",
+   "size": 68,
+   "x": 540,
+   "y": 1080,
+   "from_": 458,
+   "to": 514,
+   "fill": "white",
+   "align": "center",
+   "enter": "tilt",
+   "exit": "blur",
+   "behind": false,
+   "opacity": 1.0,
+   "tremble": false,
+   "shine": false,
+   "glow": null,
+   "strike": null,
+   "letters": false,
+   "tilt": 0,
+   "drift": 0.03,
+   "track": 0.0,
+   "covers": [
+    458,
+    493
+   ],
+   "sfx": "type"
+  },
+  {
+   "text": "imagen",
+   "font": "serifI",
+   "size": 310,
+   "x": 540,
+   "y": 1320,
+   "from_": 493,
+   "to": 514,
+   "fill": "ocean",
+   "align": "center",
+   "enter": "zoomBlur",
+   "exit": "blur",
+   "behind": false,
+   "opacity": 1.0,
+   "tremble": false,
+   "shine": true,
+   "glow": null,
+   "strike": null,
+   "letters": false,
+   "tilt": 0,
+   "drift": 0.03,
+   "track": 0.0,
+   "covers": [
+    493,
+    496
+   ],
+   "sfx": "big"
+  },
+  {
+   "text": "al mundo,",
+   "font": "medium",
+   "size": 84,
+   "x": 150,
+   "y": 1000,
+   "from_": 514,
+   "to": 558,
+   "fill": "white",
+   "align": "left",
+   "enter": "slideL",
+   "exit": "blur",
+   "behind": false,
+   "opacity": 1.0,
+   "tremble": false,
+   "shine": false,
+   "glow": null,
+   "strike": null,
+   "letters": false,
+   "tilt": 0,
+   "drift": 0.03,
+   "track": 0.0,
+   "covers": [
+    514,
+    526
+   ],
+   "sfx": "type"
+  },
+  {
+   "text": "a las cámaras",
+   "font": "black",
+   "size": 150,
+   "x": 540,
+   "y": 1180,
+   "from_": 527,
+   "to": 558,
+   "fill": "white",
+   "align": "center",
+   "enter": "rise",
+   "exit": "blur",
+   "behind": false,
+   "opacity": 1.0,
+   "tremble": false,
+   "shine": false,
+   "glow": null,
+   "strike": null,
+   "letters": false,
+   "tilt": 0,
+   "drift": 0.03,
+   "track": 0.0,
+   "covers": [
+    526,
+    544
+   ],
+   "sfx": "big"
+  },
+  {
+   "text": "y a todo.",
+   "font": "thin",
+   "size": 72,
+   "x": 930,
+   "y": 1330,
+   "from_": 544,
+   "to": 558,
+   "fill": "white",
+   "align": "right",
+   "enter": "tilt",
+   "exit": "blur",
+   "behind": false,
+   "opacity": 1.0,
+   "tremble": false,
+   "shine": false,
+   "glow": null,
+   "strike": null,
+   "letters": false,
+   "tilt": 0,
+   "drift": 0.03,
+   "track": 0.0,
+   "covers": [
+    544,
+    554
+   ],
+   "sfx": "type"
+  },
+  {
+   "text": "por lo menos hoy estoy",
+   "font": "thin",
+   "size": 64,
+   "x": 540,
+   "y": 1080,
+   "from_": 556,
+   "to": 601,
+   "fill": "white",
+   "align": "center",
+   "enter": "tilt",
+   "exit": "blur",
+   "behind": false,
+   "opacity": 1.0,
+   "tremble": false,
+   "shine": false,
+   "glow": null,
+   "strike": null,
+   "letters": false,
+   "tilt": 0,
+   "drift": 0.03,
+   "track": 0.0,
+   "covers": [
+    556,
+    577
+   ],
+   "sfx": "type"
+  },
+  {
+   "text": "presenciando",
+   "font": "serifI",
+   "size": 190,
+   "x": 540,
+   "y": 1250,
+   "from_": 577,
+   "to": 601,
+   "fill": "pearl",
+   "align": "center",
+   "enter": "letters",
+   "exit": "blur",
+   "behind": false,
+   "opacity": 1.0,
+   "tremble": false,
+   "shine": false,
+   "glow": null,
+   "strike": null,
+   "letters": true,
+   "tilt": 0,
+   "drift": 0.03,
+   "track": 0.0,
+   "covers": [
+    577,
+    580
+   ],
+   "sfx": "big"
+  },
+  {
+   "text": "UNA PERSONA",
+   "font": "black",
+   "size": 160,
+   "x": 540,
+   "y": 1200,
+   "from_": 601,
+   "to": 625,
+   "fill": "gold",
+   "align": "center",
+   "enter": "slideR",
+   "exit": "blur",
+   "behind": false,
+   "opacity": 1.0,
+   "tremble": false,
+   "shine": true,
+   "glow": null,
+   "strike": null,
+   "letters": false,
+   "tilt": 0,
+   "drift": 0.03,
+   "track": 0.0,
+   "covers": [
+    601,
+    625
+   ],
+   "sfx": "big"
+  },
+  {
+   "text": "que no importa si lo haces",
+   "font": "thin",
+   "size": 70,
+   "x": 540,
+   "y": 1010,
+   "from_": 625,
+   "to": 718,
+   "fill": "white",
+   "align": "center",
+   "enter": "tilt",
+   "exit": "blur",
+   "behind": false,
+   "opacity": 1.0,
+   "tremble": false,
+   "shine": false,
+   "glow": null,
+   "strike": null,
+   "letters": false,
+   "tilt": 0,
+   "drift": 0.03,
+   "track": 0.0,
+   "covers": [
+    625,
+    687
+   ],
+   "sfx": "type"
+  },
+  {
+   "text": "bien",
+   "font": "serifI",
+   "size": 230,
+   "x": 330,
+   "y": 1180,
+   "from_": 687,
+   "to": 718,
+   "fill": "pearl",
+   "align": "center",
+   "enter": "zoomBlur",
+   "exit": "blur",
+   "behind": false,
+   "opacity": 1.0,
+   "tremble": false,
+   "shine": false,
+   "glow": null,
+   "strike": null,
+   "letters": false,
+   "tilt": 0,
+   "drift": 0.03,
+   "track": 0.0,
+   "covers": [
+    687,
+    698
+   ],
+   "sfx": "big"
+  },
+  {
+   "text": "o",
+   "font": "medium",
+   "size": 96,
+   "x": 560,
+   "y": 1300,
+   "from_": 698,
+   "to": 718,
+   "fill": "white",
+   "align": "center",
+   "enter": "tilt",
+   "exit": "blur",
+   "behind": false,
+   "opacity": 1.0,
+   "tremble": false,
+   "shine": false,
+   "glow": null,
+   "strike": null,
+   "letters": false,
+   "tilt": 0,
+   "drift": 0.03,
+   "track": 0.0,
+   "covers": [
+    698,
+    701
+   ],
+   "sfx": null
+  },
+  {
+   "text": "mal",
+   "font": "serifI",
+   "size": 230,
+   "x": 770,
+   "y": 1420,
+   "from_": 701,
+   "to": 718,
+   "fill": "pearl",
+   "align": "center",
+   "enter": "zoomBlur",
+   "exit": "blur",
+   "behind": false,
+   "opacity": 1.0,
+   "tremble": false,
+   "shine": false,
+   "glow": null,
+   "strike": 705,
+   "letters": false,
+   "tilt": 0,
+   "drift": 0.03,
+   "track": 0.0,
+   "covers": [
+    701,
+    704
+   ],
+   "sfx": "big"
+  },
+  {
+   "text": "sino el",
+   "font": "thin",
+   "size": 72,
+   "x": 540,
+   "y": 165,
+   "from_": 716,
+   "to": 776,
+   "fill": "white",
+   "align": "center",
+   "enter": "tilt",
+   "exit": "blur",
+   "behind": false,
+   "opacity": 1.0,
+   "tremble": false,
+   "shine": false,
+   "glow": null,
+   "strike": null,
+   "letters": false,
+   "tilt": 0,
+   "drift": 0.03,
+   "track": 0.0,
+   "covers": [
+    716,
+    736
+   ],
+   "sfx": "type"
+  },
+  {
+   "text": "AMOR",
+   "font": "black",
+   "size": 330,
+   "x": 540,
+   "y": 520,
+   "from_": 736,
+   "to": 776,
+   "fill": "neon",
+   "align": "center",
+   "enter": "rise",
+   "exit": "blur",
+   "behind": true,
+   "opacity": 1.0,
+   "tremble": false,
+   "shine": false,
+   "glow": "pink",
+   "strike": null,
+   "letters": false,
+   "tilt": 0,
+   "drift": 0.03,
+   "track": 0.0,
+   "covers": [
+    736,
+    739
+   ],
+   "sfx": "drop"
+  },
+  {
+   "text": "y la",
+   "font": "thin",
+   "size": 68,
+   "x": 200,
+   "y": 1090,
+   "from_": 746,
+   "to": 776,
+   "fill": "white",
+   "align": "left",
+   "enter": "tilt",
+   "exit": "blur",
+   "behind": false,
+   "opacity": 1.0,
+   "tremble": false,
+   "shine": false,
+   "glow": null,
+   "strike": null,
+   "letters": false,
+   "tilt": 0,
+   "drift": 0.03,
+   "track": 0.0,
+   "covers": [
+    746,
+    752
+   ],
+   "sfx": "type"
+  },
+  {
+   "text": "disposición",
+   "font": "serifI",
+   "size": 200,
+   "x": 540,
+   "y": 1260,
+   "from_": 752,
+   "to": 776,
+   "fill": "ocean",
+   "align": "center",
+   "enter": "letters",
+   "exit": "blur",
+   "behind": false,
+   "opacity": 1.0,
+   "tremble": false,
+   "shine": true,
+   "glow": null,
+   "strike": null,
+   "letters": true,
+   "tilt": 0,
+   "drift": 0.03,
+   "track": 0.0,
+   "covers": [
+    752,
+    755
+   ],
+   "sfx": "big"
+  },
+  {
+   "text": "con la que quieres",
+   "font": "thin",
+   "size": 66,
+   "x": 540,
+   "y": 1060,
+   "from_": 776,
+   "to": 821,
+   "fill": "white",
+   "align": "center",
+   "enter": "tilt",
+   "exit": "blur",
+   "behind": false,
+   "opacity": 1.0,
+   "tremble": false,
+   "shine": false,
+   "glow": null,
+   "strike": null,
+   "letters": false,
+   "tilt": 0,
+   "drift": 0.03,
+   "track": 0.0,
+   "covers": [
+    776,
+    804
+   ],
+   "sfx": "type"
+  },
+  {
+   "text": "hacerlo",
+   "font": "black",
+   "size": 170,
+   "x": 540,
+   "y": 1240,
+   "from_": 804,
+   "to": 821,
+   "fill": "white",
+   "align": "center",
+   "enter": "slideL",
+   "exit": "blur",
+   "behind": false,
+   "opacity": 1.0,
+   "tremble": false,
+   "shine": false,
+   "glow": null,
+   "strike": null,
+   "letters": false,
+   "tilt": 0,
+   "drift": 0.03,
+   "track": 0.0,
+   "covers": [
+    804,
+    807
+   ],
+   "sfx": "big"
+  },
+  {
+   "text": "te importa",
+   "font": "thin",
+   "size": 68,
+   "x": 540,
+   "y": 1070,
+   "from_": 823,
+   "to": 854,
+   "fill": "white",
+   "align": "center",
+   "enter": "tilt",
+   "exit": "blur",
+   "behind": false,
+   "opacity": 1.0,
+   "tremble": false,
+   "shine": false,
+   "glow": null,
+   "strike": null,
+   "letters": false,
+   "tilt": 0,
+   "drift": 0.03,
+   "track": 0.0,
+   "covers": [
+    823,
+    836
+   ],
+   "sfx": "type"
+  },
+  {
+   "text": "tu trabajo,",
+   "font": "serifI",
+   "size": 210,
+   "x": 540,
+   "y": 1250,
+   "from_": 836,
+   "to": 854,
+   "fill": "pearl",
+   "align": "center",
+   "enter": "zoomBlur",
+   "exit": "blur",
+   "behind": false,
+   "opacity": 1.0,
+   "tremble": false,
+   "shine": false,
+   "glow": null,
+   "strike": null,
+   "letters": false,
+   "tilt": 0,
+   "drift": 0.03,
+   "track": 0.0,
+   "covers": [
+    836,
+    854
+   ],
+   "sfx": "big"
+  },
+  {
+   "text": "te gusta",
+   "font": "black",
+   "size": 170,
+   "x": 540,
+   "y": 1250,
+   "from_": 854,
+   "to": 870,
+   "fill": "lilac",
+   "align": "center",
+   "enter": "rise",
+   "exit": "blur",
+   "behind": false,
+   "opacity": 1.0,
+   "tremble": false,
+   "shine": false,
+   "glow": null,
+   "strike": null,
+   "letters": false,
+   "tilt": -14,
+   "drift": 0.03,
+   "track": 0.0,
+   "covers": [
+    854,
+    870
+   ],
+   "sfx": "big"
+  },
+  {
+   "text": "hay",
+   "font": "thin",
+   "size": 70,
+   "x": 280,
+   "y": 1080,
+   "from_": 870,
+   "to": 954,
+   "fill": "white",
+   "align": "left",
+   "enter": "tilt",
+   "exit": "blur",
+   "behind": false,
+   "opacity": 1.0,
+   "tremble": false,
+   "shine": false,
+   "glow": null,
+   "strike": null,
+   "letters": false,
+   "tilt": 0,
+   "drift": 0.03,
+   "track": 0.0,
+   "covers": [
+    870,
+    883
+   ],
+   "sfx": "type"
+  },
+  {
+   "text": "penas,",
+   "font": "serifI",
+   "size": 240,
+   "x": 540,
+   "y": 1250,
+   "from_": 883,
+   "to": 954,
+   "fill": "ash",
+   "align": "center",
+   "enter": "zoomBlur",
+   "exit": "blur",
+   "behind": false,
+   "opacity": 0.85,
+   "tremble": true,
+   "shine": false,
+   "glow": null,
+   "strike": null,
+   "letters": false,
+   "tilt": 0,
+   "drift": 0.03,
+   "track": 0.0,
+   "covers": [
+    883,
+    936
+   ],
+   "sfx": "big"
+  },
+  {
+   "text": "miedo",
+   "font": "serif",
+   "size": 300,
+   "x": 540,
+   "y": 520,
+   "from_": 936,
+   "to": 954,
+   "fill": "ink",
+   "align": "center",
+   "enter": "zoomBlur",
+   "exit": "blur",
+   "behind": true,
+   "opacity": 0.8,
+   "tremble": true,
+   "shine": false,
+   "glow": null,
+   "strike": null,
+   "letters": false,
+   "tilt": 0,
+   "drift": 0.03,
+   "track": 0.0,
+   "covers": [
+    936,
+    954
+   ],
+   "sfx": "big"
+  },
+  {
+   "text": "pero el",
+   "font": "thin",
+   "size": 72,
+   "x": 540,
+   "y": 165,
+   "from_": 954,
+   "to": 992,
+   "fill": "white",
+   "align": "center",
+   "enter": "tilt",
+   "exit": "blur",
+   "behind": false,
+   "opacity": 1.0,
+   "tremble": false,
+   "shine": false,
+   "glow": null,
+   "strike": null,
+   "letters": false,
+   "tilt": 0,
+   "drift": 0.03,
+   "track": 0.0,
+   "covers": [
+    954,
+    974
+   ],
+   "sfx": "type"
+  },
+  {
+   "text": "AMOR",
+   "font": "black",
+   "size": 400,
+   "x": 540,
+   "y": 520,
+   "from_": 974,
+   "to": 992,
+   "fill": "neon",
+   "align": "center",
+   "enter": "rise",
+   "exit": "blur",
+   "behind": true,
+   "opacity": 1.0,
+   "tremble": false,
+   "shine": false,
+   "glow": "pink",
+   "strike": null,
+   "letters": false,
+   "tilt": 0,
+   "drift": 0.03,
+   "track": 0.0,
+   "covers": [
+    974,
+    977
+   ],
+   "sfx": "drop"
+  },
+  {
+   "text": "con lo que lo quiere hacer",
+   "font": "medium",
+   "size": 66,
+   "x": 540,
+   "y": 1180,
+   "from_": 992,
+   "to": 1039,
+   "fill": "white",
+   "align": "center",
+   "enter": "rise",
+   "exit": "blur",
+   "behind": false,
+   "opacity": 1.0,
+   "tremble": false,
+   "shine": false,
+   "glow": null,
+   "strike": null,
+   "letters": false,
+   "tilt": 0,
+   "drift": 0.03,
+   "track": 0.0,
+   "covers": [
+    992,
+    1036
+   ],
+   "sfx": "type"
+  },
+  {
+   "text": "es muy",
+   "font": "thin",
+   "size": 70,
+   "x": 330,
+   "y": 1100,
+   "from_": 1040,
+   "to": 1072,
+   "fill": "white",
+   "align": "left",
+   "enter": "tilt",
+   "exit": "blur",
+   "behind": false,
+   "opacity": 1.0,
+   "tremble": false,
+   "shine": false,
+   "glow": null,
+   "strike": null,
+   "letters": false,
+   "tilt": 0,
+   "drift": 0.03,
+   "track": 0.0,
+   "covers": [
+    1040,
+    1055
+   ],
+   "sfx": "type"
+  },
+  {
+   "text": "lindo",
+   "font": "serifI",
+   "size": 300,
+   "x": 540,
+   "y": 1300,
+   "from_": 1055,
+   "to": 1072,
+   "fill": "rose",
+   "align": "center",
+   "enter": "letters",
+   "exit": "blur",
+   "behind": false,
+   "opacity": 1.0,
+   "tremble": false,
+   "shine": true,
+   "glow": null,
+   "strike": null,
+   "letters": true,
+   "tilt": 0,
+   "drift": 0.03,
+   "track": 0.0,
+   "covers": [
+    1055,
+    1058
+   ],
+   "sfx": "big"
+  },
+  {
+   "text": "está",
+   "font": "thin",
+   "size": 70,
+   "x": 540,
+   "y": 170,
+   "from_": 1072,
+   "to": 1132,
+   "fill": "white",
+   "align": "center",
+   "enter": "tilt",
+   "exit": "blur",
+   "behind": false,
+   "opacity": 1.0,
+   "tremble": false,
+   "shine": false,
+   "glow": null,
+   "strike": null,
+   "letters": false,
+   "tilt": 0,
+   "drift": 0.03,
+   "track": 0.0,
+   "covers": [
+    1072,
+    1082
+   ],
+   "sfx": "type"
+  },
+  {
+   "text": "confiando",
+   "font": "serifI",
+   "size": 250,
+   "x": 540,
+   "y": 520,
+   "from_": 1082,
+   "to": 1132,
+   "fill": "ocean",
+   "align": "center",
+   "enter": "letters",
+   "exit": "blur",
+   "behind": true,
+   "opacity": 1.0,
+   "tremble": false,
+   "shine": false,
+   "glow": null,
+   "strike": null,
+   "letters": true,
+   "tilt": 0,
+   "drift": 0.03,
+   "track": 0.0,
+   "covers": [
+    1082,
+    1111
+   ],
+   "sfx": "big"
+  },
+  {
+   "text": "en nosotros",
+   "font": "black",
+   "size": 140,
+   "x": 540,
+   "y": 1230,
+   "from_": 1111,
+   "to": 1132,
+   "fill": "red305",
+   "align": "center",
+   "enter": "rise",
+   "exit": "blur",
+   "behind": false,
+   "opacity": 1.0,
+   "tremble": false,
+   "shine": false,
+   "glow": null,
+   "strike": null,
+   "letters": false,
+   "tilt": 0,
+   "drift": 0.03,
+   "track": 0.0,
+   "covers": [
+    1111,
+    1132
+   ],
+   "sfx": "big"
+  },
+  {
+   "text": "como su equipo",
+   "font": "medium",
+   "size": 70,
+   "x": 540,
+   "y": 1210,
+   "from_": 1132,
+   "to": 1164,
+   "fill": "white",
+   "align": "center",
+   "enter": "rise",
+   "exit": "blur",
+   "behind": false,
+   "opacity": 1.0,
+   "tremble": false,
+   "shine": false,
+   "glow": null,
+   "strike": null,
+   "letters": false,
+   "tilt": 0,
+   "drift": 0.03,
+   "track": 0.0,
+   "covers": [
+    1132,
+    1161
+   ],
+   "sfx": "type"
+  },
+  {
+   "text": "no lo vamos a dejar en mal",
+   "font": "medium",
+   "size": 66,
+   "x": 540,
+   "y": 1180,
+   "from_": 1165,
+   "to": 1208,
+   "fill": "white",
+   "align": "center",
+   "enter": "rise",
+   "exit": "blur",
+   "behind": false,
+   "opacity": 1.0,
+   "tremble": false,
+   "shine": false,
+   "glow": null,
+   "strike": null,
+   "letters": false,
+   "tilt": 0,
+   "drift": 0.03,
+   "track": 0.0,
+   "covers": [
+    1165,
+    1205
+   ],
+   "sfx": "type"
+  },
+  {
+   "text": "vamos a tratar de que",
+   "font": "thin",
+   "size": 66,
+   "x": 540,
+   "y": 1080,
+   "from_": 1208,
+   "to": 1252,
+   "fill": "white",
+   "align": "center",
+   "enter": "tilt",
+   "exit": "blur",
+   "behind": false,
+   "opacity": 1.0,
+   "tremble": false,
+   "shine": false,
+   "glow": null,
+   "strike": null,
+   "letters": false,
+   "tilt": 0,
+   "drift": 0.03,
+   "track": 0.0,
+   "covers": [
+    1208,
+    1236
+   ],
+   "sfx": "type"
+  },
+  {
+   "text": "le salga",
+   "font": "black",
+   "size": 150,
+   "x": 540,
+   "y": 1240,
+   "from_": 1236,
+   "to": 1252,
+   "fill": "white",
+   "align": "center",
+   "enter": "rise",
+   "exit": "blur",
+   "behind": false,
+   "opacity": 1.0,
+   "tremble": false,
+   "shine": false,
+   "glow": null,
+   "strike": null,
+   "letters": false,
+   "tilt": -12,
+   "drift": 0.03,
+   "track": 0.0,
+   "covers": [
+    1236,
+    1252
+   ],
+   "sfx": "big"
+  },
+  {
+   "text": "lo más",
+   "font": "thin",
+   "size": 72,
+   "x": 250,
+   "y": 1090,
+   "from_": 1252,
+   "to": 1308,
+   "fill": "white",
+   "align": "left",
+   "enter": "tilt",
+   "exit": "blur",
+   "behind": false,
+   "opacity": 1.0,
+   "tremble": false,
+   "shine": false,
+   "glow": null,
+   "strike": null,
+   "letters": false,
+   "tilt": 0,
+   "drift": 0.03,
+   "track": 0.0,
+   "covers": [
+    1252,
+    1269
+   ],
+   "sfx": "type"
+  },
+  {
+   "text": "PERFECTO",
+   "font": "black",
+   "size": 190,
+   "x": 540,
+   "y": 1270,
+   "from_": 1269,
+   "to": 1308,
+   "fill": "gold",
+   "align": "center",
+   "enter": "slideL",
+   "exit": "blur",
+   "behind": false,
+   "opacity": 1.0,
+   "tremble": false,
+   "shine": true,
+   "glow": null,
+   "strike": null,
+   "letters": false,
+   "tilt": 0,
+   "drift": 0.03,
+   "track": 0.0,
+   "covers": [
+    1269,
+    1287
+   ],
+   "sfx": "big"
+  },
+  {
+   "text": "posible",
+   "font": "serifI",
+   "size": 150,
+   "x": 840,
+   "y": 1420,
+   "from_": 1287,
+   "to": 1308,
+   "fill": "pearl",
+   "align": "right",
+   "enter": "zoomBlur",
+   "exit": "blur",
+   "behind": false,
+   "opacity": 1.0,
+   "tremble": false,
+   "shine": false,
+   "glow": null,
+   "strike": null,
+   "letters": false,
+   "tilt": 0,
+   "drift": 0.03,
+   "track": 0.0,
+   "covers": [
+    1287,
+    1308
+   ],
+   "sfx": "type"
+  },
+  {
+   "text": "porque queremos hacer las cosas",
+   "font": "thin",
+   "size": 62,
+   "x": 540,
+   "y": 1080,
+   "from_": 1308,
+   "to": 1394,
+   "fill": "white",
+   "align": "center",
+   "enter": "tilt",
+   "exit": "blur",
+   "behind": false,
+   "opacity": 1.0,
+   "tremble": false,
+   "shine": false,
+   "glow": null,
+   "strike": null,
+   "letters": false,
+   "tilt": 0,
+   "drift": 0.03,
+   "track": 0.0,
+   "covers": [
+    1308,
+    1343
+   ],
+   "sfx": "type"
+  },
+  {
+   "text": "con",
+   "font": "thin",
+   "size": 70,
+   "x": 200,
+   "y": 1190,
+   "from_": 1343,
+   "to": 1394,
+   "fill": "white",
+   "align": "left",
+   "enter": "tilt",
+   "exit": "blur",
+   "behind": false,
+   "opacity": 1.0,
+   "tremble": false,
+   "shine": false,
+   "glow": null,
+   "strike": null,
+   "letters": false,
+   "tilt": 0,
+   "drift": 0.03,
+   "track": 0.0,
+   "covers": [
+    1343,
+    1348
+   ],
+   "sfx": null
+  },
+  {
+   "text": "excelencia.",
+   "font": "serifI",
+   "size": 250,
+   "x": 540,
+   "y": 520,
+   "from_": 1348,
+   "to": 1394,
+   "fill": "goldDeep",
+   "align": "center",
+   "enter": "letters",
+   "exit": "blur",
+   "behind": true,
+   "opacity": 1.0,
+   "tremble": false,
+   "shine": true,
+   "glow": null,
+   "strike": null,
+   "letters": true,
+   "tilt": 0,
+   "drift": 0.03,
+   "track": 0.0,
+   "covers": [
+    1348,
+    1351
+   ],
+   "sfx": "drop"
+  }
+ ],
+ "pills": [
+  {
+   "text": "que nos vean",
+   "x": 330,
+   "y": 1040,
+   "from_": 378,
+   "to": 439
+  },
+  {
+   "text": "cómo vamos a salir",
+   "x": 650,
+   "y": 1210,
+   "from_": 400,
+   "to": 439
+  }
+ ],
+ "viewfinder": {
+  "from_": 514,
+  "to": 558
+ },
+ "gray": {
+  "from_": 870,
+  "to": 968
+ },
+ "logo": {
+  "file": "logo/305_media_club_h.png",
+  "from_": 1132,
+  "to": 1164,
+  "width": 820,
+  "y": 880,
+  "aspect": 4.068452380952381
+ },
+ "subs": [
+  {
+   "words": [
+    {
+     "text": "y",
+     "f": 72
+    }
+   ],
+   "from_": 72,
+   "to": 82
+  },
+  {
+   "words": [
+    {
+     "text": "que",
+     "f": 98
+    },
+    {
+     "text": "me",
+     "f": 105
+    },
+    {
+     "text": "llena",
+     "f": 110
+    }
+   ],
+   "from_": 98,
+   "to": 124
+  },
+  {
+   "words": [
+    {
+     "text": "mucho",
+     "f": 124
+    }
+   ],
+   "from_": 124,
+   "to": 146
+  },
+  {
+   "words": [
+    {
+     "text": "es",
+     "f": 253
+    },
+    {
+     "text": "que",
+     "f": 259
+    }
+   ],
+   "from_": 253,
+   "to": 266
+  },
+  {
+   "words": [
+    {
+     "text": "muchas",
+     "f": 266
+    },
+    {
+     "text": "personas",
+     "f": 275
+    },
+    {
+     "text": "obviamente",
+     "f": 292
+    }
+   ],
+   "from_": 266,
+   "to": 315
+  }
+ ],
+ "transitions": [
+  {
+   "at": 217,
+   "kind": "zoomblur"
+  },
+  {
+   "at": 253,
+   "kind": "zoomblur"
+  },
+  {
+   "at": 378,
+   "kind": "zoomblur"
+  },
+  {
+   "at": 429,
+   "kind": "zoomblur"
+  },
+  {
+   "at": 514,
+   "kind": "zoomblur"
+  },
+  {
+   "at": 532,
+   "kind": "zoomblur"
+  },
+  {
+   "at": 532,
+   "kind": "zoomblur"
+  },
+  {
+   "at": 558,
+   "kind": "zoomblur"
+  },
+  {
+   "at": 601,
+   "kind": "zoomblur"
+  },
+  {
+   "at": 670,
+   "kind": "zoomblur"
+  },
+  {
+   "at": 670,
+   "kind": "zoomblur"
+  },
+  {
+   "at": 716,
+   "kind": "zoomblur"
+  },
+  {
+   "at": 776,
+   "kind": "zoomblur"
+  },
+  {
+   "at": 821,
+   "kind": "zoomblur"
+  },
+  {
+   "at": 992,
+   "kind": "zoomblur"
+  },
+  {
+   "at": 1039,
+   "kind": "zoomblur"
+  },
+  {
+   "at": 1132,
+   "kind": "zoomblur"
+  },
+  {
+   "at": 1164,
+   "kind": "zoomblur"
+  },
+  {
+   "at": 1165,
+   "kind": "zoomblur"
+  },
+  {
+   "at": 1208,
+   "kind": "zoomblur"
+  },
+  {
+   "at": 1252,
+   "kind": "zoomblur"
+  },
+  {
+   "at": 1308,
+   "kind": "zoomblur"
+  },
+  {
+   "at": 1362,
+   "kind": "zoomblur"
+  },
+  {
+   "at": 1394,
+   "kind": "zoomblur"
+  },
+  {
+   "at": 736,
+   "kind": "flash"
+  },
+  {
+   "at": 974,
+   "kind": "flash"
+  },
+  {
+   "at": 1348,
+   "kind": "flash"
+  }
+ ],
+ "sfx": [
+  {
+   "file": "sfx/whoosh_swhoosh.wav",
+   "from_": 0,
+   "db": -15,
+   "dur": null
+  },
+  {
+   "file": "sfx/tecla.wav",
+   "from_": 13,
+   "db": -22,
+   "dur": null
+  },
+  {
+   "file": "sfx/key_click1.wav",
+   "from_": 15,
+   "db": -16,
+   "dur": null
+  },
+  {
+   "file": "sfx/key_click2.wav",
+   "from_": 16,
+   "db": -16,
+   "dur": null
+  },
+  {
+   "file": "sfx/tecla.wav",
+   "from_": 17,
+   "db": -22,
+   "dur": null
+  },
+  {
+   "file": "sfx/key_click1.wav",
+   "from_": 20,
+   "db": -16,
+   "dur": null
+  },
+  {
+   "file": "sfx/key_click2.wav",
+   "from_": 21,
+   "db": -16,
+   "dur": null
+  },
+  {
+   "file": "sfx/tecla.wav",
+   "from_": 34,
+   "db": -22,
+   "dur": null
+  },
+  {
+   "file": "sfx/key_click1.wav",
+   "from_": 36,
+   "db": -16,
+   "dur": null
+  },
+  {
+   "file": "sfx/key_click2.wav",
+   "from_": 37,
+   "db": -16,
+   "dur": null
+  },
+  {
+   "file": "sfx/tecla.wav",
+   "from_": 37,
+   "db": -22,
+   "dur": null
+  },
+  {
+   "file": "sfx/key_click1.wav",
+   "from_": 39,
+   "db": -16,
+   "dur": null
+  },
+  {
+   "file": "sfx/key_click2.wav",
+   "from_": 41,
+   "db": -16,
+   "dur": null
+  },
+  {
+   "file": "sfx/tecla.wav",
+   "from_": 41,
+   "db": -22,
+   "dur": null
+  },
+  {
+   "file": "sfx/key_click1.wav",
+   "from_": 43,
+   "db": -16,
+   "dur": null
+  },
+  {
+   "file": "sfx/key_click2.wav",
+   "from_": 44,
+   "db": -16,
+   "dur": null
+  },
+  {
+   "file": "sfx/tecla.wav",
+   "from_": 44,
+   "db": -22,
+   "dur": null
+  },
+  {
+   "file": "sfx/key_click1.wav",
+   "from_": 46,
+   "db": -16,
+   "dur": null
+  },
+  {
+   "file": "sfx/whoosh_5.wav",
+   "from_": 51,
+   "db": -15,
+   "dur": null
+  },
+  {
+   "file": "sfx/whoosh_short3.wav",
+   "from_": 131,
+   "db": -15,
+   "dur": null
+  },
+  {
+   "file": "sfx/tecla.wav",
+   "from_": 141,
+   "db": -22,
+   "dur": null
+  },
+  {
+   "file": "sfx/whoosh_4.wav",
+   "from_": 160,
+   "db": -15,
+   "dur": null
+  },
+  {
+   "file": "sfx/tecla.wav",
+   "from_": 173,
+   "db": -22,
+   "dur": null
+  },
+  {
+   "file": "sfx/key_click1.wav",
+   "from_": 175,
+   "db": -16,
+   "dur": null
+  },
+  {
+   "file": "sfx/tecla.wav",
+   "from_": 215,
+   "db": -22,
+   "dur": null
+  },
+  {
+   "file": "sfx/swoosh_03.wav",
+   "from_": 215,
+   "db": -20,
+   "dur": null
+  },
+  {
+   "file": "sfx/key_click1.wav",
+   "from_": 217,
+   "db": -16,
+   "dur": null
+  },
+  {
+   "file": "sfx/key_click2.wav",
+   "from_": 218,
+   "db": -16,
+   "dur": null
+  },
+  {
+   "file": "sfx/tecla.wav",
+   "from_": 218,
+   "db": -22,
+   "dur": null
+  },
+  {
+   "file": "sfx/key_click1.wav",
+   "from_": 220,
+   "db": -16,
+   "dur": null
+  },
+  {
+   "file": "sfx/key_click2.wav",
+   "from_": 222,
+   "db": -16,
+   "dur": null
+  },
+  {
+   "file": "sfx/whoosh_swhoosh.wav",
+   "from_": 223,
+   "db": -15,
+   "dur": null
+  },
+  {
+   "file": "sfx/tecla.wav",
+   "from_": 313,
+   "db": -22,
+   "dur": null
+  },
+  {
+   "file": "sfx/key_click1.wav",
+   "from_": 315,
+   "db": -16,
+   "dur": null
+  },
+  {
+   "file": "sfx/key_click2.wav",
+   "from_": 316,
+   "db": -16,
+   "dur": null
+  },
+  {
+   "file": "sfx/tecla.wav",
+   "from_": 316,
+   "db": -22,
+   "dur": null
+  },
+  {
+   "file": "sfx/whoosh_5.wav",
+   "from_": 318,
+   "db": -15,
+   "dur": null
+  },
+  {
+   "file": "sfx/tecla.wav",
+   "from_": 348,
+   "db": -22,
+   "dur": null
+  },
+  {
+   "file": "sfx/key_click1.wav",
+   "from_": 350,
+   "db": -16,
+   "dur": null
+  },
+  {
+   "file": "sfx/key_click2.wav",
+   "from_": 352,
+   "db": -16,
+   "dur": null
+  },
+  {
+   "file": "sfx/tecla.wav",
+   "from_": 352,
+   "db": -22,
+   "dur": null
+  },
+  {
+   "file": "sfx/key_click1.wav",
+   "from_": 354,
+   "db": -16,
+   "dur": null
+  },
+  {
+   "file": "sfx/pop.wav",
+   "from_": 374,
+   "db": -16,
+   "dur": null
+  },
+  {
+   "file": "sfx/swoosh_03.wav",
+   "from_": 376,
+   "db": -20,
+   "dur": null
+  },
+  {
+   "file": "sfx/pop.wav",
+   "from_": 396,
+   "db": -16,
+   "dur": null
+  },
+  {
+   "file": "sfx/tecla.wav",
+   "from_": 433,
+   "db": -22,
+   "dur": null
+  },
+  {
+   "file": "sfx/key_click1.wav",
+   "from_": 435,
+   "db": -16,
+   "dur": null
+  },
+  {
+   "file": "sfx/key_click2.wav",
+   "from_": 436,
+   "db": -16,
+   "dur": null
+  },
+  {
+   "file": "sfx/tecla.wav",
+   "from_": 436,
+   "db": -22,
+   "dur": null
+  },
+  {
+   "file": "sfx/key_click1.wav",
+   "from_": 438,
+   "db": -16,
+   "dur": null
+  },
+  {
+   "file": "sfx/tecla.wav",
+   "from_": 456,
+   "db": -22,
+   "dur": null
+  },
+  {
+   "file": "sfx/key_click1.wav",
+   "from_": 458,
+   "db": -16,
+   "dur": null
+  },
+  {
+   "file": "sfx/key_click2.wav",
+   "from_": 459,
+   "db": -16,
+   "dur": null
+  },
+  {
+   "file": "sfx/tecla.wav",
+   "from_": 459,
+   "db": -22,
+   "dur": null
+  },
+  {
+   "file": "sfx/key_click1.wav",
+   "from_": 461,
+   "db": -16,
+   "dur": null
+  },
+  {
+   "file": "sfx/key_click2.wav",
+   "from_": 462,
+   "db": -16,
+   "dur": null
+  },
+  {
+   "file": "sfx/tecla.wav",
+   "from_": 462,
+   "db": -22,
+   "dur": null
+  },
+  {
+   "file": "sfx/key_click1.wav",
+   "from_": 464,
+   "db": -16,
+   "dur": null
+  },
+  {
+   "file": "sfx/key_click2.wav",
+   "from_": 465,
+   "db": -16,
+   "dur": null
+  },
+  {
+   "file": "sfx/whoosh_short3.wav",
+   "from_": 476,
+   "db": -15,
+   "dur": null
+  },
+  {
+   "file": "sfx/whoosh_4.wav",
+   "from_": 506,
+   "db": -15,
+   "dur": null
+  },
+  {
+   "file": "sfx/shutter.wav",
+   "from_": 509,
+   "db": -14,
+   "dur": null
+  },
+  {
+   "file": "sfx/tecla.wav",
+   "from_": 512,
+   "db": -22,
+   "dur": null
+  },
+  {
+   "file": "sfx/swoosh_03.wav",
+   "from_": 512,
+   "db": -20,
+   "dur": null
+  },
+  {
+   "file": "sfx/key_click1.wav",
+   "from_": 515,
+   "db": -16,
+   "dur": null
+  },
+  {
+   "file": "sfx/key_click2.wav",
+   "from_": 516,
+   "db": -16,
+   "dur": null
+  },
+  {
+   "file": "sfx/tecla.wav",
+   "from_": 516,
+   "db": -22,
+   "dur": null
+  },
+  {
+   "file": "sfx/swoosh_03.wav",
+   "from_": 530,
+   "db": -20,
+   "dur": null
+  },
+  {
+   "file": "sfx/tecla.wav",
+   "from_": 542,
+   "db": -22,
+   "dur": null
+  },
+  {
+   "file": "sfx/key_click1.wav",
+   "from_": 544,
+   "db": -16,
+   "dur": null
+  },
+  {
+   "file": "sfx/key_click2.wav",
+   "from_": 545,
+   "db": -16,
+   "dur": null
+  },
+  {
+   "file": "sfx/tecla.wav",
+   "from_": 545,
+   "db": -22,
+   "dur": null
+  },
+  {
+   "file": "sfx/key_click1.wav",
+   "from_": 547,
+   "db": -16,
+   "dur": null
+  },
+  {
+   "file": "sfx/tecla.wav",
+   "from_": 554,
+   "db": -22,
+   "dur": null
+  },
+  {
+   "file": "sfx/key_click1.wav",
+   "from_": 556,
+   "db": -16,
+   "dur": null
+  },
+  {
+   "file": "sfx/key_click2.wav",
+   "from_": 557,
+   "db": -16,
+   "dur": null
+  },
+  {
+   "file": "sfx/tecla.wav",
+   "from_": 558,
+   "db": -22,
+   "dur": null
+  },
+  {
+   "file": "sfx/key_click1.wav",
+   "from_": 560,
+   "db": -16,
+   "dur": null
+  },
+  {
+   "file": "sfx/key_click2.wav",
+   "from_": 562,
+   "db": -16,
+   "dur": null
+  },
+  {
+   "file": "sfx/tecla.wav",
+   "from_": 563,
+   "db": -22,
+   "dur": null
+  },
+  {
+   "file": "sfx/key_click1.wav",
+   "from_": 565,
+   "db": -16,
+   "dur": null
+  },
+  {
+   "file": "sfx/whoosh_swhoosh.wav",
+   "from_": 565,
+   "db": -15,
+   "dur": null
+  },
+  {
+   "file": "sfx/whoosh_5.wav",
+   "from_": 587,
+   "db": -15,
+   "dur": null
+  },
+  {
+   "file": "sfx/swoosh_03.wav",
+   "from_": 599,
+   "db": -20,
+   "dur": null
+  },
+  {
+   "file": "sfx/tecla.wav",
+   "from_": 623,
+   "db": -22,
+   "dur": null
+  },
+  {
+   "file": "sfx/key_click1.wav",
+   "from_": 625,
+   "db": -16,
+   "dur": null
+  },
+  {
+   "file": "sfx/key_click2.wav",
+   "from_": 626,
+   "db": -16,
+   "dur": null
+  },
+  {
+   "file": "sfx/tecla.wav",
+   "from_": 627,
+   "db": -22,
+   "dur": null
+  },
+  {
+   "file": "sfx/key_click1.wav",
+   "from_": 629,
+   "db": -16,
+   "dur": null
+  },
+  {
+   "file": "sfx/key_click2.wav",
+   "from_": 630,
+   "db": -16,
+   "dur": null
+  },
+  {
+   "file": "sfx/tecla.wav",
+   "from_": 631,
+   "db": -22,
+   "dur": null
+  },
+  {
+   "file": "sfx/key_click1.wav",
+   "from_": 633,
+   "db": -16,
+   "dur": null
+  },
+  {
+   "file": "sfx/key_click2.wav",
+   "from_": 635,
+   "db": -16,
+   "dur": null
+  },
+  {
+   "file": "sfx/tecla.wav",
+   "from_": 635,
+   "db": -22,
+   "dur": null
+  },
+  {
+   "file": "sfx/swoosh_03.wav",
+   "from_": 668,
+   "db": -20,
+   "dur": null
+  },
+  {
+   "file": "sfx/whoosh_short3.wav",
+   "from_": 670,
+   "db": -15,
+   "dur": null
+  },
+  {
+   "file": "sfx/whoosh_4.wav",
+   "from_": 680,
+   "db": -15,
+   "dur": null
+  },
+  {
+   "file": "sfx/riser_sharp.wav",
+   "from_": 683,
+   "db": -16,
+   "dur": null
+  },
+  {
+   "file": "sfx/subrayado.wav",
+   "from_": 702,
+   "db": -14,
+   "dur": 12
+  },
+  {
+   "file": "sfx/whoosh_2.wav",
+   "from_": 703,
+   "db": -14,
+   "dur": null
+  },
+  {
+   "file": "sfx/tecla.wav",
+   "from_": 714,
+   "db": -22,
+   "dur": null
+  },
+  {
+   "file": "sfx/key_click1.wav",
+   "from_": 716,
+   "db": -16,
+   "dur": null
+  },
+  {
+   "file": "sfx/key_click2.wav",
+   "from_": 718,
+   "db": -16,
+   "dur": null
+  },
+  {
+   "file": "sfx/bass_deep1.wav",
+   "from_": 728,
+   "db": -12,
+   "dur": null
+  },
+  {
+   "file": "sfx/whoosh_swhoosh.wav",
+   "from_": 740,
+   "db": -15,
+   "dur": null
+  },
+  {
+   "file": "sfx/tecla.wav",
+   "from_": 744,
+   "db": -22,
+   "dur": null
+  },
+  {
+   "file": "sfx/key_click1.wav",
+   "from_": 746,
+   "db": -16,
+   "dur": null
+  },
+  {
+   "file": "sfx/tecla.wav",
+   "from_": 774,
+   "db": -22,
+   "dur": null
+  },
+  {
+   "file": "sfx/swoosh_03.wav",
+   "from_": 774,
+   "db": -20,
+   "dur": null
+  },
+  {
+   "file": "sfx/key_click1.wav",
+   "from_": 776,
+   "db": -16,
+   "dur": null
+  },
+  {
+   "file": "sfx/key_click2.wav",
+   "from_": 777,
+   "db": -16,
+   "dur": null
+  },
+  {
+   "file": "sfx/tecla.wav",
+   "from_": 778,
+   "db": -22,
+   "dur": null
+  },
+  {
+   "file": "sfx/key_click1.wav",
+   "from_": 781,
+   "db": -16,
+   "dur": null
+  },
+  {
+   "file": "sfx/key_click2.wav",
+   "from_": 782,
+   "db": -16,
+   "dur": null
+  },
+  {
+   "file": "sfx/tecla.wav",
+   "from_": 782,
+   "db": -22,
+   "dur": null
+  },
+  {
+   "file": "sfx/whoosh_5.wav",
+   "from_": 790,
+   "db": -15,
+   "dur": null
+  },
+  {
+   "file": "sfx/whoosh_short3.wav",
+   "from_": 819,
+   "db": -15,
+   "dur": null
+  },
+  {
+   "file": "sfx/tecla.wav",
+   "from_": 821,
+   "db": -22,
+   "dur": null
+  },
+  {
+   "file": "sfx/key_click1.wav",
+   "from_": 824,
+   "db": -16,
+   "dur": null
+  },
+  {
+   "file": "sfx/key_click2.wav",
+   "from_": 825,
+   "db": -16,
+   "dur": null
+  },
+  {
+   "file": "sfx/tecla.wav",
+   "from_": 825,
+   "db": -22,
+   "dur": null
+  },
+  {
+   "file": "sfx/whoosh_4.wav",
+   "from_": 833,
+   "db": -15,
+   "dur": null
+  },
+  {
+   "file": "sfx/tecla.wav",
+   "from_": 868,
+   "db": -22,
+   "dur": null
+  },
+  {
+   "file": "sfx/key_click1.wav",
+   "from_": 870,
+   "db": -16,
+   "dur": null
+  },
+  {
+   "file": "sfx/whoosh_swhoosh.wav",
+   "from_": 871,
+   "db": -15,
+   "dur": null
+  },
+  {
+   "file": "sfx/whoosh_5.wav",
+   "from_": 922,
+   "db": -15,
+   "dur": null
+  },
+  {
+   "file": "sfx/whoosh_2.wav",
+   "from_": 941,
+   "db": -14,
+   "dur": null
+  },
+  {
+   "file": "sfx/tecla.wav",
+   "from_": 952,
+   "db": -22,
+   "dur": null
+  },
+  {
+   "file": "sfx/key_click1.wav",
+   "from_": 954,
+   "db": -16,
+   "dur": null
+  },
+  {
+   "file": "sfx/key_click2.wav",
+   "from_": 956,
+   "db": -16,
+   "dur": null
+  },
+  {
+   "file": "sfx/bass_deep1.wav",
+   "from_": 966,
+   "db": -12,
+   "dur": null
+  },
+  {
+   "file": "sfx/tecla.wav",
+   "from_": 990,
+   "db": -22,
+   "dur": null
+  },
+  {
+   "file": "sfx/swoosh_03.wav",
+   "from_": 990,
+   "db": -20,
+   "dur": null
+  },
+  {
+   "file": "sfx/key_click1.wav",
+   "from_": 992,
+   "db": -16,
+   "dur": null
+  },
+  {
+   "file": "sfx/key_click2.wav",
+   "from_": 993,
+   "db": -16,
+   "dur": null
+  },
+  {
+   "file": "sfx/tecla.wav",
+   "from_": 994,
+   "db": -22,
+   "dur": null
+  },
+  {
+   "file": "sfx/key_click1.wav",
+   "from_": 997,
+   "db": -16,
+   "dur": null
+  },
+  {
+   "file": "sfx/key_click2.wav",
+   "from_": 998,
+   "db": -16,
+   "dur": null
+  },
+  {
+   "file": "sfx/tecla.wav",
+   "from_": 998,
+   "db": -22,
+   "dur": null
+  },
+  {
+   "file": "sfx/key_click1.wav",
+   "from_": 1000,
+   "db": -16,
+   "dur": null
+  },
+  {
+   "file": "sfx/key_click2.wav",
+   "from_": 1002,
+   "db": -16,
+   "dur": null
+  },
+  {
+   "file": "sfx/tecla.wav",
+   "from_": 1002,
+   "db": -22,
+   "dur": null
+  },
+  {
+   "file": "sfx/tecla.wav",
+   "from_": 1038,
+   "db": -22,
+   "dur": null
+  },
+  {
+   "file": "sfx/whoosh_short3.wav",
+   "from_": 1038,
+   "db": -15,
+   "dur": null
+  },
+  {
+   "file": "sfx/key_click1.wav",
+   "from_": 1041,
+   "db": -16,
+   "dur": null
+  },
+  {
+   "file": "sfx/whoosh_4.wav",
+   "from_": 1061,
+   "db": -15,
+   "dur": null
+  },
+  {
+   "file": "sfx/tecla.wav",
+   "from_": 1070,
+   "db": -22,
+   "dur": null
+  },
+  {
+   "file": "sfx/key_click1.wav",
+   "from_": 1072,
+   "db": -16,
+   "dur": null
+  },
+  {
+   "file": "sfx/whoosh_swhoosh.wav",
+   "from_": 1099,
+   "db": -15,
+   "dur": null
+  },
+  {
+   "file": "sfx/chasquido.wav",
+   "from_": 1119,
+   "db": -14,
+   "dur": null
+  },
+  {
+   "file": "sfx/tecla.wav",
+   "from_": 1130,
+   "db": -22,
+   "dur": null
+  },
+  {
+   "file": "sfx/swoosh_03.wav",
+   "from_": 1130,
+   "db": -20,
+   "dur": null
+  },
+  {
+   "file": "sfx/key_click1.wav",
+   "from_": 1132,
+   "db": -16,
+   "dur": null
+  },
+  {
+   "file": "sfx/key_click2.wav",
+   "from_": 1134,
+   "db": -16,
+   "dur": null
+  },
+  {
+   "file": "sfx/tecla.wav",
+   "from_": 1134,
+   "db": -22,
+   "dur": null
+  },
+  {
+   "file": "sfx/key_click1.wav",
+   "from_": 1136,
+   "db": -16,
+   "dur": null
+  },
+  {
+   "file": "sfx/key_click2.wav",
+   "from_": 1137,
+   "db": -16,
+   "dur": null
+  },
+  {
+   "file": "sfx/tecla.wav",
+   "from_": 1163,
+   "db": -22,
+   "dur": null
+  },
+  {
+   "file": "sfx/swoosh_03.wav",
+   "from_": 1163,
+   "db": -20,
+   "dur": null
+  },
+  {
+   "file": "sfx/key_click1.wav",
+   "from_": 1166,
+   "db": -16,
+   "dur": null
+  },
+  {
+   "file": "sfx/key_click2.wav",
+   "from_": 1167,
+   "db": -16,
+   "dur": null
+  },
+  {
+   "file": "sfx/tecla.wav",
+   "from_": 1167,
+   "db": -22,
+   "dur": null
+  },
+  {
+   "file": "sfx/key_click1.wav",
+   "from_": 1169,
+   "db": -16,
+   "dur": null
+  },
+  {
+   "file": "sfx/key_click2.wav",
+   "from_": 1170,
+   "db": -16,
+   "dur": null
+  },
+  {
+   "file": "sfx/tecla.wav",
+   "from_": 1170,
+   "db": -22,
+   "dur": null
+  },
+  {
+   "file": "sfx/key_click1.wav",
+   "from_": 1172,
+   "db": -16,
+   "dur": null
+  },
+  {
+   "file": "sfx/key_click2.wav",
+   "from_": 1173,
+   "db": -16,
+   "dur": null
+  },
+  {
+   "file": "sfx/tecla.wav",
+   "from_": 1173,
+   "db": -22,
+   "dur": null
+  },
+  {
+   "file": "sfx/key_click1.wav",
+   "from_": 1176,
+   "db": -16,
+   "dur": null
+  },
+  {
+   "file": "sfx/tecla.wav",
+   "from_": 1206,
+   "db": -22,
+   "dur": null
+  },
+  {
+   "file": "sfx/key_click1.wav",
+   "from_": 1208,
+   "db": -16,
+   "dur": null
+  },
+  {
+   "file": "sfx/key_click2.wav",
+   "from_": 1209,
+   "db": -16,
+   "dur": null
+  },
+  {
+   "file": "sfx/tecla.wav",
+   "from_": 1209,
+   "db": -22,
+   "dur": null
+  },
+  {
+   "file": "sfx/key_click1.wav",
+   "from_": 1211,
+   "db": -16,
+   "dur": null
+  },
+  {
+   "file": "sfx/key_click2.wav",
+   "from_": 1212,
+   "db": -16,
+   "dur": null
+  },
+  {
+   "file": "sfx/tecla.wav",
+   "from_": 1212,
+   "db": -22,
+   "dur": null
+  },
+  {
+   "file": "sfx/key_click1.wav",
+   "from_": 1215,
+   "db": -16,
+   "dur": null
+  },
+  {
+   "file": "sfx/key_click2.wav",
+   "from_": 1216,
+   "db": -16,
+   "dur": null
+  },
+  {
+   "file": "sfx/tecla.wav",
+   "from_": 1216,
+   "db": -22,
+   "dur": null
+  },
+  {
+   "file": "sfx/whoosh_5.wav",
+   "from_": 1222,
+   "db": -15,
+   "dur": null
+  },
+  {
+   "file": "sfx/tecla.wav",
+   "from_": 1250,
+   "db": -22,
+   "dur": null
+  },
+  {
+   "file": "sfx/swoosh_03.wav",
+   "from_": 1250,
+   "db": -20,
+   "dur": null
+  },
+  {
+   "file": "sfx/whoosh_short3.wav",
+   "from_": 1252,
+   "db": -15,
+   "dur": null
+  },
+  {
+   "file": "sfx/key_click1.wav",
+   "from_": 1253,
+   "db": -16,
+   "dur": null
+  },
+  {
+   "file": "sfx/tecla.wav",
+   "from_": 1285,
+   "db": -22,
+   "dur": null
+  },
+  {
+   "file": "sfx/key_click1.wav",
+   "from_": 1287,
+   "db": -16,
+   "dur": null
+  },
+  {
+   "file": "sfx/key_click2.wav",
+   "from_": 1288,
+   "db": -16,
+   "dur": null
+  },
+  {
+   "file": "sfx/tecla.wav",
+   "from_": 1288,
+   "db": -22,
+   "dur": null
+  },
+  {
+   "file": "sfx/tecla.wav",
+   "from_": 1306,
+   "db": -22,
+   "dur": null
+  },
+  {
+   "file": "sfx/key_click1.wav",
+   "from_": 1308,
+   "db": -16,
+   "dur": null
+  },
+  {
+   "file": "sfx/key_click2.wav",
+   "from_": 1309,
+   "db": -16,
+   "dur": null
+  },
+  {
+   "file": "sfx/tecla.wav",
+   "from_": 1310,
+   "db": -22,
+   "dur": null
+  },
+  {
+   "file": "sfx/key_click1.wav",
+   "from_": 1312,
+   "db": -16,
+   "dur": null
+  },
+  {
+   "file": "sfx/key_click2.wav",
+   "from_": 1313,
+   "db": -16,
+   "dur": null
+  },
+  {
+   "file": "sfx/tecla.wav",
+   "from_": 1313,
+   "db": -22,
+   "dur": null
+  },
+  {
+   "file": "sfx/key_click1.wav",
+   "from_": 1315,
+   "db": -16,
+   "dur": null
+  },
+  {
+   "file": "sfx/whoosh_2.wav",
+   "from_": 1315,
+   "db": -14,
+   "dur": null
+  },
+  {
+   "file": "sfx/key_click2.wav",
+   "from_": 1316,
+   "db": -16,
+   "dur": null
+  },
+  {
+   "file": "sfx/tecla.wav",
+   "from_": 1316,
+   "db": -22,
+   "dur": null
+  },
+  {
+   "file": "sfx/key_click1.wav",
+   "from_": 1318,
+   "db": -16,
+   "dur": null
+  },
+  {
+   "file": "sfx/key_click2.wav",
+   "from_": 1319,
+   "db": -16,
+   "dur": null
+  },
+  {
+   "file": "sfx/tecla.wav",
+   "from_": 1319,
+   "db": -22,
+   "dur": null
+  },
+  {
+   "file": "sfx/key_click1.wav",
+   "from_": 1321,
+   "db": -16,
+   "dur": null
+  },
+  {
+   "file": "sfx/key_click2.wav",
+   "from_": 1322,
+   "db": -16,
+   "dur": null
+  },
+  {
+   "file": "sfx/bass_deep1.wav",
+   "from_": 1340,
+   "db": -12,
+   "dur": null
+  },
+  {
+   "file": "sfx/swoosh_03.wav",
+   "from_": 1360,
+   "db": -20,
+   "dur": null
+  }
+ ],
+ "music": {
+  "file": "recap/music_tethered.wav",
+  "keys": [
+   {
+    "f": 0,
+    "db": -21
+   },
+   {
+    "f": 734,
+    "db": -21
+   },
+   {
+    "f": 736,
+    "db": -17
+   },
+   {
+    "f": 866,
+    "db": -19
+   },
+   {
+    "f": 870,
+    "db": -24
+   },
+   {
+    "f": 972,
+    "db": -24
+   },
+   {
+    "f": 974,
+    "db": -17
+   },
+   {
+    "f": 1360,
+    "db": -17
+   },
+   {
+    "f": 1366,
+    "db": -11
+   },
+   {
+    "f": 1382,
+    "db": -11
+   },
+   {
+    "f": 1394,
+    "db": -40
+   }
+  ]
+ }
+}

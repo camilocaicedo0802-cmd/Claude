@@ -1,0 +1,116 @@
+[
+ {
+  "id": "c1",
+  "start": 26.45,
+  "end": 27.98,
+  "text": "por lo menos hoy estoy presenciando",
+  "words": [
+   {
+    "text": "por",
+    "start": 26.49,
+    "end": 26.571,
+    "score": 0.46
+   },
+   {
+    "text": "lo",
+    "start": 26.591,
+    "end": 26.651,
+    "score": 0.79
+   },
+   {
+    "text": "menos",
+    "start": 26.692,
+    "end": 26.873,
+    "score": 0.72
+   },
+   {
+    "text": "hoy",
+    "start": 26.873,
+    "end": 26.994,
+    "score": 0.34
+   },
+   {
+    "text": "estoy",
+    "start": 26.994,
+    "end": 27.155,
+    "score": 0.34
+   },
+   {
+    "text": "presenciando",
+    "start": 27.175,
+    "end": 27.839,
+    "score": 0.96
+   }
+  ]
+ },
+ {
+  "id": "c2",
+  "start": 7.55,
+  "end": 10.75,
+  "text": "y de gratitud trabajando con marketing es que",
+  "words": [
+   {
+    "text": "y",
+    "start": 7.731,
+    "end": 7.751,
+    "score": 0.04
+   },
+   {
+    "text": "de",
+    "start": 7.792,
+    "end": 7.872,
+    "score": 0.99
+   },
+   {
+    "text": "gratitud",
+    "start": 7.932,
+    "end": 8.878,
+    "score": 0.82
+   },
+   {
+    "text": "trabajando",
+    "start": 9.12,
+    "end": 9.542,
+    "score": 0.68
+   },
+   {
+    "text": "con",
+    "start": 9.583,
+    "end": 9.703,
+    "score": 0.38
+   },
+   {
+    "text": "marketing",
+    "start": 9.703,
+    "end": 10.186,
+    "score": 0.77
+   },
+   {
+    "text": "es",
+    "start": 10.307,
+    "end": 10.428,
+    "score": 0.51
+   },
+   {
+    "text": "que",
+    "start": 10.508,
+    "end": 10.589,
+    "score": 0.77
+   }
+  ]
+ },
+ {
+  "id": "c3",
+  "start": 45.8,
+  "end": 46.4,
+  "text": "hay",
+  "words": [
+   {
+    "text": "hay",
+    "start": 45.945,
+    "end": 46.131,
+    "score": 0.1
+   }
+  ]
+ }
+]

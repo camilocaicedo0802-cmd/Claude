@@ -1,0 +1,177 @@
+[
+ {
+  "text": " Descubre",
+  "startMs": 0,
+  "endMs": 220,
+  "timestampMs": 110,
+  "confidence": 0.8
+ },
+ {
+  "text": " por",
+  "startMs": 220,
+  "endMs": 380,
+  "timestampMs": 300,
+  "confidence": 0.695
+ },
+ {
+  "text": " qué",
+  "startMs": 380,
+  "endMs": 520,
+  "timestampMs": 450,
+  "confidence": 0.872
+ },
+ {
+  "text": " cada",
+  "startMs": 520,
+  "endMs": 680,
+  "timestampMs": 600,
+  "confidence": 0.978
+ },
+ {
+  "text": " vez",
+  "startMs": 680,
+  "endMs": 920,
+  "timestampMs": 800,
+  "confidence": 0.998
+ },
+ {
+  "text": " más",
+  "startMs": 920,
+  "endMs": 1160,
+  "timestampMs": 1040,
+  "confidence": 0.992
+ },
+ {
+  "text": " gente",
+  "startMs": 1160,
+  "endMs": 1480,
+  "timestampMs": 1320,
+  "confidence": 0.995
+ },
+ {
+  "text": " se",
+  "startMs": 1480,
+  "endMs": 1780,
+  "timestampMs": 1630,
+  "confidence": 0.991
+ },
+ {
+  "text": " está",
+  "startMs": 1780,
+  "endMs": 1920,
+  "timestampMs": 1850,
+  "confidence": 0.976
+ },
+ {
+  "text": " pasando",
+  "startMs": 1920,
+  "endMs": 2340,
+  "timestampMs": 2130,
+  "confidence": 0.996
+ },
+ {
+  "text": " a",
+  "startMs": 2340,
+  "endMs": 2560,
+  "timestampMs": 2450,
+  "confidence": 0.992
+ },
+ {
+  "text": " un",
+  "startMs": 2560,
+  "endMs": 2660,
+  "timestampMs": 2610,
+  "confidence": 0.984
+ },
+ {
+  "text": " eléctrico.",
+  "startMs": 2660,
+  "endMs": 3180,
+  "timestampMs": 2920,
+  "confidence": 0.962
+ },
+ {
+  "text": " Y",
+  "startMs": 3500,
+  "endMs": 4020,
+  "timestampMs": 3760,
+  "confidence": 0.993
+ },
+ {
+  "text": " descubre",
+  "startMs": 4020,
+  "endMs": 4680,
+  "timestampMs": 4350,
+  "confidence": 1.0
+ },
+ {
+  "text": " por",
+  "startMs": 4680,
+  "endMs": 4880,
+  "timestampMs": 4780,
+  "confidence": 0.998
+ },
+ {
+  "text": " qué",
+  "startMs": 4880,
+  "endMs": 5140,
+  "timestampMs": 5010,
+  "confidence": 1.0
+ },
+ {
+  "text": " más",
+  "startMs": 5140,
+  "endMs": 5400,
+  "timestampMs": 5270,
+  "confidence": 0.999
+ },
+ {
+  "text": " personas",
+  "startMs": 5400,
+  "endMs": 5920,
+  "timestampMs": 5660,
+  "confidence": 1.0
+ },
+ {
+  "text": " se",
+  "startMs": 5920,
+  "endMs": 6240,
+  "timestampMs": 6080,
+  "confidence": 0.997
+ },
+ {
+  "text": " pasan",
+  "startMs": 6240,
+  "endMs": 6720,
+  "timestampMs": 6480,
+  "confidence": 1.0
+ },
+ {
+  "text": " ahora",
+  "startMs": 6720,
+  "endMs": 6920,
+  "timestampMs": 6820,
+  "confidence": 0.998
+ },
+ {
+  "text": " a",
+  "startMs": 6920,
+  "endMs": 7300,
+  "timestampMs": 7110,
+  "confidence": 1.0
+ },
+ {
+  "text": " autos",
+  "startMs": 7300,
+  "endMs": 7660,
+  "timestampMs": 7480,
+  "confidence": 0.995
+ },
+ {
+  "text": " eléctricos.",
+  "startMs": 7660,
+  "endMs": 8260,
+  "timestampMs": 7960,
+  "confidence": 0.999
+ }
+]

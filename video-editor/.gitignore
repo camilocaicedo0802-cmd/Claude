@@ -29,3 +29,6 @@ analysis/tmp_clips/
 public/clips_old/
 public/clips_prev_grade/
 public/logo/
+analysis/recap/*/
+assets_in/
+out/

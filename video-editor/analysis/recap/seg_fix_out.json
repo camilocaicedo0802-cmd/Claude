@@ -1,0 +1,54 @@
+[
+ {
+  "id": "b1",
+  "start": 46.85,
+  "end": 48.95,
+  "text": "penas, sí, hay",
+  "words": [
+   {
+    "text": "penas,",
+    "start": 47.173,
+    "end": 47.496,
+    "score": 0.79
+   },
+   {
+    "text": "sí,",
+    "start": 47.638,
+    "end": 47.759,
+    "score": 0.99
+   },
+   {
+    "text": "hay",
+    "start": 47.86,
+    "end": 48.364,
+    "score": 0.33
+   }
+  ]
+ },
+ {
+  "id": "b2",
+  "start": 48.85,
+  "end": 50.45,
+  "text": "miedo, hay, pero",
+  "words": [
+   {
+    "text": "miedo,",
+    "start": 49.113,
+    "end": 49.518,
+    "score": 0.25
+   },
+   {
+    "text": "hay,",
+    "start": 49.66,
+    "end": 49.903,
+    "score": 0.33
+   },
+   {
+    "text": "pero",
+    "start": 50.025,
+    "end": 50.247,
+    "score": 1.0
+   }
+  ]
+ }
+]
