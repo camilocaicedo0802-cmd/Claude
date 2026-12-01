@@ -134,7 +134,7 @@ def slope(t, dur, mode="cut", t0=0.3, title=None):
         bottom = np.array([[x, gy(x)] for x in np.linspace(toe, ROAD_X, 30)])
         fillp = np.vstack([[[ROAD_X, road_y], [x0, road_y]], bottom])
         fill_poly(img, fillp, FILL)
-        for i in range(40):
+        for i in range(40 if toe < ROAD_X - 30 else 0):
             x = rng.uniform(toe, ROAD_X - 10)
             y = rng.uniform(road_y + 8, gy(x) - 4) if gy(x) - 4 > road_y + 8 else road_y + 8
             cv2.circle(img, (int(x), int(y)), int(rng.uniform(3, 8)), ROCK_HI, -1, cv2.LINE_AA)
