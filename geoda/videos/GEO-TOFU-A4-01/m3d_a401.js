@@ -164,3 +164,4 @@ export const S = {
     };
   },
 };
+export { table, lcdTex, scale, calculator, bill, wallet, calendar };
