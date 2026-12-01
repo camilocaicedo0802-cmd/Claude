@@ -1,7 +1,7 @@
-# GEO-TOFU-A4-01 · Duración / báscula · v1
+# GEO-TOFU-A4-01 · Duración / báscula · v2
 
 - **Sin cifras** (Camilo, 30-nov): no hay gramos reales de la báscula, así que la báscula 3D nunca muestra gramos; el visor
-  dice "DÍA 1" / "DÍA 30" y la voz dice "Día treinta: casi no bajó de peso". Si llegan los gramos reales se puede rehacer
+  dice "DÍA 1" / "DÍA 30" y la voz dice "Día treinta: casi no baja de peso". Si llegan los gramos reales se puede rehacer
   con el visor y la voz del brief.
 - Voz en off: Felipe (creador, H; alterna con el POV de mujer del A3-10), Gemini TTS gemini-3.8-flash-tts, voz Sadachbia,
   una toma (regla 47); B1 regrabada con la misma voz ("Antes, yo compraba…": en la toma sonaba "compro").
@@ -18,3 +18,11 @@
 - QA: textos fuera del producto y de la cara; movimiento ≥ 2,4; -14 LUFS. Costo: 1 imagen + 1 clip Kling = US$0,40.
 
 Montaje: render 3D (`jobs.txt`, `m3d_a401.js` como `m3d/a401.js`; necesita `m3d/a305.js`) y `python3 build.py`.
+
+## v2 (1-dic)
+- Camilo: la frase del B6 debe decir **"casi no baja de peso"** (no "bajó"). Es el único cambio; escenas, otras frases y CTA iguales a v1.
+- La cuota diaria de gemini-3.8-flash-tts estaba agotada y en dos tomas de 3.8 el "baja" se oía "bajo"/"bajé" (prueba de opción forzada).
+  Se usó el respaldo de la regla 47 (gemini-3.1-flash-tts, voz Sadachbia, mismo perfil): `vo/vo_b6.wav` → pausas recortadas
+  (cut_lines.py) y atempo 1,1 para igualar el ritmo de las otras frases → `vo/B6_t.wav` (2,49 s). STT: "Día 30, casi no baja de peso" (5/5 "baja").
+  Tono medio 123 Hz (B7 122 Hz, B5 107 Hz): misma voz.
+- Escena 3D b6 re-renderizada a 2,61 s (jobs.txt). Duración final: Hook A 30,8 s · B 30,9 s · C 32,2 s · D 32,1 s.

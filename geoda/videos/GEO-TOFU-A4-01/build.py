@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
 """GEO-TOFU-A4-01 · Duración / báscula · ~30-31 s · CTA principal K7 1 piedra = 1 año (ahorro) + alterno K2 Navidad.
 SIN CIFRAS (Camilo, 30-nov: no hay gramos reales): la báscula 3D nunca muestra gramos; el visor dice 'DÍA 1' / 'DÍA 30' y la voz
-dice 'Día treinta: casi no bajó de peso'. Black Friday terminó: alternos con Navidad (1-24 dic).
-Voz en off: Felipe, creador (H), Gemini TTS gemini-3.8-flash-tts, voz Sadachbia, una toma; B1 regrabada ('compraba' sonaba 'compro').
+dice 'Día treinta: casi no baja de peso' (v2, 1-dic: antes decía 'bajó'). Black Friday terminó: alternos con Navidad (1-24 dic).
+Voz en off: Felipe, creador (H), Gemini TTS gemini-3.8-flash-tts, voz Sadachbia, una toma; B1 regrabada ('compraba' sonaba 'compro');
+B6 v2 con el respaldo de la regla 47 (gemini-3.1-flash-tts, misma voz Sadachbia, atempo 1,1): en 3.8 'baja' se oía 'bajo/bajé'.
 Felipe nunca habla a cámara (labios cerrados); del clip solo 0-1,7 s (después levanta un frasco con letras falsas).
 Planos: escenas 3D (regla 49, m3d/a401.js: montaña de frascos + calculadora, billetera con billetes, repisa de frascos vacíos,
 calculadora '$___', báscula día 1 y día 30, cierre 1 piedra = 1 año) + producto real (GEODA a contraluz y en el baño, grifo,
@@ -24,7 +25,7 @@ def vd(k, extra=0.0):
     return round(B.dur_of(f'{VO}/{k}_t.wav') + 0.12 + extra, 2)
 
 base = dict(
-    id='GEO_TOFU_A4_01', fmt='BASCULA', version=1, tmp=TMP, out_dir=OUT, vo_dir=VO,
+    id='GEO_TOFU_A4_01', fmt='BASCULA', version=2, tmp=TMP, out_dir=OUT, vo_dir=VO,
     min_face=50, ai_label=False, hook_text_until=3.0, music=f'{AU}/music_821.mp3', music_vol=0.09,
     hooks={
         'HA': dict(vo='HA', dur=vd('HA'), subs=False, text=('¿Cuánta plata se te va', 'en desodorante al año?'),
@@ -42,7 +43,7 @@ base = dict(
         dict(key='B3', vo='B3', dur=vd('B3'), line='Ahí descubrí esto: una piedra mineral que se usa como desodorante.', head='Una piedra mineral', sfx=[(1.2, f'{AU}/sfx_glint.wav', 0.35)]),
         dict(key='B4', vo='B4', dur=vd('B4'), line='La marca dice que una piedra dura un año. La puse en la báscula.', head='A la báscula', sfx=[(2.6, f'{AU}/sfx_thud.wav', 0.45), (2.65, f'{AU}/sfx_chime.wav', 0.25)]),
         dict(key='B5', vo='B5', dur=vd('B5'), line='Se moja, se pasa, se guarda seca. Todos los días.', head='Uso diario', sfx=[(0.05, f'{AU}/sfx_drip.wav', 0.4), (1.5, f'{AU}/sfx_tap.wav', 0.35)]),
-        dict(key='B6', vo='B6', dur=vd('B6'), line='Día treinta: casi no bajó de peso.', head='Día 30: casi igual', sfx=[(0.95, f'{AU}/sfx_chime.wav', 0.3)]),
+        dict(key='B6', vo='B6', dur=vd('B6'), line='Día treinta: casi no baja de peso.', head='Día 30: casi igual', sfx=[(0.95, f'{AU}/sfx_chime.wav', 0.3)]),
         dict(key='B7', vo='B7', dur=vd('B7'), line='Por eso una piedra dura un año. Lo actualizo cada mes.', head='1 piedra = 1 año 🔁'),
         dict(key='B8', vo='K7', dur=vd('K7', 0.5), line='Se llama GEODA: una piedra te dura un año. Toca el link, y haz la cuenta.', sfx=[(0.5 + 0.28 * i, f'{AU}/sfx_tap.wav', 0.25) for i in range(6)]),
     ],
