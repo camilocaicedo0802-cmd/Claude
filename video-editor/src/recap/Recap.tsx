@@ -122,16 +122,20 @@ const musicDb = (f: number) => {
   return interpolate(f, k.map((x) => x.f), k.map((x) => x.db), clamp);
 };
 
+// La voz del iPhone es suave (pico -7,1 dBFS, -25,5 LUFS). Regla del cliente: la voz no se procesa;
+// solo se sube el volumen de TODO por igual (voz, música y SFX), sin limitador ni compresor.
+const MASTER_DB = 6;
+
 const SoundTrack: React.FC = () => (
   <>
     {/* Voz original (IMG_7945) sin procesar: solo cortada, con fundidos de 8-12 ms en los bordes */}
-    <Audio src={staticFile("recap/voice_recap.wav")} name="Voz" />
-    <Audio src={staticFile(R.music.file)} volume={(f) => dbToGain(musicDb(f))} name="Música" />
+    <Audio src={staticFile("recap/voice_recap.wav")} volume={dbToGain(MASTER_DB)} name="Voz" />
+    <Audio src={staticFile(R.music.file)} volume={(f) => dbToGain(musicDb(f) + MASTER_DB)} name="Música" />
     {R.sfx.map((s, i) => (
       <Sequence key={i} from={s.from_} durationInFrames={s.dur ?? undefined} name={`SFX ${s.file.replace("sfx/", "")}`}>
         <Audio
           src={staticFile(s.file)}
-          volume={(f) => dbToGain(s.db) * (s.dur ? interpolate(f, [s.dur - 4, s.dur], [1, 0], clamp) : 1)}
+          volume={(f) => dbToGain(s.db + MASTER_DB) * (s.dur ? interpolate(f, [s.dur - 4, s.dur], [1, 0], clamp) : 1)}
         />
       </Sequence>
     ))}

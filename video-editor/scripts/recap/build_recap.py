@@ -99,6 +99,10 @@ T("Oigan,", "black", 250, 540, 1240, W("oigan"), W("una"), fill="lilac", enter="
 T("una de las cosas", "thin", 70, 120, 1080, W("una"), W("y", 60), align="left", enter="tilt", covers=(W("una"), W("que")), sfx="type")
 T("que más me ha llamado la", "thin", 62, 960, 1180, W("que"), W("y", 60), align="right", enter="tilt", covers=(W("que"), W("atención")), sfx="type")
 T("atención", "serifI", 300, 540, 560, W("atención"), W("que", 90), fill="ocean", enter="zoomBlur", behind=True, opacity=1.0, covers=(W("atención"), W("atención") + 3), sfx="big")
+# 1b) que me llena mucho
+T("que me", "thin", 70, 280, 1090, W("que", 90), W("de", 140), align="left", enter="tilt", covers=(W("y", 60), W("llena")), sfx="type")
+T("llena", "serifI", 260, 540, 1270, W("llena"), W("de", 140), fill="lilac", enter="zoomBlur", covers=(W("llena"), W("mucho")), sfx="big")
+T("MUCHO", "black", 150, 760, 1430, W("mucho"), W("de", 140), fill="white", enter="rise", tilt=-12, covers=(W("mucho"), W("mucho") + 3), sfx="big")
 # 2) ternura / gratitud
 T("de", "thin", 70, 250, 1110, W("de", 140), W("y", 170), align="left", enter="tilt", covers=(W("de", 140), W("de", 140) + 2), sfx="type")
 T("ternura", "serifI", 280, 540, 1300, W("ternura"), W("y", 170), fill="rose", enter="letters", letters=True, covers=(W("ternura"), W("ternura") + 3), sfx="big")
@@ -107,6 +111,10 @@ T("gratitud.", "serifI", 270, 540, 1300, W("gratitud"), W("trabajando"), fill="g
 # 3) marketing (sobre b-roll del equipo)
 T("trabajando con", "medium", 70, 110, 1130, W("trabajando"), W("es", W("marketing")), align="left", enter="slideL", covers=(W("trabajando"), W("marketing")), sfx="type")
 T("MARKETING", "black", 190, 540, 1310, W("marketing"), W("es", W("marketing")), fill="teal", enter="slideL", track=-0.01, covers=(W("marketing"), W("marketing") + 3), sfx="big")
+# 3b) es que muchas personas obviamente
+T("es que muchas", "thin", 70, 540, 1080, W("es", 250), W("tenemos"), enter="tilt", covers=(W("es", 250), W("personas")), sfx="type")
+T("personas", "serifI", 260, 540, 1270, W("personas"), W("tenemos"), fill="pearl", enter="letters", letters=True, covers=(W("personas"), W("obviamente")), sfx="big")
+T("obviamente", "medium", 76, 760, 1430, W("obviamente"), W("tenemos"), enter="slideR", covers=(W("obviamente"), W("tenemos")), sfx="type")
 # 4) temor a la imagen
 T("tenemos", "thin", 66, 540, 175, W("tenemos"), W("que", W("imagen")), enter="tilt", covers=(W("tenemos"), W("temor")), sfx="type")
 T("temor", "serif", 360, 540, 520, W("temor"), W("que", W("imagen")), fill="ink", enter="zoomBlur", behind=True, tremble=True, opacity=1.0, covers=(W("temor"), W("temor") + 3), sfx="big")
@@ -128,17 +136,17 @@ T("y a todo.", "thin", 72, 930, 1330, W("y", W("cámaras")), WE("todo") + 4, ali
 T("por lo menos hoy estoy", "thin", 64, 540, 1080, W("por"), W("una", W("presenciando")), enter="tilt", covers=(W("por"), W("presenciando")), sfx="type")
 T("presenciando", "serifI", 190, 540, 1250, W("presenciando"), W("una", W("presenciando")), fill="pearl", enter="letters", letters=True, covers=(W("presenciando"), W("presenciando") + 3), sfx="big")
 # 9) una persona / bien o mal (sobre b-roll del cliente)
-T("UNA PERSONA", "black", 160, 540, 1200, W("una", W("presenciando")), W("que", W("persona")), fill="gold", enter="slideR", shine=True, covers=(W("una", W("presenciando")), W("que", W("persona"))), sfx="big")
-T("que no importa si lo haces", "thin", 70, 540, 1010, W("que", W("persona")), W("sino") + 2, enter="tilt", covers=(W("que", W("persona")), W("bien")), sfx="type")
-T("bien", "serifI", 230, 330, 1180, W("bien"), W("sino") + 2, fill="pearl", enter="zoomBlur", covers=(W("bien"), W("o", W("bien"))), sfx="big")
+T("UNA PERSONA", "black", 160, 540, 1200, W("una", W("presenciando")), W("que", W("persona")), fill="goldDeep", enter="slideR", shine=True, covers=(W("una", W("presenciando")), W("que", W("persona"))), sfx="big")
+T("que no importa si lo haces", "medium", 70, 540, 1010, W("que", W("persona")), W("sino") + 2, enter="tilt", covers=(W("que", W("persona")), W("bien")), sfx="type")
+T("bien", "serifI", 230, 330, 1180, W("bien"), W("sino") + 2, fill="ink", enter="zoomBlur", covers=(W("bien"), W("o", W("bien"))), sfx="big")
 T("o", "medium", 96, 560, 1300, W("o", W("bien")), W("sino") + 2, enter="tilt", covers=(W("o", W("bien")), W("mal")))
-T("mal", "serifI", 230, 770, 1420, W("mal"), W("sino") + 2, fill="pearl", enter="zoomBlur", strike=W("mal") + 4, covers=(W("mal"), W("mal") + 3), sfx="big")
+T("mal", "serifI", 230, 770, 1420, W("mal"), W("sino") + 2, fill="ink", enter="zoomBlur", strike=W("mal") + 4, covers=(W("mal"), W("mal") + 3), sfx="big")
 # 10) AMOR (primer golpe de la música) y disposición
 T("sino el", "thin", 72, 540, 165, W("sino"), W("con", W("disposición")), enter="tilt", covers=(W("sino"), W("amor")), sfx="type")
 T("AMOR", "black", 330, 540, 520, W("amor"), W("con", W("disposición")), fill="neon", glow="pink", enter="rise", behind=True, covers=(W("amor"), W("amor") + 3), sfx="drop")
 T("y la", "thin", 68, 200, 1090, W("y", W("amor")), W("con", W("disposición")), align="left", enter="tilt", covers=(W("y", W("amor")), W("disposición")), sfx="type")
-T("disposición", "serifI", 200, 540, 1260, W("disposición"), W("con", W("disposición")), fill="ocean", enter="letters", letters=True, shine=True, covers=(W("disposición"), W("disposición") + 3), sfx="big")
-T("con la que quieres", "thin", 66, 540, 1060, W("con", W("disposición")), WE("hacerlo") + 3, enter="tilt", covers=(W("con", W("disposición")), W("hacerlo")), sfx="type")
+T("disposición", "serifI", 200, 540, 1260, W("disposición"), W("con", W("disposición")), fill="pearl", enter="letters", letters=True, shine=True, covers=(W("disposición"), W("disposición") + 3), sfx="big")
+T("con la que quieres", "medium", 66, 540, 1060, W("con", W("disposición")), WE("hacerlo") + 3, enter="tilt", covers=(W("con", W("disposición")), W("hacerlo")), sfx="type")
 T("hacerlo", "black", 170, 540, 1240, W("hacerlo"), WE("hacerlo") + 3, fill="white", enter="slideL", covers=(W("hacerlo"), W("hacerlo") + 3), sfx="big")
 # 11) tu trabajo / te gusta
 T("te importa", "thin", 68, 540, 1070, W("te", 820), W("te", W("trabajo")), enter="tilt", covers=(W("te", 820), W("tu", 820)), sfx="type")
@@ -166,11 +174,11 @@ T("no lo vamos a dejar en mal", "medium", 66, 540, 1180, W("no", 1150), WE("mal"
 T("vamos a tratar de que", "thin", 66, 540, 1080, W("vamos", 1200), W("lo", 1240), enter="tilt", covers=(W("vamos", 1200), W("le", 1200)), sfx="type")
 T("le salga", "black", 150, 540, 1240, W("le", 1200), W("lo", 1240), fill="white", enter="rise", tilt=-12, covers=(W("le", 1200), W("lo", 1240)), sfx="big")
 T("lo más", "thin", 72, 250, 1090, W("lo", 1240), W("porque", 1290), align="left", enter="tilt", covers=(W("lo", 1240), W("perfecto")), sfx="type")
-T("PERFECTO", "black", 190, 540, 1270, W("perfecto"), W("porque", 1290), fill="gold", enter="slideL", shine=True, covers=(W("perfecto"), W("posible")), sfx="big")
-T("posible", "serifI", 150, 840, 1420, W("posible"), W("porque", 1290), align="right", fill="pearl", enter="zoomBlur", covers=(W("posible"), W("porque", 1290)), sfx="type")
+T("PERFECTO", "black", 190, 540, 1270, W("perfecto"), W("porque", 1290), fill="goldDeep", enter="slideL", shine=True, covers=(W("perfecto"), W("posible")), sfx="big")
+T("posible", "serifI", 150, 840, 1420, W("posible"), W("porque", 1290), align="right", fill="ink", enter="zoomBlur", covers=(W("posible"), W("porque", 1290)), sfx="type")
 # 16) cierre: excelencia
-T("porque queremos hacer las cosas", "thin", 62, 540, 1080, W("porque", 1290), TOTAL, enter="tilt", covers=(W("porque", 1290), W("con", 1330)), sfx="type")
-T("con", "thin", 70, 200, 1190, W("con", 1330), TOTAL, align="left", enter="tilt", covers=(W("con", 1330), W("excelencia")))
+T("porque queremos hacer las cosas", "thin", 62, 540, 1080, W("porque", 1290), W("excelencia") + 10, enter="tilt", covers=(W("porque", 1290), W("con", 1330)), sfx="type")
+T("con", "thin", 70, 200, 1190, W("con", 1330), W("excelencia") + 10, align="left", enter="tilt", covers=(W("con", 1330), W("excelencia")))
 T("excelencia.", "serifI", 250, 540, 520, W("excelencia"), TOTAL, fill="goldDeep", enter="letters", letters=True, shine=True, behind=True, covers=(W("excelencia"), W("excelencia") + 3), sfx="drop")
 
 # tramos con la persona recortada delante de los textos "behind" (solo sobre su toma, nunca sobre b-roll)
@@ -247,15 +255,15 @@ for e in E:
     elif e["sfx"] == "big":
         S(big_cycle[nb % 4], e["from_"], -15); nb += 1
     elif e["sfx"] == "drop":
-        S("bass_deep1", e["from_"], -12)
-        S("whoosh_2", e["from_"], -14)
+        S("bass_deep1", e["from_"], -14)
+        S("whoosh_2", e["from_"], -16)
 for b in B:
     S("swoosh_03", b["from_"], -20)
 for p in PILLS:
     S("pop", p["from_"] + 1, -16)
 S("shutter", VIEWFINDER["from_"] + 2, -14)
 S("riser_sharp", W("amor") - 1, -16)
-S("subrayado", E[[e["text"] for e in E].index("mal")]["strike"], -14, dur=12)
+S("subrayado", E[[e["text"] for e in E].index("mal")]["strike"], -16, dur=12)
 S("chasquido", LOGO["from_"] + 1, -14)
 
 # ---------------------------------------------------------------- música

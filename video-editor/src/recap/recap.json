@@ -437,6 +437,90 @@
    "sfx": "big"
   },
   {
+   "text": "que me",
+   "font": "thin",
+   "size": 70,
+   "x": 280,
+   "y": 1090,
+   "from_": 98,
+   "to": 143,
+   "fill": "white",
+   "align": "left",
+   "enter": "tilt",
+   "exit": "blur",
+   "behind": false,
+   "opacity": 1.0,
+   "tremble": false,
+   "shine": false,
+   "glow": null,
+   "strike": null,
+   "letters": false,
+   "tilt": 0,
+   "drift": 0.03,
+   "track": 0.0,
+   "covers": [
+    72,
+    110
+   ],
+   "sfx": "type"
+  },
+  {
+   "text": "llena",
+   "font": "serifI",
+   "size": 260,
+   "x": 540,
+   "y": 1270,
+   "from_": 110,
+   "to": 143,
+   "fill": "lilac",
+   "align": "center",
+   "enter": "zoomBlur",
+   "exit": "blur",
+   "behind": false,
+   "opacity": 1.0,
+   "tremble": false,
+   "shine": false,
+   "glow": null,
+   "strike": null,
+   "letters": false,
+   "tilt": 0,
+   "drift": 0.03,
+   "track": 0.0,
+   "covers": [
+    110,
+    124
+   ],
+   "sfx": "big"
+  },
+  {
+   "text": "MUCHO",
+   "font": "black",
+   "size": 150,
+   "x": 760,
+   "y": 1430,
+   "from_": 124,
+   "to": 143,
+   "fill": "white",
+   "align": "center",
+   "enter": "rise",
+   "exit": "blur",
+   "behind": false,
+   "opacity": 1.0,
+   "tremble": false,
+   "shine": false,
+   "glow": null,
+   "strike": null,
+   "letters": false,
+   "tilt": -12,
+   "drift": 0.03,
+   "track": 0.0,
+   "covers": [
+    124,
+    127
+   ],
+   "sfx": "big"
+  },
+  {
    "text": "de",
    "font": "thin",
    "size": 70,
@@ -603,6 +687,90 @@
     238
    ],
    "sfx": "big"
+  },
+  {
+   "text": "es que muchas",
+   "font": "thin",
+   "size": 70,
+   "x": 540,
+   "y": 1080,
+   "from_": 253,
+   "to": 315,
+   "fill": "white",
+   "align": "center",
+   "enter": "tilt",
+   "exit": "blur",
+   "behind": false,
+   "opacity": 1.0,
+   "tremble": false,
+   "shine": false,
+   "glow": null,
+   "strike": null,
+   "letters": false,
+   "tilt": 0,
+   "drift": 0.03,
+   "track": 0.0,
+   "covers": [
+    253,
+    275
+   ],
+   "sfx": "type"
+  },
+  {
+   "text": "personas",
+   "font": "serifI",
+   "size": 260,
+   "x": 540,
+   "y": 1270,
+   "from_": 275,
+   "to": 315,
+   "fill": "pearl",
+   "align": "center",
+   "enter": "letters",
+   "exit": "blur",
+   "behind": false,
+   "opacity": 1.0,
+   "tremble": false,
+   "shine": false,
+   "glow": null,
+   "strike": null,
+   "letters": true,
+   "tilt": 0,
+   "drift": 0.03,
+   "track": 0.0,
+   "covers": [
+    275,
+    292
+   ],
+   "sfx": "big"
+  },
+  {
+   "text": "obviamente",
+   "font": "medium",
+   "size": 76,
+   "x": 760,
+   "y": 1430,
+   "from_": 292,
+   "to": 315,
+   "fill": "white",
+   "align": "center",
+   "enter": "slideR",
+   "exit": "blur",
+   "behind": false,
+   "opacity": 1.0,
+   "tremble": false,
+   "shine": false,
+   "glow": null,
+   "strike": null,
+   "letters": false,
+   "tilt": 0,
+   "drift": 0.03,
+   "track": 0.0,
+   "covers": [
+    292,
+    315
+   ],
+   "sfx": "type"
   },
   {
    "text": "tenemos",
@@ -920,7 +1088,7 @@
    "y": 1200,
    "from_": 601,
    "to": 625,
-   "fill": "gold",
+   "fill": "goldDeep",
    "align": "center",
    "enter": "slideR",
    "exit": "blur",
@@ -942,7 +1110,7 @@
   },
   {
    "text": "que no importa si lo haces",
-   "font": "thin",
+   "font": "medium",
    "size": 70,
    "x": 540,
    "y": 1010,
@@ -976,7 +1144,7 @@
    "y": 1180,
    "from_": 687,
    "to": 718,
-   "fill": "pearl",
+   "fill": "ink",
    "align": "center",
    "enter": "zoomBlur",
    "exit": "blur",
@@ -1032,7 +1200,7 @@
    "y": 1420,
    "from_": 701,
    "to": 718,
-   "fill": "pearl",
+   "fill": "ink",
    "align": "center",
    "enter": "zoomBlur",
    "exit": "blur",
@@ -1144,7 +1312,7 @@
    "y": 1260,
    "from_": 752,
    "to": 776,
-   "fill": "ocean",
+   "fill": "pearl",
    "align": "center",
    "enter": "letters",
    "exit": "blur",
@@ -1166,7 +1334,7 @@
   },
   {
    "text": "con la que quieres",
-   "font": "thin",
+   "font": "medium",
    "size": 66,
    "x": 540,
    "y": 1060,
@@ -1760,7 +1928,7 @@
    "y": 1270,
    "from_": 1269,
    "to": 1308,
-   "fill": "gold",
+   "fill": "goldDeep",
    "align": "center",
    "enter": "slideL",
    "exit": "blur",
@@ -1788,7 +1956,7 @@
    "y": 1420,
    "from_": 1287,
    "to": 1308,
-   "fill": "pearl",
+   "fill": "ink",
    "align": "right",
    "enter": "zoomBlur",
    "exit": "blur",
@@ -1815,7 +1983,7 @@
    "x": 540,
    "y": 1080,
    "from_": 1308,
-   "to": 1394,
+   "to": 1358,
    "fill": "white",
    "align": "center",
    "enter": "tilt",
@@ -1843,7 +2011,7 @@
    "x": 200,
    "y": 1190,
    "from_": 1343,
-   "to": 1394,
+   "to": 1358,
    "fill": "white",
    "align": "left",
    "enter": "tilt",
@@ -1925,78 +2093,7 @@
   "y": 880,
   "aspect": 4.068452380952381
  },
- "subs": [
-  {
-   "words": [
-    {
-     "text": "y",
-     "f": 72
-    }
-   ],
-   "from_": 72,
-   "to": 82
-  },
-  {
-   "words": [
-    {
-     "text": "que",
-     "f": 98
-    },
-    {
-     "text": "me",
-     "f": 105
-    },
-    {
-     "text": "llena",
-     "f": 110
-    }
-   ],
-   "from_": 98,
-   "to": 124
-  },
-  {
-   "words": [
-    {
-     "text": "mucho",
-     "f": 124
-    }
-   ],
-   "from_": 124,
-   "to": 146
-  },
-  {
-   "words": [
-    {
-     "text": "es",
-     "f": 253
-    },
-    {
-     "text": "que",
-     "f": 259
-    }
-   ],
-   "from_": 253,
-   "to": 266
-  },
-  {
-   "words": [
-    {
-     "text": "muchas",
-     "f": 266
-    },
-    {
-     "text": "personas",
-     "f": 275
-    },
-    {
-     "text": "obviamente",
-     "f": 292
-    }
-   ],
-   "from_": 266,
-   "to": 315
-  }
- ],
+ "subs": [],
  "transitions": [
   {
    "at": 217,
@@ -2224,7 +2321,37 @@
   },
   {
    "file": "sfx/whoosh_short3.wav",
-   "from_": 131,
+   "from_": 93,
+   "db": -15,
+   "dur": null
+  },
+  {
+   "file": "sfx/tecla.wav",
+   "from_": 96,
+   "db": -22,
+   "dur": null
+  },
+  {
+   "file": "sfx/key_click1.wav",
+   "from_": 98,
+   "db": -16,
+   "dur": null
+  },
+  {
+   "file": "sfx/key_click2.wav",
+   "from_": 99,
+   "db": -16,
+   "dur": null
+  },
+  {
+   "file": "sfx/whoosh_4.wav",
+   "from_": 103,
+   "db": -15,
+   "dur": null
+  },
+  {
+   "file": "sfx/whoosh_swhoosh.wav",
+   "from_": 136,
    "db": -15,
    "dur": null
   },
@@ -2235,8 +2362,8 @@
    "dur": null
   },
   {
-   "file": "sfx/whoosh_4.wav",
-   "from_": 160,
+   "file": "sfx/whoosh_5.wav",
+   "from_": 167,
    "db": -15,
    "dur": null
   },
@@ -2283,6 +2410,12 @@
    "dur": null
   },
   {
+   "file": "sfx/whoosh_short3.wav",
+   "from_": 218,
+   "db": -15,
+   "dur": null
+  },
+  {
    "file": "sfx/key_click1.wav",
    "from_": 220,
    "db": -16,
@@ -2295,9 +2428,69 @@
    "dur": null
   },
   {
-   "file": "sfx/whoosh_swhoosh.wav",
-   "from_": 223,
+   "file": "sfx/tecla.wav",
+   "from_": 251,
+   "db": -22,
+   "dur": null
+  },
+  {
+   "file": "sfx/key_click1.wav",
+   "from_": 254,
+   "db": -16,
+   "dur": null
+  },
+  {
+   "file": "sfx/whoosh_4.wav",
+   "from_": 254,
    "db": -15,
+   "dur": null
+  },
+  {
+   "file": "sfx/key_click2.wav",
+   "from_": 256,
+   "db": -16,
+   "dur": null
+  },
+  {
+   "file": "sfx/tecla.wav",
+   "from_": 256,
+   "db": -22,
+   "dur": null
+  },
+  {
+   "file": "sfx/key_click1.wav",
+   "from_": 258,
+   "db": -16,
+   "dur": null
+  },
+  {
+   "file": "sfx/tecla.wav",
+   "from_": 290,
+   "db": -22,
+   "dur": null
+  },
+  {
+   "file": "sfx/key_click1.wav",
+   "from_": 292,
+   "db": -16,
+   "dur": null
+  },
+  {
+   "file": "sfx/key_click2.wav",
+   "from_": 293,
+   "db": -16,
+   "dur": null
+  },
+  {
+   "file": "sfx/tecla.wav",
+   "from_": 293,
+   "db": -22,
+   "dur": null
+  },
+  {
+   "file": "sfx/key_click1.wav",
+   "from_": 295,
+   "db": -16,
    "dur": null
   },
   {
@@ -2325,8 +2518,8 @@
    "dur": null
   },
   {
-   "file": "sfx/whoosh_5.wav",
-   "from_": 318,
+   "file": "sfx/whoosh_swhoosh.wav",
+   "from_": 320,
    "db": -15,
    "dur": null
   },
@@ -2463,14 +2656,8 @@
    "dur": null
   },
   {
-   "file": "sfx/whoosh_short3.wav",
-   "from_": 476,
-   "db": -15,
-   "dur": null
-  },
-  {
-   "file": "sfx/whoosh_4.wav",
-   "from_": 506,
+   "file": "sfx/whoosh_5.wav",
+   "from_": 479,
    "db": -15,
    "dur": null
   },
@@ -2478,6 +2665,12 @@
    "file": "sfx/shutter.wav",
    "from_": 509,
    "db": -14,
+   "dur": null
+  },
+  {
+   "file": "sfx/whoosh_short3.wav",
+   "from_": 510,
+   "db": -15,
    "dur": null
   },
   {
@@ -2559,6 +2752,12 @@
    "dur": null
   },
   {
+   "file": "sfx/whoosh_4.wav",
+   "from_": 556,
+   "db": -15,
+   "dur": null
+  },
+  {
    "file": "sfx/key_click2.wav",
    "from_": 557,
    "db": -16,
@@ -2596,13 +2795,7 @@
   },
   {
    "file": "sfx/whoosh_swhoosh.wav",
-   "from_": 565,
-   "db": -15,
-   "dur": null
-  },
-  {
-   "file": "sfx/whoosh_5.wav",
-   "from_": 587,
+   "from_": 589,
    "db": -15,
    "dur": null
   },
@@ -2679,14 +2872,8 @@
    "dur": null
   },
   {
-   "file": "sfx/whoosh_short3.wav",
-   "from_": 670,
-   "db": -15,
-   "dur": null
-  },
-  {
-   "file": "sfx/whoosh_4.wav",
-   "from_": 680,
+   "file": "sfx/whoosh_5.wav",
+   "from_": 673,
    "db": -15,
    "dur": null
   },
@@ -2697,15 +2884,21 @@
    "dur": null
   },
   {
+   "file": "sfx/whoosh_short3.wav",
+   "from_": 684,
+   "db": -15,
+   "dur": null
+  },
+  {
    "file": "sfx/subrayado.wav",
    "from_": 702,
-   "db": -14,
+   "db": -16,
    "dur": 12
   },
   {
    "file": "sfx/whoosh_2.wav",
    "from_": 703,
-   "db": -14,
+   "db": -16,
    "dur": null
   },
   {
@@ -2729,12 +2922,12 @@
   {
    "file": "sfx/bass_deep1.wav",
    "from_": 728,
-   "db": -12,
+   "db": -14,
    "dur": null
   },
   {
-   "file": "sfx/whoosh_swhoosh.wav",
-   "from_": 740,
+   "file": "sfx/whoosh_4.wav",
+   "from_": 731,
    "db": -15,
    "dur": null
   },
@@ -2799,14 +2992,8 @@
    "dur": null
   },
   {
-   "file": "sfx/whoosh_5.wav",
-   "from_": 790,
-   "db": -15,
-   "dur": null
-  },
-  {
-   "file": "sfx/whoosh_short3.wav",
-   "from_": 819,
+   "file": "sfx/whoosh_swhoosh.wav",
+   "from_": 792,
    "db": -15,
    "dur": null
   },
@@ -2814,6 +3001,12 @@
    "file": "sfx/tecla.wav",
    "from_": 821,
    "db": -22,
+   "dur": null
+  },
+  {
+   "file": "sfx/whoosh_5.wav",
+   "from_": 822,
+   "db": -15,
    "dur": null
   },
   {
@@ -2835,8 +3028,14 @@
    "dur": null
   },
   {
+   "file": "sfx/whoosh_short3.wav",
+   "from_": 837,
+   "db": -15,
+   "dur": null
+  },
+  {
    "file": "sfx/whoosh_4.wav",
-   "from_": 833,
+   "from_": 862,
    "db": -15,
    "dur": null
   },
@@ -2854,20 +3053,14 @@
   },
   {
    "file": "sfx/whoosh_swhoosh.wav",
-   "from_": 871,
-   "db": -15,
-   "dur": null
-  },
-  {
-   "file": "sfx/whoosh_5.wav",
-   "from_": 922,
+   "from_": 924,
    "db": -15,
    "dur": null
   },
   {
    "file": "sfx/whoosh_2.wav",
    "from_": 941,
-   "db": -14,
+   "db": -16,
    "dur": null
   },
   {
@@ -2891,7 +3084,7 @@
   {
    "file": "sfx/bass_deep1.wav",
    "from_": 966,
-   "db": -12,
+   "db": -14,
    "dur": null
   },
   {
@@ -2967,20 +3160,20 @@
    "dur": null
   },
   {
-   "file": "sfx/whoosh_short3.wav",
-   "from_": 1038,
-   "db": -15,
-   "dur": null
-  },
-  {
    "file": "sfx/key_click1.wav",
    "from_": 1041,
    "db": -16,
    "dur": null
   },
   {
-   "file": "sfx/whoosh_4.wav",
-   "from_": 1061,
+   "file": "sfx/whoosh_5.wav",
+   "from_": 1041,
+   "db": -15,
+   "dur": null
+  },
+  {
+   "file": "sfx/whoosh_short3.wav",
+   "from_": 1065,
    "db": -15,
    "dur": null
   },
@@ -2997,8 +3190,8 @@
    "dur": null
   },
   {
-   "file": "sfx/whoosh_swhoosh.wav",
-   "from_": 1099,
+   "file": "sfx/whoosh_4.wav",
+   "from_": 1090,
    "db": -15,
    "dur": null
   },
@@ -3183,8 +3376,8 @@
    "dur": null
   },
   {
-   "file": "sfx/whoosh_5.wav",
-   "from_": 1222,
+   "file": "sfx/whoosh_swhoosh.wav",
+   "from_": 1224,
    "db": -15,
    "dur": null
   },
@@ -3201,15 +3394,15 @@
    "dur": null
   },
   {
-   "file": "sfx/whoosh_short3.wav",
-   "from_": 1252,
-   "db": -15,
-   "dur": null
-  },
-  {
    "file": "sfx/key_click1.wav",
    "from_": 1253,
    "db": -16,
+   "dur": null
+  },
+  {
+   "file": "sfx/whoosh_5.wav",
+   "from_": 1255,
+   "db": -15,
    "dur": null
   },
   {
@@ -3287,7 +3480,7 @@
   {
    "file": "sfx/whoosh_2.wav",
    "from_": 1315,
-   "db": -14,
+   "db": -16,
    "dur": null
   },
   {
@@ -3335,7 +3528,7 @@
   {
    "file": "sfx/bass_deep1.wav",
    "from_": 1340,
-   "db": -12,
+   "db": -14,
    "dur": null
   },
   {
