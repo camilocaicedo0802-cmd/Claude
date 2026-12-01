@@ -64,3 +64,13 @@ python3 edit/audio.py out/mix.wav
 RENDER_CRF=20 python3 edit/render.py out/video_noaudio.txt --workers 4 --seg 90
 PY=python3 bash tools/terminar_fp.sh PID_RENDER Foothills_Parkway 33899 149.0 153.6
 ```
+
+## Entrega (1 de diciembre de 2026)
+
+- 4 partes en máxima calidad (CRF 20): 334,6 · 333,8 · 333,9 · 331,2 MiB, 33 899 fotogramas, voz a −14,0 LUFS
+  (música −34,3 y efectos −35,7 LUFS en los stems).
+- Archivo único optimizado (H.264 High): 351 MiB, 1130,0 s; PSNR frente a las partes, por número de fotograma,
+  entre 33 y 37 dB.
+- El render se cayó una vez por un error del diagrama de la ladera (el relleno al empezar la animación); se
+  corrigió, se probaron todos los gráficos y mapas cada 0,1 s y se reanudó desde los trozos ya hechos.
+- Miniaturas, descripción y créditos completos enviados a Ali.
