@@ -86,7 +86,7 @@ En los próximos ángulos: si hay pocos BOFU, agregar BOFU extra igual (guiones 
 ## Lote 6
 | # | Video | Formato | Duración | CTA | Nota |
 |---|---|---|---|---|---|
-| 1 | GEO-TOFU-A4-03 | Claymation (stop-motion IA) | 27 s | 1 piedra te dura 1 año (ahorro) | Claymation: prompt base del brief (plastilina, 12 fps), ref. `pipeline/build_a103_v2.py`. |
+| ✓ | GEO-TOFU-A4-03 (hecho; K7 1 año + alterno Navidad) | Claymation (stop-motion IA) | 21-24 s | 1 piedra te dura 1 año (ahorro) | Claymation: prompt base del brief (plastilina, 12 fps), ref. `pipeline/build_a103_v2.py`. |
 | 2 | GEO-MOFU-A4-04 | Faceless / motion graphics | 33 s | 1 piedra te dura 1 año (ahorro) | Faceless/motion: gráficos sobre fotos reales (ref. `pipeline/motion_v3.py`). |
 | 3 | GEO-MOFU-A4-05 | Podcast | 39 s | Combo 2x para regalar | Podcast: WAN 3.0 con audio nativo, una toma larga por persona y su plano solo cuando habla (ref. `pipeline/build_a105.py`; se puede reutilizar `kit/personajes/podcast/`). |
 | 4 | GEO-BOFU-A4-06 | UGC con avatar IA | 21 s | Se agota rápido | UGC: voz en off storytime, la avatar no mueve los labios (ref. `pipeline/build_a101_v2.py`). |

@@ -61,7 +61,9 @@ def build_shots(cfg, hk):
     d = {r['key']: r['dur'] for r in [dict(key=h, **cfg['hooks'][h]) for h in cfg['hooks']] + cfg['body']}
     clay = dict(stopmo=True)
     sp = {
-        'HA': lambda: [B.shot(T, f's43_ha_{d["HA"]:.2f}', k('k43_ha'), d['HA'], ss=0.0, z0=1.0, z1=1.08, **clay) + ([(380, 780, 720, 1100)],)],
+        # HA: hojas del calendario contra la cámara ('Enero…') y el frasco que salta a la caneca ('…febrero… marzo…'), sin tramos quietos
+        'HA': lambda: [B.shot(T, 's43_ha_a', k('k43_ha'), 2.5, ss=0.0, z0=1.0, z1=1.06, **clay) + ([(380, 780, 720, 1100)],),
+                       B.shot(T, f's43_ha_b_{d["HA"]:.2f}', k('k_cl_b3'), d['HA'] - 2.5, ss=1.1, z0=1.0, z1=1.06, **clay) + ([(180, 720, 820, 1500)],)],
         'HB': lambda: [B.shot(T, f's43_hb_{d["HB"]:.2f}', k('k43_hb'), d['HB'], ss=0.2, z0=1.0, z1=1.12, **clay) + ([(150, 720, 930, 1220)],)],
         'HC': lambda: [B.shot(T, f's43_hc_{d["HC"]:.2f}', k('k43_hc'), d['HC'], ss=0.0, z0=1.0, z1=1.06, **clay) + ([(0, 880, 1080, 1520)],)],
         'HD': lambda: [B.shot(T, f's43_hd_{d["HD"]:.2f}', k('k43_hd'), d['HD'], ss=0.3, z0=1.0, z1=1.16, fy=0.45, **clay) + ([(300, 600, 820, 1650)],)],
@@ -84,5 +86,8 @@ def build_shots(cfg, hk):
 if __name__ == '__main__':
     plan = {'HA': ha, 'HB': base, 'HC': k2, 'HD': k2}
     for hk in sys.argv[1:] or list(plan):
-        cfg = plan[hk]; print(hk, 'dur %.1f' % (cfg['hooks'][hk]['dur'] + sum(r['dur'] for r in cfg['body'])))
+        cfg = plan[hk]
+        if hk == 'HB':   # el HB quedaba en 20,9 s (mínimo TOFU 21 s): cierre 0,35 s más largo
+            cfg = copy.deepcopy(cfg); cfg['body'][-1]['dur'] = round(cfg['body'][-1]['dur'] + 0.35, 2)
+        print(hk, 'dur %.1f' % (cfg['hooks'][hk]['dur'] + sum(r['dur'] for r in cfg['body'])))
         B.build(cfg, hk, build_shots(cfg, hk))

@@ -40,6 +40,7 @@ Los personajes pueden cambiar entre videos; dentro de un video cada personaje co
 | Entrevistada del centro comercial (M, ~35) | Despina (gemini-3.1-flash-tts-preview) | espontánea, calcula en voz alta | A4-02 |
 | Estudiante con mochila (H, ~22) | Zubenelgenubi (gemini-3.1-flash-tts-preview) | relajado, apenado; incrédulo con la piedra | A4-02 |
 | Señora del mercado (M, ~62) | Gacrux (gemini-3.1-flash-tts-preview) | sorprendida y simpática; perfil sin "se queda pensando" (agregaba palabras) | A4-02 |
+| Narrador de cuento de plastilina (H, ~33, Bogotá) | Umbriel (gemini-3.8-flash-tts) | cuento cómico, natural y expresivo (regla 51); escribir 'Y sigue... ahí' (sin la pausa dijo 'Y sí, ya hay') y 'Se llama Geóda. Una piedra…' | A4-03 |
 
 Cada lote tiene dos voces sugeridas en LOTES.md (una M y una H).
 Agregar aquí cada personaje nuevo (y su voz) al crearlo, para que otros videos lo repitan igual.

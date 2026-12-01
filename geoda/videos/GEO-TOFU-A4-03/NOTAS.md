@@ -1,4 +1,4 @@
-# GEO-TOFU-A4-03 · Claymation (stop-motion IA) · v1 (en curso)
+# GEO-TOFU-A4-03 · Claymation (stop-motion IA) · v1 (entregado 1-dic)
 
 - Guion del brief, CTA principal K7 (1 piedra te dura 1 año) y alterno K2 Navidad (vigente hasta el 24-dic).
 - Narrador (H) voz Umbriel (A4-02 fue voz de mujer, regla 12): perfil en `vo/perfil.txt`, frases en `vo/frases.txt`
@@ -18,3 +18,9 @@
   voz nativa, 480p US$0,118/s): natural (9/10, acento colombiano) pero no copia una voz de referencia. Se generó una toma de 30 s
   del narrador (`sd43_a`, US$3,53) antes de que Camilo decidiera seguir con Gemini: no se usa. El perfil ya incluye su dirección
   de voz natural y expresiva (regla 51).
+- Voz final: gemini-3.8-flash-tts, Umbriel, toma 2 (`vo/narr.wav`; en la 1 'Y sigue ahí' sonaba 'Y sí, ya hay' y el K7 agregaba
+  'que sí'): frases.txt con 'Y sigue... ahí.' y 'Se llama Geóda. Una piedra…'. Cada frase verificada sola; "Geoda" 3/3.
+- HA: el hook usa dos planos (hojas del calendario + el frasco que salta a la caneca) para no dejar la piedra quieta 2 s.
+  HB: cierre +0,35 s para llegar a 21 s.
+- Entregado: Hook A 22,2 s · B 21,3 s · C 23,5 s · D 23,8 s; -14 LUFS.
+- Costo A4-03: US$2,47 (6 imágenes + 30 s de Kling) + prueba Seedance descartada US$3,53 = US$6,00.
