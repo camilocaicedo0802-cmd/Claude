@@ -1,4 +1,4 @@
-# GEO-TOFU-A4-02 · Street interview · v1
+# GEO-TOFU-A4-02 · Street interview · v1 (entregado 1-dic)
 
 - Guion del brief (`guiones_60.json`), frases tal cual. Black Friday ya terminó (30-nov): **CTA principal K2 Navidad** (Hook A y B)
   y **alterno K5 contraentrega** (Hook C y D, hooks nuevos). Sin precios.
@@ -44,3 +44,8 @@ Montaje: `python3 build.py` (tomas en `assets.json` → `G/hf`; ambiente en `G/a
 - Camilo aprobó pasar también B, C y D a 1,2x: las 4 versiones quedan entre ~23 y ~25 s (el HD conserva su acercamiento, que sí habla).
 - Cierre (1-dic): prueba con Seedance 2.5 y la voz de la presentadora como referencia (`sd42_cta`, US$1,65): natural y "Geoda" bien,
   pero otra voz. Camilo decidió regrabar el cierre con su misma voz de Gemini (Pulcherrima, 3.1) cuando vuelva el cupo.
+- Cierre final (1-dic, 3:16 a. m.): `regrabar_cierre.sh` → `vo/cierre.wav` (gemini-3.1-flash-tts-preview, Pulcherrima, "Geóda").
+  K2 dijo "Geoda" bien; en K5 sonó "Gioda", así que se pegó el "Se llama Geoda" del K2 (misma toma) delante de "y no pagas nada
+  ahora…" (K5_t.wav = cierre.wav 0,12-1,64 + 0,07 s + 12,57-16,24). STT: ambos exactos y "Geoda" 3/3.
+- Entregado a 1,2x: Hook A 26,1 s · B 26,6 s · C 23,4 s · D 24,6 s; -14 LUFS.
+- Costo A4-02: US$4,10 (9 imágenes, 43 s WAN, 5 s Kling) + prueba Seedance del cierre descartada US$1,65 = US$5,75.
