@@ -48,6 +48,21 @@ tarjetas «CAPÍTULO N»: no repetir ese esquema.
 - Textos rojos sobre roca, óxido o una salamandra roja no se leen: amarillo o blanco. Los contadores llevan
   `Darken(0.45)` debajo.
 
+## Hoosac Tunnel (diciembre 2026)
+
+- Las estereografías de la NYPL (colección Robert N. Dennis) en Wikimedia vienen como tarjeta entera: cartón,
+  dos imágenes y el rótulo. `stereo_nypl.py` se queda con la mitad izquierda, pero en tarjetas torcidas o con
+  bordes claros recorta mal: revisa cada `_L` en una hoja y recorta a mano las que fallen.
+- Algunos escaneos de la Library of Congress traen la carta de color y la regla al borde: recórtalas
+  (`l_ID_c.jpg`) antes de usarlos.
+- Mixkit casi no tiene minas ni túneles (salen mineros de oro, cuevas turísticas y túneles con luces de neón):
+  para minas, usa los videos del Servicio de Parques (Keweenaw, Great Basin) y rotúlalos como ilustrativos.
+- Antes de borrar los archivos originales del NPS, comprueba que cada corte es un solo plano: si después
+  aparece un corte, ya no se puede volver a recortar y hay que cambiar el plano por una foto.
+- Una linterna (`FnOverlay`) dibujada después de un texto lo oscurece: en `Vt`, los overlays de luz van antes
+  de los textos.
+- Un incendio dibujado (llamas que suben por el pozo) tapa los textos del centro: pon los textos a un lado.
+
 ## Pedidos y comunicación
 
 - Ali escribe "okay, envíame el video cuando esté listo" y "¿ya está listo el video?" varias veces mientras

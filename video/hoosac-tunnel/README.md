@@ -64,3 +64,12 @@ python3 edit/audio.py out/mix.wav
 RENDER_CRF=20 python3 edit/render.py out/video_noaudio.txt --workers 4 --seg 90
 PY=python3 bash tools/terminar_ht.sh PID_RENDER Hoosac_Tunnel 32993
 ```
+
+## Entrega (1 de diciembre de 2026)
+
+- 4 partes en máxima calidad (CRF 20): 323,4 · 317,4 · 320,3 · 320,0 MiB, 32 993 fotogramas, voz a −14,0 LUFS
+  (música −34,3 y efectos −35,7 LUFS en los stems).
+- Archivo único optimizado (H.264 High): 342 MiB, 1099,8 s; PSNR frente a las partes, por número de fotograma,
+  entre 37 y 41 dB de media.
+- Antes del render se probaron todos los gráficos y mapas cada 0,1 s: el render terminó sin errores.
+- Miniaturas, descripción y créditos completos enviados a Ali.
