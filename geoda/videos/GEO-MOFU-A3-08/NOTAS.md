@@ -43,3 +43,18 @@ Montaje: `python3 build.py` (tomas en assets.json → G/hf/wr_t*_0.mp4).
 - Sin acelerar: 41,4 / 46,3 / 48,9 / 48,6 s. -14 LUFS.
 - Costo v3: 1 imagen (US$0,04) + pruebas de sincronía (US$1,89, incluye un trabajo de prueba enviado por error al explorar la
   API) + 80 s de WAN 3.0 por referencia (US$6,00) = US$7,93. Total A3-08: US$14,39.
+
+## v4 (1-dic, Camilo: igual a la referencia — ella mira al lado, no de frente; se oyen preguntas de fondo; misma estructura, ángulos y momentos)
+- Análisis del reel (`ref_fb/ref.mp4`, 72 s): un ENTREVISTADOR hombre fuera de cuadro pregunta por cada producto ("¿Loratadina?",
+  f0 ~130 Hz); ella está girada 3/4 hacia él (derecha del cuadro), lo escucha, mira a la cámara al dar la nota y vuelve a mirarlo al
+  explicar. Planos (tamaño de la cara): medio 0-8 s; acercamiento ~1,5x 8,2-15 s; medio; acercamiento suave ~1,2x 30,5-38 s
+  (tercera pregunta); medio hasta el final. Tarjeta del producto abajo a la izquierda y la nota al lado.
+- Nueva imagen `r48_lado` (misma presentadora y set, girada 3/4 a la derecha, mesita vacía). 10 tomas WAN 3.0 por referencia
+  (`w48_*`, 72 s): cada pregunta deja un silencio al inicio (ella escucha con la boca cerrada).
+- Entrevistador: Gemini 3.8, voz Achird (`vo/entrevistador.wav`; las dos primeras tomas solo leían la primera pregunta: va en una
+  línea con pausas), con sonido de sala (EQ + eco corto, `vo/Q*_t.wav`). Ella: su toma de Sulafat sin sus preguntas.
+- Voz final = el audio que se mandó a WAN (`v4_audio/a_*.wav`): coincide con el del clip (corr. 0,98) y no pierde arranques.
+- Para no pasar de 51 s (MOFU): fuera 'Y el frasco se me acababa en semanas'; en las K2 también 'Y una sola piedra te dura un año'.
+- Hooks: HA = la primera pregunta del entrevistador (como la referencia); HB/HC/HD = su frase de hook mirándolo, y sigue igual.
+- Entregado v4: A 45,4 s · B 50,7 s · C 50,9 s · D 50,3 s; -14 LUFS. Costo v4: 1 imagen (US$0,06) + 72 s WAN (US$5,40) = US$5,46.
+Montaje: `python3 build_v4.py` (tomas en assets.json; plan y audios en `v4_audio/`).

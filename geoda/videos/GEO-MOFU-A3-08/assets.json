@@ -246,5 +246,180 @@
    "resolution": "720p"
   }
  },
- "notas_v3": "Voz: vo/carolina.wav (Gemini 3.8 flash TTS, Sulafat, una toma). Labios: alibaba/wan-3.0/reference-to-video con image_urls=[set] y audio_urls=[clip de voz]. v_h descartado (repetía \"de las axilas\"; rehecho como v_h2 con el audio rellenado a 5 s). Pruebas de sincronía: wan 2.7 audio_url (bien pero menos expresivo), WAN 3.0 referencia (elegido), MiniMax H3 (cambia el audio, descartado)."
+ "notas_v3": "Voz: vo/carolina.wav (Gemini 3.8 flash TTS, Sulafat, una toma). Labios: alibaba/wan-3.0/reference-to-video con image_urls=[set] y audio_urls=[clip de voz]. v_h descartado (repetía \"de las axilas\"; rehecho como v_h2 con el audio rellenado a 5 s). Pruebas de sincronía: wan 2.7 audio_url (bien pero menos expresivo), WAN 3.0 referencia (elegido), MiniMax H3 (cambia el audio, descartado).",
+ "r48_lado": {
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a23274-a7a5-7ba7-b214-a6d2555c21d5/4e75d965-bb6d-4efd-b9d1-84839d588cba.png"
+  ],
+  "body": {
+   "resolution": "1k",
+   "aspect_ratio": "9:16",
+   "quality": "medium",
+   "enhance_prompt": false,
+   "prompt": "Photorealistic vertical 9:16 photo of a video podcast recording, warm cozy studio. The SAME woman and the SAME set as the reference image (same face, curly dark hair, olive-green blazer, white top, light jeans, beige armchair, terracotta wall, monstera plant, warm lamp on the left). NOW she sits turned three-quarters toward the RIGHT side of the frame, her body angled to the right and her face in three-quarter profile looking at an interviewer who sits off-camera on the right, attentive and friendly, lips closed. The black podcast microphone on its boom arm comes from the left and stays in front of her chest, below her mouth, so her lips are fully visible. Medium-wide shot from the knees up, her head in the vertical middle of the frame, the upper 35% of the frame is the terracotta wall. The small round side table on the right is EMPTY (no product, no objects). Static tripod camera. No text, no logos.",
+   "image_urls": [
+    "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a21eb1-baec-7254-b429-acb8f7df712a/54201935-085c-4411-bcd3-3743833ec73b.png"
+   ]
+  }
+ },
+ "w48_p1": {
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a23277-e28d-7b97-9e23-9527aebc2783/3109f920-43e0-4a86-a028-5186f2f9e616.mp4"
+  ],
+  "body": {
+   "prompt": "Realistic video podcast recording in a warm cozy studio, static camera on a tripod, the same framing as the reference image. The woman sits turned three-quarters toward the right of the frame; an interviewer sits off-camera on the right. She speaks exactly the words of the provided audio with her lips perfectly synced to every syllable, and keeps her lips completely closed during every silence. Natural expressive face, small natural head movements, blinks and relaxed hand gestures, like a real podcast guest. The microphone stays in front of her chest below her mouth so her mouth is always visible. No text, no subtitles. At the start she listens to the interviewer on the right with her lips closed while he asks a question; then she turns her face to the camera and gives the score with a doubtful so-so face; then she turns back toward the interviewer on the right and explains with relaxed hand gestures.",
+   "image_urls": [
+    "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a23274-a7a5-7ba7-b214-a6d2555c21d5/4e75d965-bb6d-4efd-b9d1-84839d588cba.png"
+   ],
+   "audio_urls": [
+    "https://d3snorpfx4xhv8.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/8f78680a-3bfd-466c-80ce-509eeb9a269d.wav"
+   ],
+   "duration": 10,
+   "resolution": "720p"
+  }
+ },
+ "w48_p2": {
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a23277-e3eb-7fdb-a130-111c7d26520f/a026bde5-7920-401b-9630-237fb291796f.mp4"
+  ],
+  "body": {
+   "prompt": "Realistic video podcast recording in a warm cozy studio, static camera on a tripod, the same framing as the reference image. The woman sits turned three-quarters toward the right of the frame; an interviewer sits off-camera on the right. She speaks exactly the words of the provided audio with her lips perfectly synced to every syllable, and keeps her lips completely closed during every silence. Natural expressive face, small natural head movements, blinks and relaxed hand gestures, like a real podcast guest. The microphone stays in front of her chest below her mouth so her mouth is always visible. No text, no subtitles. At the start she listens to the interviewer on the right with her lips closed; then she turns her face to the camera and gives the score with a so-so hand wave; then she turns back toward the interviewer on the right and explains, brushing her sleeve with her hand.",
+   "image_urls": [
+    "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a23274-a7a5-7ba7-b214-a6d2555c21d5/4e75d965-bb6d-4efd-b9d1-84839d588cba.png"
+   ],
+   "audio_urls": [
+    "https://d3snorpfx4xhv8.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/1d7ad820-512a-44e5-a0dc-2efa52ef9037.wav"
+   ],
+   "duration": 7,
+   "resolution": "720p"
+  }
+ },
+ "w48_p3": {
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a23277-e55f-7a7f-b578-36e7140d4f57/ec408b42-bfb2-432a-b66b-93b8c439de76.mp4"
+  ],
+  "body": {
+   "prompt": "Realistic video podcast recording in a warm cozy studio, static camera on a tripod, the same framing as the reference image. The woman sits turned three-quarters toward the right of the frame; an interviewer sits off-camera on the right. She speaks exactly the words of the provided audio with her lips perfectly synced to every syllable, and keeps her lips completely closed during every silence. Natural expressive face, small natural head movements, blinks and relaxed hand gestures, like a real podcast guest. The microphone stays in front of her chest below her mouth so her mouth is always visible. No text, no subtitles. At the start she listens to the interviewer on the right with her lips closed; then she turns her face to the camera and gives the score; then she turns back toward the interviewer on the right and explains with an impatient little hand wave, shaking her head at the end.",
+   "image_urls": [
+    "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a23274-a7a5-7ba7-b214-a6d2555c21d5/4e75d965-bb6d-4efd-b9d1-84839d588cba.png"
+   ],
+   "audio_urls": [
+    "https://d3snorpfx4xhv8.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/f1149c79-60f6-4751-999a-9ae169c9b51b.wav"
+   ],
+   "duration": 8,
+   "resolution": "720p"
+  }
+ },
+ "w48_p4a": {
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a23277-e6de-7180-92ca-056ea86ba221/531f46cb-388c-42a4-bee0-f5ec17d33860.mp4"
+  ],
+  "body": {
+   "prompt": "Realistic video podcast recording in a warm cozy studio, static camera on a tripod, the same framing as the reference image. The woman sits turned three-quarters toward the right of the frame; an interviewer sits off-camera on the right. She speaks exactly the words of the provided audio with her lips perfectly synced to every syllable, and keeps her lips completely closed during every silence. Natural expressive face, small natural head movements, blinks and relaxed hand gestures, like a real podcast guest. The microphone stays in front of her chest below her mouth so her mouth is always visible. No text, no subtitles. At the start she listens to the interviewer on the right with her lips closed; then her face lights up and she turns to the camera with a big excited smile to give the top score; then she turns back toward the interviewer on the right and explains, calm and convinced, with open hands.",
+   "image_urls": [
+    "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a23274-a7a5-7ba7-b214-a6d2555c21d5/4e75d965-bb6d-4efd-b9d1-84839d588cba.png"
+   ],
+   "audio_urls": [
+    "https://d3snorpfx4xhv8.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/c73d83af-7528-4299-adb2-eb3a4df2160e.wav"
+   ],
+   "duration": 9,
+   "resolution": "720p"
+  }
+ },
+ "w48_p4b": {
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a23277-e866-7386-b3d8-cc8cb1a406ca/459c37d9-3f36-4663-be8d-aa082e1978cc.mp4"
+  ],
+  "body": {
+   "prompt": "Realistic video podcast recording in a warm cozy studio, static camera on a tripod, the same framing as the reference image. The woman sits turned three-quarters toward the right of the frame; an interviewer sits off-camera on the right. She speaks exactly the words of the provided audio with her lips perfectly synced to every syllable, and keeps her lips completely closed during every silence. Natural expressive face, small natural head movements, blinks and relaxed hand gestures, like a real podcast guest. The microphone stays in front of her chest below her mouth so her mouth is always visible. No text, no subtitles. She talks to the interviewer on the right, calm and convinced, mimes wetting something with her fingers, raises one finger, and ends honest and direct with a hand on her chest.",
+   "image_urls": [
+    "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a23274-a7a5-7ba7-b214-a6d2555c21d5/4e75d965-bb6d-4efd-b9d1-84839d588cba.png"
+   ],
+   "audio_urls": [
+    "https://d3snorpfx4xhv8.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/59c3624f-6e71-48e2-a60b-831bb404a5da.wav"
+   ],
+   "duration": 9,
+   "resolution": "720p"
+  }
+ },
+ "w48_k5": {
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a23277-e9c8-72f0-950e-bb448f39564f/2d127a5f-7327-4814-8c19-1ece7f327e83.mp4"
+  ],
+  "body": {
+   "prompt": "Realistic video podcast recording in a warm cozy studio, static camera on a tripod, the same framing as the reference image. The woman sits turned three-quarters toward the right of the frame; an interviewer sits off-camera on the right. She speaks exactly the words of the provided audio with her lips perfectly synced to every syllable, and keeps her lips completely closed during every silence. Natural expressive face, small natural head movements, blinks and relaxed hand gestures, like a real podcast guest. The microphone stays in front of her chest below her mouth so her mouth is always visible. No text, no subtitles. She turns from the interviewer to the camera with a warm smile and points down toward the bottom of the screen while she talks.",
+   "image_urls": [
+    "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a23274-a7a5-7ba7-b214-a6d2555c21d5/4e75d965-bb6d-4efd-b9d1-84839d588cba.png"
+   ],
+   "audio_urls": [
+    "https://d3snorpfx4xhv8.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/0761a138-780b-45f3-a985-6bd091e1ac71.wav"
+   ],
+   "duration": 5,
+   "resolution": "720p"
+  }
+ },
+ "w48_k2": {
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a23277-eb22-701c-8d0a-2c9c23182a21/adb95af5-fa1a-4f58-afee-87a256842d17.mp4"
+  ],
+  "body": {
+   "prompt": "Realistic video podcast recording in a warm cozy studio, static camera on a tripod, the same framing as the reference image. The woman sits turned three-quarters toward the right of the frame; an interviewer sits off-camera on the right. She speaks exactly the words of the provided audio with her lips perfectly synced to every syllable, and keeps her lips completely closed during every silence. Natural expressive face, small natural head movements, blinks and relaxed hand gestures, like a real podcast guest. The microphone stays in front of her chest below her mouth so her mouth is always visible. No text, no subtitles. She turns from the interviewer to the camera with a warm smile, points down toward the bottom of the screen and counts two and three on her fingers.",
+   "image_urls": [
+    "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a23274-a7a5-7ba7-b214-a6d2555c21d5/4e75d965-bb6d-4efd-b9d1-84839d588cba.png"
+   ],
+   "audio_urls": [
+    "https://d3snorpfx4xhv8.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/9c3f2548-4a52-4ea6-bac6-9c612d9035fd.wav"
+   ],
+   "duration": 8,
+   "resolution": "720p"
+  }
+ },
+ "w48_hb": {
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a23277-ec94-7fa3-b106-9be13e4ae556/ba35683f-1d9d-4c55-8a9f-c011808a388a.mp4"
+  ],
+  "body": {
+   "prompt": "Realistic video podcast recording in a warm cozy studio, static camera on a tripod, the same framing as the reference image. The woman sits turned three-quarters toward the right of the frame; an interviewer sits off-camera on the right. She speaks exactly the words of the provided audio with her lips perfectly synced to every syllable, and keeps her lips completely closed during every silence. Natural expressive face, small natural head movements, blinks and relaxed hand gestures, like a real podcast guest. The microphone stays in front of her chest below her mouth so her mouth is always visible. No text, no subtitles. She talks to the interviewer on the right with a playful look and holds up one finger, like revealing a secret.",
+   "image_urls": [
+    "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a23274-a7a5-7ba7-b214-a6d2555c21d5/4e75d965-bb6d-4efd-b9d1-84839d588cba.png"
+   ],
+   "audio_urls": [
+    "https://d3snorpfx4xhv8.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/9281a84a-6944-49d0-b521-d2526c7ea250.wav"
+   ],
+   "duration": 6,
+   "resolution": "720p"
+  }
+ },
+ "w48_hc": {
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a23277-edf3-7b9f-b40a-817b5f29eb4b/41ed3bcc-c7f7-4924-9284-21ce1e2ac8d4.mp4"
+  ],
+  "body": {
+   "prompt": "Realistic video podcast recording in a warm cozy studio, static camera on a tripod, the same framing as the reference image. The woman sits turned three-quarters toward the right of the frame; an interviewer sits off-camera on the right. She speaks exactly the words of the provided audio with her lips perfectly synced to every syllable, and keeps her lips completely closed during every silence. Natural expressive face, small natural head movements, blinks and relaxed hand gestures, like a real podcast guest. The microphone stays in front of her chest below her mouth so her mouth is always visible. No text, no subtitles. She talks to the interviewer on the right with a mischievous smile, counting on her fingers, curious and amused.",
+   "image_urls": [
+    "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a23274-a7a5-7ba7-b214-a6d2555c21d5/4e75d965-bb6d-4efd-b9d1-84839d588cba.png"
+   ],
+   "audio_urls": [
+    "https://d3snorpfx4xhv8.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/a353beae-efa8-45ae-8249-1a6358022b95.wav"
+   ],
+   "duration": 5,
+   "resolution": "720p"
+  }
+ },
+ "w48_hd": {
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a23277-ef46-74f2-bcdd-c51328a012e4/083398b2-2188-47f7-ac93-61d9162ae808.mp4"
+  ],
+  "body": {
+   "prompt": "Realistic video podcast recording in a warm cozy studio, static camera on a tripod, the same framing as the reference image. The woman sits turned three-quarters toward the right of the frame; an interviewer sits off-camera on the right. She speaks exactly the words of the provided audio with her lips perfectly synced to every syllable, and keeps her lips completely closed during every silence. Natural expressive face, small natural head movements, blinks and relaxed hand gestures, like a real podcast guest. The microphone stays in front of her chest below her mouth so her mouth is always visible. No text, no subtitles. She talks to the interviewer on the right, honest and direct, with a hand on her chest.",
+   "image_urls": [
+    "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a23274-a7a5-7ba7-b214-a6d2555c21d5/4e75d965-bb6d-4efd-b9d1-84839d588cba.png"
+   ],
+   "audio_urls": [
+    "https://d3snorpfx4xhv8.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/ca2eceb0-379a-443d-b852-1a8077c5475d.wav"
+   ],
+   "duration": 5,
+   "resolution": "720p"
+  }
+ }
 }
