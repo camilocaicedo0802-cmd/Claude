@@ -36,6 +36,10 @@ Los personajes pueden cambiar entre videos; dentro de un video cada personaje co
 | Narrador motion 3D (H) | Algieba (gemini-3.8-flash-tts) | directo, con punch y humor | A3-09 |
 | Voz POV (M, ~27) | Vindemiatrix (gemini-3.8-flash-tts) | POV de TikTok, íntima y con humor; perfil sin frases entre comillas (si no, las lee); nunca decir "POV" (regla 50) | A3-10 |
 | Felipe, creador de experimentos de ahorro (H, ~32, Bogotá) · ref. `personajes/felipe/felipe_ref.png` | Sadachbia (gemini-3.8-flash-tts) | cercano, curioso y honesto; asombro con la cuenta del gasto | A4-01 |
+| Presentadora de calle (M, ~30, Medellín, chaqueta mostaza) · `videos/GEO-TOFU-A4-02/assets.json` (s42_pres) | Pulcherrima (gemini-3.1-flash-tts-preview) | energética y pícara, preguntas que suben; escribir "Geóda" (sin tilde dijo "Geuda") | A4-02 |
+| Entrevistada del centro comercial (M, ~35) | Despina (gemini-3.1-flash-tts-preview) | espontánea, calcula en voz alta | A4-02 |
+| Estudiante con mochila (H, ~22) | Zubenelgenubi (gemini-3.1-flash-tts-preview) | relajado, apenado; incrédulo con la piedra | A4-02 |
+| Señora del mercado (M, ~62) | Gacrux (gemini-3.1-flash-tts-preview) | sorprendida y simpática; perfil sin "se queda pensando" (agregaba palabras) | A4-02 |
 
 Cada lote tiene dos voces sugeridas en LOTES.md (una M y una H).
 Agregar aquí cada personaje nuevo (y su voz) al crearlo, para que otros videos lo repitan igual.
