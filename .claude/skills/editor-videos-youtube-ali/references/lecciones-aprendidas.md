@@ -31,6 +31,23 @@ tarjetas «CAPÍTULO N»: no repetir ese esquema.
   *videoFree*; vale la pena una hoja solo con esos (`mkids_sheet.py`).
 - Revisar las miniaturas: un diagrama usado de fondo arrastró sus propios rótulos; dibujar la escena limpia.
 
+## Foothills Parkway (diciembre 2026)
+
+- Los videos del Servicio de Parques (nps.gov, API `multimedia/videos`) dan mucho video propio del lugar, pero
+  cada corte de 6–8 s esconde otros planos: rótulos de presentación, entrevistas a cara completa, mapas finales.
+  Antes de montar, haz una hoja de 8 fotogramas por clip y busca cortes con `select='gt(scene,0.25)'`. Después,
+  recorta el archivo para quedarte con un solo plano limpio: `Clip` estira los clips cortos hasta 0,5×.
+- Camiones y maquinaria con la marca (Mack, Ram, Mercedes, el logotipo de la empresa en la cisterna) muy grande en
+  pantalla: cambia de clip o de punto de entrada, aunque el material sea federal.
+- Nunca pongas un nombre («el superintendente Cassius Cash») sobre una foto de público: puede leerse como si fuera
+  esa persona. Usa un fondo sin caras.
+- No rotules un lugar («PIGEON FORGE») sobre una foto de Unsplash sin comprobar dónde se tomó: la de «traffic jam
+  tourist town» era de otro país.
+- HAER: la foto n.º 1 de un levantamiento suele ser copia de una foto histórica de otra fuente («images copied
+  from other sources may be restricted»). Si no consta que la hizo el gobierno, cámbiala.
+- Textos rojos sobre roca, óxido o una salamandra roja no se leen: amarillo o blanco. Los contadores llevan
+  `Darken(0.45)` debajo.
+
 ## Pedidos y comunicación
 
 - Ali escribe "okay, envíame el video cuando esté listo" y "¿ya está listo el video?" varias veces mientras
