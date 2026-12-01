@@ -43,7 +43,8 @@ base = dict(
                    line='¿Cuánta plata se le va en desodorante al año?'),
         'HC': dict(vo='HC', dur=vd('HC'), subs=False, text=('¿Y todo eso', 'te dura cuánto? 😬'),
                    line='¡Uy! ¿Y todo eso le dura cuánto?'),
-        'HD': dict(vo='HD', dur=vd('HD'), subs=False, text=('Apuesto a que no sabes', 'cuántos compras al año'),
+        'HD': dict(vo='HD', dur=round(B.dur_of(f'{VO}/HD_t.wav') + 0.02, 2), subs=False,   # termina con la palabra (sin cuadros callada)
+                    text=('Apuesto a que no sabes', 'cuántos compras al año'),
                    line='Le apuesto a que no sabe cuántos desodorantes compra al año.'),
     },
     body=[
@@ -114,7 +115,7 @@ if __name__ == '__main__':
     plan = {'HA': base, 'HB': base, 'HC': k5, 'HD': k5}
     for hk in sys.argv[1:] or list(plan):
         cfg = copy.deepcopy(plan[hk]); cfg['sfx'] = {hk: [(0.0, f'{AMB}/amb_calle_{hk}.mp3', 0.30)]}
-        if hk == 'HA':   # v2 (Camilo): el Hook A va a 1,2x (imagen y voz juntas, sin cambiar el tono); el texto del hook sigue hasta el s3 real
-            cfg.update(speed=1.2, hook_text_until=3.6, version=2)
+        # v2 (Camilo): las 4 versiones a 1,2x (imagen y voz juntas, sin cambiar el tono); el texto del hook sigue hasta el s3 real
+        cfg.update(speed=1.2, hook_text_until=3.6, version=2)
         print(hk, 'dur %.1f' % (cfg['hooks'][hk]['dur'] + sum(r['dur'] for r in cfg['body'])))
         B.build(cfg, hk, build_shots(cfg, hk))
