@@ -55,8 +55,7 @@ tarjetas «CAPÍTULO N»: no repetir ese esquema.
   bordes claros recorta mal: revisa cada `_L` en una hoja y recorta a mano las que fallen.
 - Algunos escaneos de la Library of Congress traen la carta de color y la regla al borde: recórtalas
   (`l_ID_c.jpg`) antes de usarlos.
-- Mixkit casi no tiene minas ni túneles (salen mineros de oro, cuevas turísticas y túneles con luces de neón):
-  para minas, usa los videos del Servicio de Parques (Keweenaw, Great Basin) y rotúlalos como ilustrativos.
+- Mixkit casi no tiene clips de minas ni de túneles: para minas, usa los videos del Servicio de Parques (Keweenaw, Great Basin) y rotúlalos como ilustrativos.
 - Antes de borrar los archivos originales del NPS, comprueba que cada corte es un solo plano: si después
   aparece un corte, ya no se puede volver a recortar y hay que cambiar el plano por una foto.
 - Una linterna (`FnOverlay`) dibujada después de un texto lo oscurece: en `Vt`, los overlays de luz van antes
