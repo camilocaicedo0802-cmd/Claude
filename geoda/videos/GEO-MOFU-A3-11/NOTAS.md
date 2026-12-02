@@ -43,3 +43,8 @@ k_a5_b1/b2/b7 del A5-01, k_p_xmas del A2-02; bacterias: `videos/GEO-TOFU-A3-03/m
 - Sin motion graphics: la animación de bacterias (gota + puntitos del A3-03) se cambió por un b-roll realista de bacterias sobre la piel
   al microscopio (`a3_bact` imagen + `k311_bact` Kling 4 s), sin el ícono 🦠. Subtítulo arriba: la colonia de bacterias queda libre.
 - Lo demás igual (labios, voces, hooks, cierres). Costo extra: 1 imagen + 4 s de Kling = US$0,34 (total del video US$4,11).
+
+## v3 (2-dic) · corrección de Camilo: 'no se tapa al avatar'
+- El texto de los hooks A, B y C ya no va sobre el doctor: más pequeño (`hook_scale`, opción nueva del montador, compatible) y abajo,
+  sobre los micrófonos o el público; el doctor se ve completo. HB con texto más corto: '¿Por qué la gente / se pasa a la piedra?'.
+  HD sin cambios (el texto ya iba arriba de la cabeza). Sin costo extra.

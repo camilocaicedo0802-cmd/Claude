@@ -29,15 +29,15 @@ def vd(k, extra=0.0):
 
 SH = [(0.0, f'{AU}/sfx_shutter.wav', 0.35), (0.55, f'{AU}/sfx_shutter.wav', 0.28), (1.4, f'{AU}/sfx_shutter.wav', 0.3)]   # cámaras de los fotógrafos
 base = dict(
-    id='GEO_MOFU_A3_11', fmt='PRENSA', version=2, tmp=TMP, out_dir=OUT, vo_dir=VO,
+    id='GEO_MOFU_A3_11', fmt='PRENSA', version=3, tmp=TMP, out_dir=OUT, vo_dir=VO,
     min_face=50, ai_label=False,   # v2: sin rótulo en pantalla (Camilo); al publicar se activa la etiqueta de IA de Meta/TikTok
     hook_text_until=3.0, music=f'{AU}/music_805.mp3', music_vol=0.06, cut_sfx_vol=0.14,
     hooks={
-        'HA': dict(vo='HA', dur=vd('HA'), subs=False, text=('¿Qué te echas en la axila', 'todos los días?'), hook_slots=[800],   # al pecho: la cabeza está arriba
+        'HA': dict(vo='HA', dur=vd('HA'), subs=False, text=('¿Qué te echas en la axila', 'todos los días?'), hook_slots=[1110], hook_scale=0.72,   # v3: más pequeño y abajo (sobre los micrófonos), el doctor se ve completo
                    line='Doctor, ¿qué es lo que realmente nos echamos en la axila todos los días?', sfx=SH),
-        'HB': dict(vo='HB', dur=vd('HB'), subs=False, text=('¿Por qué cambian el desodorante', 'por una piedra?'), hook_slots=[830],
+        'HB': dict(vo='HB', dur=vd('HB'), subs=False, text=('¿Por qué la gente', 'se pasa a la piedra?'), hook_slots=[1120], hook_scale=0.85,   # v3 (Camilo): no tapar al doctor -> abajo, sobre el público
                    line='Doctor, ¿por qué tanta gente está cambiando el desodorante por una piedra?', sfx=SH),
-        'HC': dict(vo='HC', dur=vd('HC', 0.45), subs=False, text=('¿El perfume en la axila', 'sirve de algo?'), hook_slots=[870],
+        'HC': dict(vo='HC', dur=vd('HC', 0.45), subs=False, text=('¿El perfume en la axila', 'sirve de algo?'), hook_slots=[1130], hook_scale=0.72,   # v3: más pequeño y abajo
                    line='Doctor, ¿el perfume en la axila sirve de algo?', sfx=SH),
         'HD': dict(vo='HD', dur=vd('HD', 0.1), subs=False, text=('¿Lo que huele', 'no es el sudor?'), hook_slots=[360],
                    line='Doctor, ¿es verdad que lo que huele no es el sudor?', sfx=SH),

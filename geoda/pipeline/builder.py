@@ -265,6 +265,8 @@ def build(cfg, hk, shots):
     HU = cfg.get('hook_text_until', 3.0)
     els, text_rects = [], []
     blk = hook_block(*hook['text'], maxw=hook.get('hook_maxw', 860))
+    if hook.get('hook_scale', 1.0) != 1.0:   # hook más pequeño (ej. para no tapar a la persona en un plano general)
+        blk = blk.resize((int(blk.width * hook['hook_scale']), int(blk.height * hook['hook_scale'])), Image.LANCZOS)
     HCX = hook.get('hook_cx', CX)   # centro horizontal del texto del hook
     hd = hook['dur']
     IA_RECT = None
