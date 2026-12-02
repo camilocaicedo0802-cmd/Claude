@@ -1,0 +1,525 @@
+{
+ "p63_lina": {
+  "endpoint": "marketing-studio/image",
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a238a6-9f37-7d34-a24d-d98ecbad14f2/7ba5e62c-1c03-47a5-bbf0-47d82557c421.png"
+  ],
+  "body": {
+   "resolution": "1k",
+   "aspect_ratio": "9:16",
+   "quality": "medium",
+   "enhance_prompt": false,
+   "prompt": "Realistic front-camera smartphone selfie photo taken at arm's length (no phone visible), vertical 9:16, soft window light. LINA: a 29-year-old Colombian woman from Bogota, light-tan skin, shoulder-length straight black hair with straight bangs, dark brown eyes, natural makeup, small gold stud earrings, wearing a plain grey t-shirt. She is in her bright Bogota apartment, friendly relaxed smile with lips closed, looking at the camera, upper body. Natural skin texture, not a model. No text, no logos."
+  }
+ },
+ "s63_ha": {
+  "endpoint": "marketing-studio/image",
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a238a9-34a1-7d67-a735-824ae1c2a282/b8410c0c-f209-4045-9b9a-0ef6185bdddd.png"
+  ],
+  "body": {
+   "resolution": "1k",
+   "aspect_ratio": "9:16",
+   "quality": "medium",
+   "enhance_prompt": false,
+   "prompt": "Realistic smartphone close-up photo, vertical 9:16, bright bathroom counter, soft daylight. Only the hands of the woman in the reference image (light-tan skin) are visible: one hand is dropping a plain white generic antiperspirant stick with NO label, no brand and no text into a small open wooden box on the counter; a small open brass padlock lies next to the box. No face. FRAMING: the top 40% of the frame is plain white tiled wall (space for text). No text, no logos, no watermarks.",
+   "image_urls": [
+    "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a238a6-9f37-7d34-a24d-d98ecbad14f2/7ba5e62c-1c03-47a5-bbf0-47d82557c421.png"
+   ]
+  }
+ },
+ "s63_hb": {
+  "endpoint": "marketing-studio/image",
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a238a9-35c9-7faa-b9bd-6b9ea0556b06/2553e268-4241-44b3-9354-4f98456f058b.png"
+  ],
+  "body": {
+   "resolution": "1k",
+   "aspect_ratio": "9:16",
+   "quality": "medium",
+   "enhance_prompt": false,
+   "prompt": "Realistic smartphone close-up photo, vertical 9:16, bright bathroom. A bathroom mirror with the words 'DÍA 1' handwritten in big bold black marker letters in the center; a woman's hand (light-tan skin) holds an uncapped black marker just under the words, about to underline them. The mirror reflects only the white tiled wall behind, no person reflected, no face. No other text, no watermarks.",
+   "image_urls": [
+    "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a238a6-9f37-7d34-a24d-d98ecbad14f2/7ba5e62c-1c03-47a5-bbf0-47d82557c421.png"
+   ]
+  }
+ },
+ "s63_hc": {
+  "endpoint": "marketing-studio/image",
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a238a9-36fb-7ce7-888e-fcac33b7ed29/5ade6615-7d0c-4cf7-87d0-99fe9f4c4a7c.png"
+  ],
+  "body": {
+   "resolution": "1k",
+   "aspect_ratio": "9:16",
+   "quality": "medium",
+   "enhance_prompt": false,
+   "prompt": "Realistic front-camera smartphone selfie video still taken at arm's length (no phone visible), vertical 9:16, natural light, realistic Bogota apartment. Subject: the SAME woman as the first reference image (LINA: 29-year-old Colombian woman, shoulder-length straight black hair with straight bangs, small gold stud earrings), wearing a red knit sweater. In her living room next to a decorated Christmas tree with warm lights, she holds up next to her face a small white card handwritten in black marker 'RETO 14 DÍAS', with a determined closed-lip smile. Her mouth is CLOSED, lips pressed together. FRAMING: the phone is held a little high, so the top 40% of the frame is plain empty wall or ceiling (space for text); her head is in the middle of the frame. Natural skin texture, not a model. No text, no logos, no watermarks.",
+   "image_urls": [
+    "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a238a6-9f37-7d34-a24d-d98ecbad14f2/7ba5e62c-1c03-47a5-bbf0-47d82557c421.png"
+   ]
+  }
+ },
+ "s63_hd": {
+  "endpoint": "marketing-studio/image",
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a238a9-3803-70c5-bd98-06894890314a/7bb1df40-08c2-4c0e-b32a-c3b3d8e63170.png"
+  ],
+  "body": {
+   "resolution": "1k",
+   "aspect_ratio": "9:16",
+   "quality": "medium",
+   "enhance_prompt": false,
+   "prompt": "Realistic smartphone video still, vertical 9:16, soft evening light, white bathroom. Subject: the SAME woman as the first reference image (LINA: 29-year-old Colombian woman, shoulder-length straight black hair with straight bangs, small gold stud earrings), wearing light blue pajamas. She sits on the edge of the bathtub holding a plain white generic antiperspirant stick with NO label, no brand and no text in both hands, looking down at it, tempted and worried, eyebrows drawn together. Her mouth is CLOSED, lips pressed together. FRAMING: the top 40% of the frame is plain white tiled wall (space for text); her head is in the middle of the frame; camera fixed at chest height. Natural skin texture, not a model. No text, no logos, no watermarks.",
+   "image_urls": [
+    "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a238a6-9f37-7d34-a24d-d98ecbad14f2/7ba5e62c-1c03-47a5-bbf0-47d82557c421.png"
+   ]
+  }
+ },
+ "s63_b1": {
+  "endpoint": "marketing-studio/image",
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a238a9-3916-77cf-b2cc-b88e2eea7c0a/d34e4d70-934d-4318-9ae9-71d8ed9e7ec0.png"
+  ],
+  "body": {
+   "resolution": "1k",
+   "aspect_ratio": "9:16",
+   "quality": "medium",
+   "enhance_prompt": false,
+   "prompt": "Realistic front-camera smartphone selfie video still taken at arm's length (no phone visible), vertical 9:16, natural light, realistic Bogota apartment. Subject: the SAME woman as the first reference image (LINA: 29-year-old Colombian woman, shoulder-length straight black hair with straight bangs, small gold stud earrings), wearing a white t-shirt. Morning in her bright white bathroom, she gives an energetic determined closed-lip smile, ready to start. Her mouth is CLOSED, lips pressed together. FRAMING: the phone is held a little high, so the top 40% of the frame is plain empty wall or ceiling (space for text); her head is in the middle of the frame. Natural skin texture, not a model. No text, no logos, no watermarks.",
+   "image_urls": [
+    "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a238a6-9f37-7d34-a24d-d98ecbad14f2/7ba5e62c-1c03-47a5-bbf0-47d82557c421.png"
+   ]
+  }
+ },
+ "s63_b3": {
+  "endpoint": "marketing-studio/image",
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a238a9-3a3a-7c29-9c46-6c660f2303dc/7fd6ea57-b224-4e1f-b864-8235d1f597e9.png"
+  ],
+  "body": {
+   "resolution": "1k",
+   "aspect_ratio": "9:16",
+   "quality": "medium",
+   "enhance_prompt": false,
+   "prompt": "Realistic front-camera smartphone selfie video still taken at arm's length (no phone visible), vertical 9:16, natural light, realistic Bogota apartment. Subject: the SAME woman as the first reference image (LINA: 29-year-old Colombian woman, shoulder-length straight black hair with straight bangs, small gold stud earrings), wearing a beige sweater. In her kitchen in the morning she holds a coffee mug near her chest, calm neutral expression, everything normal. Her mouth is CLOSED, lips pressed together. FRAMING: the phone is held a little high, so the top 40% of the frame is plain empty wall or ceiling (space for text); her head is in the middle of the frame. Natural skin texture, not a model. No text, no logos, no watermarks.",
+   "image_urls": [
+    "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a238a6-9f37-7d34-a24d-d98ecbad14f2/7ba5e62c-1c03-47a5-bbf0-47d82557c421.png"
+   ]
+  }
+ },
+ "s63_b4": {
+  "endpoint": "marketing-studio/image",
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a238a9-3b33-700a-8495-e1f47e38cb98/fc4f19c2-b4ec-478f-9b1f-bf9eda4e168b.png"
+  ],
+  "body": {
+   "resolution": "1k",
+   "aspect_ratio": "9:16",
+   "quality": "medium",
+   "enhance_prompt": false,
+   "prompt": "Realistic front-camera smartphone selfie video still taken at arm's length (no phone visible), vertical 9:16, natural light, realistic Bogota apartment. Subject: the SAME woman as the first reference image (LINA: 29-year-old Colombian woman, shoulder-length straight black hair with straight bangs, small gold stud earrings), wearing a plain grey t-shirt. In her bedroom she pulls the round collar of her t-shirt slightly forward with one finger and looks down at it, doubtful and a bit worried, frowning. Her mouth is CLOSED, lips pressed together. FRAMING: the phone is held a little high, so the top 40% of the frame is plain empty wall or ceiling (space for text); her head is in the middle of the frame. Natural skin texture, not a model. No text, no logos, no watermarks.",
+   "image_urls": [
+    "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a238a6-9f37-7d34-a24d-d98ecbad14f2/7ba5e62c-1c03-47a5-bbf0-47d82557c421.png"
+   ]
+  }
+ },
+ "s63_b5": {
+  "endpoint": "marketing-studio/image",
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a238a9-3c46-7a22-83c6-a08d12cf17e7/64bc1f44-a68d-4438-b205-c3719d1198fd.png"
+  ],
+  "body": {
+   "resolution": "1k",
+   "aspect_ratio": "9:16",
+   "quality": "medium",
+   "enhance_prompt": false,
+   "prompt": "Realistic front-camera smartphone selfie video still taken at arm's length (no phone visible), vertical 9:16, natural light, realistic Bogota apartment. Subject: the SAME woman as the first reference image (LINA: 29-year-old Colombian woman, shoulder-length straight black hair with straight bangs, small gold stud earrings), wearing a plain grey t-shirt. Sitting on her bed, she looks straight at the camera with a determined, brave expression and raises a small fist next to her face. Her mouth is CLOSED, lips pressed together. FRAMING: the phone is held a little high, so the top 40% of the frame is plain empty wall or ceiling (space for text); her head is in the middle of the frame. Natural skin texture, not a model. No text, no logos, no watermarks.",
+   "image_urls": [
+    "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a238a6-9f37-7d34-a24d-d98ecbad14f2/7ba5e62c-1c03-47a5-bbf0-47d82557c421.png"
+   ]
+  }
+ },
+ "s63_b6": {
+  "endpoint": "marketing-studio/image",
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a238a9-3d52-7af1-aee8-d9e3aed4bdf4/6a2281be-0bef-4f77-b369-8151c425d4cb.png"
+  ],
+  "body": {
+   "resolution": "1k",
+   "aspect_ratio": "9:16",
+   "quality": "medium",
+   "enhance_prompt": false,
+   "prompt": "Realistic front-camera smartphone selfie video still taken at arm's length (no phone visible), vertical 9:16, natural light, realistic Bogota apartment. Subject: the SAME woman as the first reference image (LINA: 29-year-old Colombian woman, shoulder-length straight black hair with straight bangs, small gold stud earrings), wearing light blue pajamas. At night in her cozy bedroom under a warm bedside lamp, she sits on the bed holding a deodorant stick next to her face, calm relaxed closed-lip smile. The deodorant is EXACTLY the product of the last two reference images: white plastic stick tube with a rounded translucent white alum crystal dome under a clear cap and the same front label ('Desodorante', big 'GEODA' logo in dark navy with a teal gem as the O, navy pill '100% NATURAL', teal 'EFECTIVO Y SEGURO', '24h'), same shape and proportions, label sharp and facing the camera. Her mouth is CLOSED, lips pressed together. FRAMING: the phone is held a little high, so the top 40% of the frame is plain empty wall or ceiling (space for text); her head is in the middle of the frame. Natural skin texture, not a model. No text, no logos, no watermarks.",
+   "image_urls": [
+    "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a238a6-9f37-7d34-a24d-d98ecbad14f2/7ba5e62c-1c03-47a5-bbf0-47d82557c421.png",
+    "https://d3snorpfx4xhv8.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/00cb1085-fa0c-4a03-a446-05649f4e916e.jpeg",
+    "https://d3snorpfx4xhv8.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/6f52cc8c-3f5d-49ad-a82f-8974d41b2c71.jpeg"
+   ]
+  }
+ },
+ "s63_b7": {
+  "endpoint": "marketing-studio/image",
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a238a9-3e7a-7429-b34d-bd578ab131ce/8cb78cc4-acf4-4276-af19-f518cd92c0c5.png"
+  ],
+  "body": {
+   "resolution": "1k",
+   "aspect_ratio": "9:16",
+   "quality": "medium",
+   "enhance_prompt": false,
+   "prompt": "Realistic front-camera smartphone selfie video still taken at arm's length (no phone visible), vertical 9:16, natural light, realistic Bogota apartment. Subject: the SAME woman as the first reference image (LINA: 29-year-old Colombian woman, shoulder-length straight black hair with straight bangs, small gold stud earrings), wearing a camel coat over a black top. Walking selfie on a Bogota street on a cloudy day with brick buildings and trees behind, she smiles relaxed and carefree. Her mouth is CLOSED, lips pressed together. FRAMING: the top 40% of the frame is cloudy sky and building tops (space for text); her head is in the middle of the frame. Natural skin texture, not a model. No text, no logos, no watermarks.",
+   "image_urls": [
+    "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a238a6-9f37-7d34-a24d-d98ecbad14f2/7ba5e62c-1c03-47a5-bbf0-47d82557c421.png"
+   ]
+  }
+ },
+ "s63_b8": {
+  "endpoint": "marketing-studio/image",
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a238a9-3f88-75d7-9b2d-45f7d7d28dd5/eb4a4b45-d935-47a3-9266-c58f79998aa3.png"
+  ],
+  "body": {
+   "resolution": "1k",
+   "aspect_ratio": "9:16",
+   "quality": "medium",
+   "enhance_prompt": false,
+   "prompt": "Realistic front-camera smartphone selfie video still taken at arm's length (no phone visible), vertical 9:16, natural light, realistic Bogota apartment. Subject: the SAME woman as the first reference image (LINA: 29-year-old Colombian woman, shoulder-length straight black hair with straight bangs, small gold stud earrings), wearing a black sports top with short sleeves and her hair in a short ponytail, a small towel around her neck, a sweaty forehead. Selfie in a gym with machines behind her; she makes a funny exhausted face, puffing her cheeks, eyes wide. Her mouth is CLOSED, lips pressed together. FRAMING: the phone is held a little high, so the top 40% of the frame is plain empty wall or ceiling (space for text); her head is in the middle of the frame. Natural skin texture, not a model. No text, no logos, no watermarks.",
+   "image_urls": [
+    "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a238a6-9f37-7d34-a24d-d98ecbad14f2/7ba5e62c-1c03-47a5-bbf0-47d82557c421.png"
+   ]
+  }
+ },
+ "s63_b9": {
+  "endpoint": "marketing-studio/image",
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a238a9-40c0-7c73-9028-283d6daf1ed6/eba8fff1-303e-4f75-a514-02449d350f89.png"
+  ],
+  "body": {
+   "resolution": "1k",
+   "aspect_ratio": "9:16",
+   "quality": "medium",
+   "enhance_prompt": false,
+   "prompt": "Realistic front-camera smartphone selfie video still taken at arm's length (no phone visible), vertical 9:16, natural light, realistic Bogota apartment. Subject: the SAME woman as the first reference image (LINA: 29-year-old Colombian woman, shoulder-length straight black hair with straight bangs, small gold stud earrings), wearing a white bathrobe and a white towel wrapped around her hair like a turban, in a steamy bathroom after the shower; fresh, relaxed closed-lip smile. Her mouth is CLOSED, lips pressed together. FRAMING: the phone is held a little high, so the top 40% of the frame is plain empty wall or ceiling (space for text); her head is in the middle of the frame. Natural skin texture, not a model. No text, no logos, no watermarks.",
+   "image_urls": [
+    "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a238a6-9f37-7d34-a24d-d98ecbad14f2/7ba5e62c-1c03-47a5-bbf0-47d82557c421.png"
+   ]
+  }
+ },
+ "s63_b10": {
+  "endpoint": "marketing-studio/image",
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a238a9-41c9-7af1-8df4-5de59bc283b6/ed986665-ae4a-4225-9a41-03c03a0dc167.png"
+  ],
+  "body": {
+   "resolution": "1k",
+   "aspect_ratio": "9:16",
+   "quality": "medium",
+   "enhance_prompt": false,
+   "prompt": "Realistic front-camera smartphone selfie video still taken at arm's length (no phone visible), vertical 9:16, natural light, realistic Bogota apartment. Subject: the SAME woman as the first reference image (LINA: 29-year-old Colombian woman, shoulder-length straight black hair with straight bangs, small gold stud earrings), wearing a white blouse. At her office desk with a laptop and colleagues blurred in the background, calm, normal, content closed-lip smile. Her mouth is CLOSED, lips pressed together. FRAMING: the phone is held a little high, so the top 40% of the frame is plain empty wall or ceiling (space for text); her head is in the middle of the frame. Natural skin texture, not a model. No text, no logos, no watermarks.",
+   "image_urls": [
+    "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a238a6-9f37-7d34-a24d-d98ecbad14f2/7ba5e62c-1c03-47a5-bbf0-47d82557c421.png"
+   ]
+  }
+ },
+ "s63_b11": {
+  "endpoint": "marketing-studio/image",
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a238a9-42e8-7fe9-8cf3-e78b57df3fa1/9eef7a5f-cc2c-4878-af49-beccceab8dd5.png"
+  ],
+  "body": {
+   "resolution": "1k",
+   "aspect_ratio": "9:16",
+   "quality": "medium",
+   "enhance_prompt": false,
+   "prompt": "Realistic front-camera smartphone selfie video still taken at arm's length (no phone visible), vertical 9:16, natural light, realistic Bogota apartment. Subject: the SAME woman as the first reference image (LINA: 29-year-old Colombian woman, shoulder-length straight black hair with straight bangs, small gold stud earrings), wearing a plain grey t-shirt, sitting on a sofa with her partner, a Colombian man about 30 with short curly black hair and a short beard, wearing a navy hoodie, who leans his head on her shoulder. Both laugh silently with their lips closed, eyes squinting happily. Both mouths are CLOSED, no teeth visible. FRAMING: the phone is held a little high, so the top 40% of the frame is plain empty wall or ceiling (space for text); her head is in the middle of the frame. Natural skin texture, not a model. No text, no logos, no watermarks.",
+   "image_urls": [
+    "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a238a6-9f37-7d34-a24d-d98ecbad14f2/7ba5e62c-1c03-47a5-bbf0-47d82557c421.png"
+   ]
+  }
+ },
+ "s63_b12": {
+  "endpoint": "marketing-studio/image",
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a238a9-43f7-7c60-9645-4a03bb653eee/349f6b11-9e71-46cd-b272-75ffc46de36f.png"
+  ],
+  "body": {
+   "resolution": "1k",
+   "aspect_ratio": "9:16",
+   "quality": "medium",
+   "enhance_prompt": false,
+   "prompt": "Realistic smartphone photo, vertical 9:16, soft daylight. A small closed wooden box locked with a small brass padlock sits on a white bathroom shelf, covered with a thin layer of grey dust; a little cobweb in the corner of the shelf. No people. FRAMING: the top 40% of the frame is plain white wall (space for text); the box is in the lower-middle of the frame. No text, no logos, no watermarks."
+  }
+ },
+ "s63_b12b": {
+  "endpoint": "marketing-studio/image",
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a238ab-1235-76bb-9911-dd6c6e005c95/ab5393ef-ce8c-4757-a4b9-8f63cee696df.png"
+  ],
+  "body": {
+   "resolution": "1k",
+   "aspect_ratio": "9:16",
+   "quality": "medium",
+   "enhance_prompt": false,
+   "prompt": "Realistic smartphone photo, vertical 9:16, soft daylight. The SAME small dark wooden box as in the reference image, now closed and locked with the same small brass padlock through its latch, standing on a white bathroom shelf, covered with a thin layer of grey dust, a little cobweb in the corner of the shelf. No people, no hands. FRAMING: the top 40% of the frame is plain white wall (space for text); the box is in the lower-middle of the frame. No text, no logos, no watermarks.",
+   "image_urls": [
+    "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a238a9-34a1-7d67-a735-824ae1c2a282/b8410c0c-f209-4045-9b9a-0ef6185bdddd.png"
+   ]
+  }
+ },
+ "s63_b13": {
+  "endpoint": "marketing-studio/image",
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a238a9-4508-7be4-9227-9f76d1e4f1fc/a2794a87-2bd4-42f6-a43a-d2adc0984662.png"
+  ],
+  "body": {
+   "resolution": "1k",
+   "aspect_ratio": "9:16",
+   "quality": "medium",
+   "enhance_prompt": false,
+   "prompt": "Realistic smartphone close-up photo, vertical 9:16, bright bathroom. A white paper sheet taped on a white tiled wall with a simple grid of fourteen big squares numbered 1 to 14 in black; the squares 1 to 13 are already crossed out with red marker X's; a woman's hand (light-tan skin) holds a red marker touching square 14, about to cross it. No face, no other text. FRAMING: the top 30% of the frame is plain white tiled wall. No watermarks.",
+   "image_urls": [
+    "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a238a6-9f37-7d34-a24d-d98ecbad14f2/7ba5e62c-1c03-47a5-bbf0-47d82557c421.png"
+   ]
+  }
+ },
+ "s63_b14": {
+  "endpoint": "marketing-studio/image",
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a238a9-460e-7e42-a052-028a81105b81/f39353ef-b65d-46d2-86fd-c75e5a6d03a2.png"
+  ],
+  "body": {
+   "resolution": "1k",
+   "aspect_ratio": "9:16",
+   "quality": "medium",
+   "enhance_prompt": false,
+   "prompt": "Realistic front-camera smartphone selfie video still taken at arm's length (no phone visible), vertical 9:16, natural light, realistic Bogota apartment. Subject: the SAME woman as the first reference image (LINA: 29-year-old Colombian woman, shoulder-length straight black hair with straight bangs, small gold stud earrings), wearing a mustard sweater. Sitting on her living room sofa, she looks at the camera confident and relaxed, with a calm closed-lip smile and a small knowing nod. Her mouth is CLOSED, lips pressed together. FRAMING: the phone is held a little high, so the top 40% of the frame is plain empty wall or ceiling (space for text); her head is in the middle of the frame. Natural skin texture, not a model. No text, no logos, no watermarks.",
+   "image_urls": [
+    "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a238a6-9f37-7d34-a24d-d98ecbad14f2/7ba5e62c-1c03-47a5-bbf0-47d82557c421.png"
+   ]
+  }
+ },
+ "k63_ha": {
+  "endpoint": "kling-video/v3.0/std/image-to-video",
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a238ab-791e-706c-bfd3-60d6ed1b3335/55944f09-d4c7-4b2d-8745-1ce898bb1066.mp4"
+  ],
+  "body": {
+   "prompt": "The hand lets go of the white stick inside the box, closes the wooden lid, picks up the brass padlock and snaps it shut on the box. No face appears. Realistic handheld smartphone video, natural motion.",
+   "image_url": "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a238a9-34a1-7d67-a735-824ae1c2a282/b8410c0c-f209-4045-9b9a-0ef6185bdddd.png",
+   "duration": 5,
+   "sound": "off",
+   "cfg_scale": 0.7
+  }
+ },
+ "k63_hb": {
+  "endpoint": "kling-video/v3.0/std/image-to-video",
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a238ab-7a22-71d6-a7f8-8dcaf53509d6/756256fb-1499-41f8-950f-c826ccac6b90.mp4"
+  ],
+  "body": {
+   "prompt": "The hand underlines the words 'DÍA 1' on the mirror with one quick firm stroke of the black marker, then taps the marker on the mirror. The letters stay exactly the same. No face and no person reflected. Realistic handheld smartphone video, natural motion.",
+   "image_url": "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a238a9-35c9-7faa-b9bd-6b9ea0556b06/2553e268-4241-44b3-9354-4f98456f058b.png",
+   "duration": 5,
+   "sound": "off",
+   "cfg_scale": 0.7
+  }
+ },
+ "k63_hc": {
+  "endpoint": "kling-video/v3.0/std/image-to-video",
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a238ab-7b47-75cb-846c-53de3ae5cd77/eda46ca7-4e6e-4a2e-a209-5718de34ca61.mp4"
+  ],
+  "body": {
+   "prompt": "She holds the card next to her face, gives a determined nod and a confident closed-lip smile; the Christmas tree lights twinkle. IMPORTANT: her lips stay pressed together the whole time, her teeth are never visible, she does not talk and does not laugh. Realistic handheld smartphone video, natural motion.",
+   "image_url": "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a238a9-36fb-7ce7-888e-fcac33b7ed29/5ade6615-7d0c-4cf7-87d0-99fe9f4c4a7c.png",
+   "duration": 5,
+   "sound": "off",
+   "cfg_scale": 0.7
+  }
+ },
+ "k63_hd": {
+  "endpoint": "kling-video/v3.0/std/image-to-video",
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a238ab-7c5b-7723-aaa1-47521dafe9b4/fda6e346-d675-477e-8639-8adca9ad6498.mp4"
+  ],
+  "body": {
+   "prompt": "She turns the white stick in her hands and looks at it, tempted, then shakes her head, sighs through her nose and looks up at the camera, worried. IMPORTANT: her lips stay pressed together the whole time, her teeth are never visible, she does not talk and does not laugh. Realistic handheld smartphone video, natural motion.",
+   "image_url": "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a238a9-3803-70c5-bd98-06894890314a/7bb1df40-08c2-4c0e-b32a-c3b3d8e63170.png",
+   "duration": 5,
+   "sound": "off",
+   "cfg_scale": 0.7
+  }
+ },
+ "k63_b1": {
+  "endpoint": "kling-video/v3.0/std/image-to-video",
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a238ab-7d71-75dd-becb-96fdef2c651e/72502ecc-79ff-4880-8fce-49ec7a40a558.mp4"
+  ],
+  "body": {
+   "prompt": "Handheld selfie: she fixes her bangs with one hand and gives the camera an energetic, determined closed-lip smile and a small nod. IMPORTANT: her lips stay pressed together the whole time, her teeth are never visible, she does not talk and does not laugh. Realistic handheld smartphone video, natural motion.",
+   "image_url": "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a238a9-3916-77cf-b2cc-b88e2eea7c0a/d34e4d70-934d-4318-9ae9-71d8ed9e7ec0.png",
+   "duration": 5,
+   "sound": "off",
+   "cfg_scale": 0.7
+  }
+ },
+ "k63_b3": {
+  "endpoint": "kling-video/v3.0/std/image-to-video",
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a238ab-7e8f-78d4-9faa-8d41976b3f26/088d5bc3-8d6e-42f9-a0f8-10736ada7264.mp4"
+  ],
+  "body": {
+   "prompt": "She holds the coffee mug, shrugs slightly and gives a calm, neutral closed-lip smile; she does not drink. IMPORTANT: her lips stay pressed together the whole time, her teeth are never visible, she does not talk and does not laugh. Realistic handheld smartphone video, natural motion.",
+   "image_url": "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a238a9-3a3a-7c29-9c46-6c660f2303dc/7fd6ea57-b224-4e1f-b864-8235d1f597e9.png",
+   "duration": 5,
+   "sound": "off",
+   "cfg_scale": 0.7
+  }
+ },
+ "k63_b4": {
+  "endpoint": "kling-video/v3.0/std/image-to-video",
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a238ab-7fab-7aaf-acc1-31498af74d15/6c09d4bc-4884-4c69-a8d7-29aa2d3c6c0b.mp4"
+  ],
+  "body": {
+   "prompt": "She sniffs near her t-shirt collar, frowns doubtfully, then looks at the camera puzzled and tilts her head. IMPORTANT: her lips stay pressed together the whole time, her teeth are never visible, she does not talk and does not laugh. Realistic handheld smartphone video, natural motion.",
+   "image_url": "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a238a9-3b33-700a-8495-e1f47e38cb98/fc4f19c2-b4ec-478f-9b1f-bf9eda4e168b.png",
+   "duration": 5,
+   "sound": "off",
+   "cfg_scale": 0.7
+  }
+ },
+ "k63_b5": {
+  "endpoint": "kling-video/v3.0/std/image-to-video",
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a238ab-80c6-7fbf-84d1-4edfa6fa1e94/9000c938-ab8d-498c-a50f-0730bcac62bc.mp4"
+  ],
+  "body": {
+   "prompt": "She looks straight at the camera with a brave, determined expression and shakes her small fist once, nodding firmly. IMPORTANT: her lips stay pressed together the whole time, her teeth are never visible, she does not talk and does not laugh. Realistic handheld smartphone video, natural motion.",
+   "image_url": "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a238a9-3c46-7a22-83c6-a08d12cf17e7/64bc1f44-a68d-4438-b205-c3719d1198fd.png",
+   "duration": 5,
+   "sound": "off",
+   "cfg_scale": 0.7
+  }
+ },
+ "k63_b6": {
+  "endpoint": "kling-video/v3.0/std/image-to-video",
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a238ab-81d5-766e-9107-a87f87c0f883/f867b924-b3f8-422a-9b2a-d49cd0ad0fe2.mp4"
+  ],
+  "body": {
+   "prompt": "She holds the deodorant stick next to her face, tilts it slightly toward the camera and gives a calm closed-lip smile under the warm lamp light. The deodorant stick keeps exactly the same shape and label and does not rotate. IMPORTANT: her lips stay pressed together the whole time, her teeth are never visible, she does not talk and does not laugh. Realistic handheld smartphone video, natural motion.",
+   "image_url": "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a238a9-3d52-7af1-aee8-d9e3aed4bdf4/6a2281be-0bef-4f77-b369-8151c425d4cb.png",
+   "duration": 5,
+   "sound": "off",
+   "cfg_scale": 0.7
+  }
+ },
+ "k63_b7": {
+  "endpoint": "kling-video/v3.0/std/image-to-video",
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a238ab-82e8-7cea-969b-c606619f3c74/32901ed4-b1d0-4154-8a11-6605fb832978.mp4"
+  ],
+  "body": {
+   "prompt": "Walking selfie: she walks along the Bogota street, the brick buildings pass behind her, she smiles, relaxed; the handheld camera moves with her. IMPORTANT: her lips stay pressed together the whole time, her teeth are never visible, she does not talk and does not laugh. Realistic handheld smartphone video, natural motion.",
+   "image_url": "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a238a9-3e7a-7429-b34d-bd578ab131ce/8cb78cc4-acf4-4276-af19-f518cd92c0c5.png",
+   "duration": 5,
+   "sound": "off",
+   "cfg_scale": 0.7
+  }
+ },
+ "k63_b8": {
+  "endpoint": "kling-video/v3.0/std/image-to-video",
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a238ab-83f9-7844-9aea-7b6a5b154159/cfa2650d-8e04-4e0a-83c2-3248e2ef617f.mp4"
+  ],
+  "body": {
+   "prompt": "She wipes her sweaty forehead with the towel, puffs out her cheeks with her lips closed, rolls her eyes playfully and nods. IMPORTANT: her lips stay pressed together the whole time, her teeth are never visible, she does not talk and does not laugh. Realistic handheld smartphone video, natural motion.",
+   "image_url": "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a238a9-3f88-75d7-9b2d-45f7d7d28dd5/eb4a4b45-d935-47a3-9266-c58f79998aa3.png",
+   "duration": 5,
+   "sound": "off",
+   "cfg_scale": 0.7
+  }
+ },
+ "k63_b9": {
+  "endpoint": "kling-video/v3.0/std/image-to-video",
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a238ab-8500-782d-b15c-24fb0d288d35/ea917bcc-cadd-46df-9add-6d89c8a28f60.mp4"
+  ],
+  "body": {
+   "prompt": "She adjusts the towel on her head, takes a relaxed deep breath through her nose and gives a fresh closed-lip smile. IMPORTANT: her lips stay pressed together the whole time, her teeth are never visible, she does not talk and does not laugh. Realistic handheld smartphone video, natural motion.",
+   "image_url": "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a238a9-40c0-7c73-9028-283d6daf1ed6/eba8fff1-303e-4f75-a514-02449d350f89.png",
+   "duration": 5,
+   "sound": "off",
+   "cfg_scale": 0.7
+  }
+ },
+ "k63_b10": {
+  "endpoint": "kling-video/v3.0/std/image-to-video",
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a238ab-8605-74df-b3f7-38b3d992e07a/f139b2d8-8c21-4935-ae68-571132939431.mp4"
+  ],
+  "body": {
+   "prompt": "At her desk she glances at the laptop, then back at the camera with a calm, content closed-lip smile and a small shrug. IMPORTANT: her lips stay pressed together the whole time, her teeth are never visible, she does not talk and does not laugh. Realistic handheld smartphone video, natural motion.",
+   "image_url": "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a238a9-41c9-7af1-8df4-5de59bc283b6/ed986665-ae4a-4225-9a41-03c03a0dc167.png",
+   "duration": 5,
+   "sound": "off",
+   "cfg_scale": 0.7
+  }
+ },
+ "k63_b11": {
+  "endpoint": "kling-video/v3.0/std/image-to-video",
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a238ab-8795-7470-82af-0123a4935892/61edc852-9be8-4b84-8e3c-ea5037b7e467.mp4"
+  ],
+  "body": {
+   "prompt": "They laugh silently together on the sofa: their shoulders shake a little and their eyes squint happily; he keeps his head on her shoulder. Both keep their lips pressed together, teeth never visible, nobody talks. Realistic handheld smartphone video, natural motion.",
+   "image_url": "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a238a9-42e8-7fe9-8cf3-e78b57df3fa1/9eef7a5f-cc2c-4878-af49-beccceab8dd5.png",
+   "duration": 5,
+   "sound": "off",
+   "cfg_scale": 0.7
+  }
+ },
+ "k63_b12": {
+  "endpoint": "kling-video/v3.0/std/image-to-video",
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a238ab-88bb-7445-9d38-174a61b01f27/d74f19dd-db68-45e6-bbe2-0d943fa45fe5.mp4"
+  ],
+  "body": {
+   "prompt": "The camera slowly pushes in toward the dusty locked box; a few dust particles float in the sunlight. The box does not move. Realistic smartphone video.",
+   "image_url": "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a238ab-1235-76bb-9911-dd6c6e005c95/ab5393ef-ce8c-4757-a4b9-8f63cee696df.png",
+   "duration": 5,
+   "sound": "off",
+   "cfg_scale": 0.7
+  }
+ },
+ "k63_b13": {
+  "endpoint": "kling-video/v3.0/std/image-to-video",
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a238ab-89cf-7d5a-9f77-fa001fc66ab4/0ed38978-15be-4a7e-a6fb-a46d3debb796.mp4"
+  ],
+  "body": {
+   "prompt": "The hand crosses square 14 with a bold red X in two quick strokes, then lifts the marker away. The other X's and numbers stay unchanged. No face appears. Realistic handheld smartphone video, natural motion.",
+   "image_url": "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a238a9-4508-7be4-9227-9f76d1e4f1fc/a2794a87-2bd4-42f6-a43a-d2adc0984662.png",
+   "duration": 5,
+   "sound": "off",
+   "cfg_scale": 0.7
+  }
+ },
+ "k63_b14": {
+  "endpoint": "kling-video/v3.0/std/image-to-video",
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a238ab-8ad9-74ed-96a3-11221567b1b8/1da052cf-e51c-4378-ab96-8af07bc63211.mp4"
+  ],
+  "body": {
+   "prompt": "She nods slowly with a calm, confident closed-lip smile, relaxed on the sofa, then shrugs a little as if it were easy. IMPORTANT: her lips stay pressed together the whole time, her teeth are never visible, she does not talk and does not laugh. Realistic handheld smartphone video, natural motion.",
+   "image_url": "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a238a9-460e-7e42-a052-028a81105b81/f39353ef-b65d-46d2-86fd-c75e5a6d03a2.png",
+   "duration": 5,
+   "sound": "off",
+   "cfg_scale": 0.7
+  }
+ },
+ "nota": "EN CURSO. k63_b11 (día 12, pareja) NO SIRVE: los dos sonríen con dientes; falta regenerarlo (la API se quedó sin saldo). Tramos: k63_hc 0-3,3 s a 0,75x (tmp/hc_slow.mp4, después sonríe con dientes); k63_b1 0-2,8 s a 0,84x (tmp/b1_slow.mp4, hacia 3 s abre la boca); k63_b9 0-2,3 s; k63_b8 0-3,2 s. s63_b12 descartada (otra caja): se usa s63_b12b (la misma caja del hook A).",
+ "costo_usd": 7.04
+}

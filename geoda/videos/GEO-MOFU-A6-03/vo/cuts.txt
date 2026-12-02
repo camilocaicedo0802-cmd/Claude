@@ -1,0 +1,5 @@
+vo.wav (gemini-3.1-flash-tts-preview, Laomedeia, una toma de 73,8 s): HA 0.27-4.04 · HB 4.59-6.43 · HC 7.03-11.29 · HD 11.90-15.04 ·
+B1 15.69-18.73 (B1u 'Día uno.' 15.69-16.25 · B1c 'Catorce días sin antitranspirante.' 16.60-18.73) · B2 19.44-21.47 · B3 22.11-24.20 ·
+B4 24.90-27.76 · B5 28.41-31.16 · B6 31.87-34.15 · B7 34.86-37.55 · B8 38.18-41.29 ('sudé' confirmado) · B9 41.93-43.96 ·
+B10 44.59-46.34 · B11 46.97-49.47 · B12 50.10-52.32 · B13 52.96-53.70 · B14 54.30-58.55 · B15 59.18-61.94 ·
+K8 62.74-66.93 ('paga dos y lleva tres' confirmado con pregunta cerrada) · K2 67.51-73.53.
