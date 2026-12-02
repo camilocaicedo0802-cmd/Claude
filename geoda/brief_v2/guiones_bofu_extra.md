@@ -81,3 +81,53 @@ Mismo patrón (regla 46). El A3 solo tenía un BOFU (A3-07 UGC). Formatos distin
 - El brief repite la frase del hook en el cuerpo (HA = B1, HB = B5): en HA el cuerpo usa "Una para mí, una para mi esposo y otra
   para mi hija" y en HB el cierre del frasco dice "Y los frascos, directo al reciclaje".
 - Hooks nuevos (K2): HC "Ya resolví los regalos de Navidad, y no son frascos." · HD "Haz la cuenta: ¿cuántos frascos compraste este año?"
+
+# A4 · BOFU (pedido de Camilo, 2-dic): A4-07 (adaptado) + A4-08 y A4-09 extra
+El ángulo A4 ("1 piedra dura 1 año") solo tenía un BOFU hecho (A4-06). Sin precios (las frases con $ se cambian por la oferta o por
+"cada piedra te dura un año"); compliance A4: decir "1 piedra dura 1 año" y ninguna otra cifra de duración. Alternar voz H/M.
+
+## GEO-BOFU-A4-07 · "Founder" adaptado: persona del equipo de GEODA (voz H) · ~21 s · CTA K8 Combo 2x · alterno K2 Navidad
+El brief pide fundador real o clon con consentimiento y rótulo; sin ese material se hace como en el A4-05 (Camilo eligió
+"persona del equipo"): Julián, del equipo de GEODA, en la bodega. Nunca se dice ni se rotula "fundador". Oferta del brief: paga 3, lleva 5.
+| Parte | Voz | Visual |
+|---|---|---|
+| HA | Armamos este combo porque en una casa todos sudamos. | Julián pone 5 GEODA en fila de golpe sobre la mesa |
+| HB | Paga tres y lleva cinco piedras. | Botón 3D '3 = 5' que se presiona; salen 5 GEODA |
+| HC (K2) | En diciembre, en esta bodega no paramos de empacar regalos. | Julián mete una GEODA con moño en una caja entre muchas |
+| HD (K2) | ¿En tu casa son cinco? Esto te sirve. | Julián cuenta con los dedos frente a 5 piedras |
+| B1 | Armamos este combo porque en una casa todos sudamos. (HA: "Lo pensamos para la familia entera.") | Julián con las 5 piedras |
+| B2 | Una para ti, tu pareja, los muchachos… y una de repuesto. | Reparte las piedras sobre la mesa |
+| B3 | Pagas tres y llevas cinco. | 5 GEODA reales en fila sobre la mesa de la bodega |
+| B4 | Y cada piedra te dura un año. | Julián levanta una piedra |
+| B5 | Y la pagas cuando te llegue, con catorce días de garantía. | Manos cierran cajas listas para despacho |
+| CTA K8 | Paga dos y lleva tres: una para ti y dos para regalar. Pídelo hoy. | 3 GEODA reales, 2 con moño, en la mesa de la bodega |
+| CTA K2 | Regala algo que sí se usa todos los días: GEODA. Paga dos, lleva tres, y repártelas en Navidad. | GEODA real con moño junto al árbol |
+
+## GEO-BOFU-A4-08 · POV con producto real (voz M, solo manos) · ~20 s · CTA K3 Llévala hoy · alterno K2 Navidad
+| Parte | Voz | Visual |
+|---|---|---|
+| HA | Es primero de enero, y abres el único desodorante que vas a necesitar en todo el año. | Manos abren la GEODA real; texto "POV: tu único desodorante del año" |
+| HB | Esta es la última vez que compras desodorante en todo el año. | Manos sacan la GEODA de la caja del pedido |
+| HC (K2) | Vas a regalar algo que sí se usa todos los días. | Manos le ponen moño a la GEODA junto al árbol |
+| HD (K2) | Una piedra para cada uno en la casa, y les dura todo el año. | Varias manos reciben cada una su GEODA |
+| B1 | La mojas, la pasas, y listo. | Grifo + aplicación |
+| B2 | Pasa febrero, pasa junio, pasa octubre… | Calendario 3D que pasa los meses junto a la GEODA |
+| B3 | Y tu piedra sigue ahí. | GEODA real en el baño |
+| B4 | Bien cuidada, una piedra te dura un año. | GEODA real en la mano junto a la ventana |
+| B5 | Y si no te funciona, tienes catorce días de garantía. | Sello 14 días |
+| CTA K3 | Llévala hoy: pídela ya, y la pagas cuando te llegue a la puerta. | Domicilio + producto real |
+| CTA K2 | Regala algo que sí se usa todos los días: GEODA. Paga dos, lleva tres, y repártelas en Navidad. | GEODA real con moño |
+
+## GEO-BOFU-A4-09 · Estilo Pixar 3D con Geo, la piedra (narrador H) · ~21 s · CTA K8 Combo 2x · alterno K2 Navidad
+| Parte | Voz | Visual |
+|---|---|---|
+| HA | Este es Geo… y acaba de ver pasar doce frascos de desodorante. | Geo en la repisa del baño mira una fila de frascos tristes que se van a la caneca |
+| HB | Doce frascos se fueron a la caneca… y Geo sigue aquí. | Geo saluda mientras el último frasco cae a la caneca |
+| HC (K2) | Este año, Geo se va de regalo de Navidad. | Geo con moño rojo dentro de una caja de regalo bajo el árbol |
+| HD (K2) | ¿Qué regalo dura hasta la próxima Navidad? | Geo con gorro de Navidad junto a un calendario |
+| B1 | Cada mes, un frasco nuevo se acababa. | Frascos genéricos que se vacían uno tras otro |
+| B2 | Y Geo, ahí, día tras día. | Geo en la repisa, pasan el día y la noche por la ventana |
+| B3 | Bien cuidado, una piedra te dura un año. | Geo se seca con una toallita, fuera de la ducha |
+| B4 | Y lo pagas cuando te llegue, con catorce días de garantía. | Domicilio con la caja |
+| CTA K8 | Paga dos y lleva tres: una para ti y dos para regalar. Pídelo hoy. | Producto real (3 GEODA, 2 con moño) |
+| CTA K2 | Regala algo que sí se usa todos los días: GEODA. Paga dos, lleva tres, y repártelas en Navidad. | GEODA real con moño junto al árbol |
