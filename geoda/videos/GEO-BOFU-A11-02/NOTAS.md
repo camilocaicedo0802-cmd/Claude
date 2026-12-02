@@ -41,3 +41,15 @@ y `tmp/xmas_ec_bow.mp4` (comandos arriba y en las notas del A11-01); `python3 bu
   sin brillo y sin confeti por delante. Antes el "14" era `text3D` y el 4 salía con huecos de otro color. OJO: el sello del
   A3-07 (`m3d_a307.js`, b4) usa ese mismo `text3D`.
 - Duración v2: Hook A 19,9 s · B 23,5 s · C 23,8 s · D 22,6 s. Sin costo adicional (voz y 3D gratis; mismos clips).
+
+## v3 (2-dic) · sin motion graphics (regla 53)
+- Camilo: prohibidos los motion graphics. Los seis insertos 3D de la v2 se cambiaron por escenas con aspecto real (Kling 3.0
+  Turbo por la cuenta MCP; imágenes gpt_image_2_6 con las fotos reales del producto como referencia):
+  - Hook A y B1: cinco GEODA en el lavamanos, cada una con su nombre en cinta sobre la tapa (PAPÁ, MAMÁ, SAMU, SOFI, ABUE);
+    la mano del papá pone la quinta (`k13_fila`; el frame 1 del brief).
+  - B2 "Combo familiar: paga tres, lleva cinco": la caja del pedido abierta en la mesa con las cinco GEODA (`k13_caja`, 0-3 s).
+  - B3 "Y cada piedra te dura un año": GEODA real a contraluz (`k_a9_b2`, A1-09), producto real antes del segundo 10.
+  - B4b "y tienes catorce días de garantía": las manos de la familia sacan cada una su GEODA de la caja (`k13_caja`, desde 4 s).
+  - Hook D: el papá pone el quinto regalo en la fila bajo el árbol (`k13_hd`).
+- Lo demás igual que la v2 (voz, cierres con cinco GEODA reales, oferta única "paga 3, lleva 5").
+- Costo v3: 3 imágenes (3 créditos) + 3 clips Kling (5 + 8 + 5 s: 7,5 + 12 + 7,5 créditos) = 30 créditos MCP.

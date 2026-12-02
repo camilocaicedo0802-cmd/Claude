@@ -1,5 +1,7 @@
 # Motion graphics 3D (regla 49)
 
+> **NO USAR desde el 2-dic (regla 53 de REGLAS_PRODUCCION.md: prohibidos los motion graphics).** Queda solo como referencia de los videos ya entregados.
+
 Render 3D local con Three.js en el Chromium del entorno (Playwright, SwiftShader). Costo US$0, ~0,6 s por cuadro (3 en paralelo).
 
 - `lib.js`: renderer (sombras, luz de estudio, tone mapping), GEODA 3D con la etiqueta REAL (torno con la silueta de

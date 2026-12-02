@@ -114,9 +114,73 @@
    "start_image": "s12_hc"
   }
  },
- "nota": "La API REST de Higgsfield se quedó sin saldo después de p12_dad ('credit balance is too low'): las 4 escenas y los 4 clips se generaron con la cuenta Higgsfield conectada por MCP (créditos del plan). Tramos usados: k12_hb 0-2,72 s a 0,75x (después sonríen con dientes), k12_b4 0,2-1,6 s, k12_b5 0-1,9 s, k12_hc 0,3-3,1 s. Reutilizados: kit/fondos/k_banofondo_anim.mp4 (cierre K8), k_p_xmas del A2-02 (cierre K2). Insertos 3D: m3d_a112.js.",
+ "nota": "La API REST de Higgsfield se quedó sin saldo después de p12_dad ('credit balance is too low'): las 4 escenas y los 4 clips se generaron con la cuenta Higgsfield conectada por MCP (créditos del plan). Tramos usados: k12_hb 0-2,72 s a 0,75x (después sonríen con dientes), k12_b4 0,2-1,6 s, k12_b5 0-1,9 s, k12_hc 0,3-3,1 s. Reutilizados: kit/fondos/k_banofondo_anim.mp4 (cierre K8), k_p_xmas del A2-02 (cierre K2). Insertos 3D: m3d_a112.js. v3 (regla 53, sin motion graphics): k13_fila (hook A 0-2,8 s; B1 1,6-4,5 s), k13_caja (B2 0-2,9 s; B4b 4,0-6,3 s), k13_hd (hook D 0,2-4,6 s) y k_a9_b2 (A1-09) en B3.",
  "costo": {
   "api_rest_usd": 0.05,
-  "mcp_creditos": 34
+  "mcp_creditos": 34,
+  "mcp_creditos_v3": 30
+ },
+ "s13_fila": {
+  "endpoint": "MCP Higgsfield · gpt_image_2_6 (quality medium, 1k, 9:16)",
+  "job_id": "49d20ae5-5533-4013-834e-3ef5a35d322d",
+  "urls": [
+   "https://d8j0ntlcm91z4.cloudfront.net/user_341Fi9SEm6znl4KtR1dsdfQmKsA/hf_20261202_175552_49d20ae5-5533-4013-834e-3ef5a35d322d.png"
+  ],
+  "body": {
+   "prompt": "Cinco GEODA en el lavamanos con su nombre en cinta sobre la tapa (PAPÁ, MAMÁ, SAMU, SOFI, ABUE); la mano del papá pone la quinta. Referencias: fotos reales del producto + Julián."
+  }
+ },
+ "s13_caja": {
+  "endpoint": "MCP Higgsfield · gpt_image_2_6 (quality medium, 1k, 9:16)",
+  "job_id": "59383446-0592-45f2-8b1a-5fc38f0db6af",
+  "urls": [
+   "https://d8j0ntlcm91z4.cloudfront.net/user_341Fi9SEm6znl4KtR1dsdfQmKsA/hf_20261202_175552_59383446-0592-45f2-8b1a-5fc38f0db6af.png"
+  ],
+  "body": {
+   "prompt": "Caja de envío sin marca abierta en la mesa del comedor con cinco GEODA; solo manos y mangas de la familia, sin caras. Referencias: foto de la familia + fotos reales del producto."
+  }
+ },
+ "s13_hd": {
+  "endpoint": "MCP Higgsfield · gpt_image_2_6 (quality medium, 1k, 9:16)",
+  "job_id": "77c7ff34-3b60-4300-958d-42cd5557371f",
+  "urls": [
+   "https://d8j0ntlcm91z4.cloudfront.net/user_341Fi9SEm6znl4KtR1dsdfQmKsA/hf_20261202_175553_77c7ff34-3b60-4300-958d-42cd5557371f.png"
+  ],
+  "body": {
+   "prompt": "Julián, de rodillas junto al árbol de Navidad, pone el último de cinco regalos iguales en fila; boca cerrada."
+  }
+ },
+ "k13_fila": {
+  "endpoint": "MCP Higgsfield · kling3_0_turbo (720p, 9:16) 5 s",
+  "job_id": "eb929680-2800-4e72-ab61-542064724ab6",
+  "urls": [
+   "https://d8j0ntlcm91z4.cloudfront.net/user_341Fi9SEm6znl4KtR1dsdfQmKsA/hf_20261202_175656_eb929680-2800-4e72-ab61-542064724ab6.mp4"
+  ],
+  "body": {
+   "start_image": "s13_fila",
+   "prompt": "The hand sets the fifth stick down and leaves; light shifts; slow push-in. Sticks keep shape, labels and name tapes."
+  }
+ },
+ "k13_caja": {
+  "endpoint": "MCP Higgsfield · kling3_0_turbo (720p, 9:16) 8 s",
+  "job_id": "ce4ad03d-5025-46f6-83b7-9a76b9d7a63d",
+  "urls": [
+   "https://d8j0ntlcm91z4.cloudfront.net/user_341Fi9SEm6znl4KtR1dsdfQmKsA/hf_20261202_175655_ce4ad03d-5025-46f6-83b7-9a76b9d7a63d.mp4"
+  ],
+  "body": {
+   "start_image": "s13_caja",
+   "prompt": "The father opens the flaps; the hands of the mother, the boy and the girl each take one stick out. No faces."
+  }
+ },
+ "k13_hd": {
+  "endpoint": "MCP Higgsfield · kling3_0_turbo (720p, 9:16) 5 s",
+  "job_id": "71544bf4-bbcd-4942-8883-bda64ac195de",
+  "urls": [
+   "https://d8j0ntlcm91z4.cloudfront.net/user_341Fi9SEm6znl4KtR1dsdfQmKsA/hf_20261202_175657_71544bf4-bbcd-4942-8883-bda64ac195de.mp4"
+  ],
+  "body": {
+   "start_image": "s13_hd",
+   "prompt": "He sets the last gift down, straightens the ribbon, closed-lip smile; tree lights twinkle."
+  }
  }
 }

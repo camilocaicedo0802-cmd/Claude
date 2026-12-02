@@ -305,6 +305,27 @@
    "cfg_scale": 0.7
   }
  },
- "nota": "k11_hb (1.ª versión) descartado: sonrisa con dientes; se usa k11_hb2 (labios cerrados). k11_b4: solo 0-0,72 s (después aparece una tapa inventada). Reutilizados: k_a9_b2 (A1-09, GEODA a contraluz), k_p_xmas (A2-02, fondo del cierre de Navidad), kit/broll k_grifo_m_0 y k_tapa_0. Cierre K7: m3d_a11.js (3D local).",
- "costo_usd": 4.13
+ "nota": "k11_hb (1.ª versión) descartado: sonrisa con dientes; se usa k11_hb2 (labios cerrados). k11_b4: solo 0-0,72 s (después aparece una tapa inventada). Reutilizados: k_a9_b2 (A1-09, GEODA a contraluz), k_p_xmas (A2-02, fondo del cierre de Navidad), kit/broll k_grifo_m_0 y k_tapa_0. Cierre K7: m3d_a11.js (3D local). v2 (regla 53): cierre K7 = k13_k7bg en ida y vuelta + GEODA real (endcard_anim.py k7bg_pp.mp4 k7_real.mp4 8 600 1565 300 tubo). Costo v2: 8,5 créditos MCP.",
+ "costo_usd": 4.13,
+ "s13_k7bg": {
+  "endpoint": "MCP Higgsfield · gpt_image_2_6 (quality medium, 1k, 9:16)",
+  "job_id": "5e4f26b2-526e-4e85-9b2d-4720fb3d72e8",
+  "urls": [
+   "https://d8j0ntlcm91z4.cloudfront.net/user_341Fi9SEm6znl4KtR1dsdfQmKsA/hf_20261202_175551_5e4f26b2-526e-4e85-9b2d-4720fb3d72e8.png"
+  ],
+  "body": {
+   "prompt": "Mesón de baño de mármol: a la derecha una pila de frascos de desodorante vacíos genéricos sin marca; la mitad izquierda vacía para componer la GEODA real."
+  }
+ },
+ "k13_k7bg": {
+  "endpoint": "MCP Higgsfield · kling3_0_turbo (720p, 9:16) 5 s",
+  "job_id": "2c5b3127-a6ba-4f81-b9cf-36cd117471c1",
+  "urls": [
+   "https://d8j0ntlcm91z4.cloudfront.net/user_341Fi9SEm6znl4KtR1dsdfQmKsA/hf_20261202_175655_2c5b3127-a6ba-4f81-b9cf-36cd117471c1.mp4"
+  ],
+  "body": {
+   "start_image": "s13_k7bg",
+   "prompt": "Static camera; window light drifts, plant leaves sway. Bottles do not move."
+  }
+ }
 }

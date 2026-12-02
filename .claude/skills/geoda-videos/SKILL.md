@@ -44,10 +44,13 @@ Habla siempre en español, con frases simples. Al final de **cada respuesta** ma
 - **Etiqueta perfecta o sin etiqueta.** Producto real (foto o clip revisado del kit) mínimo 2-3 s y en el cierre.
   Agua solo en la punta de la piedra. Piedra boca abajo → etiqueta invertida.
 - **Nada de escenas estáticas**: TODOS los planos se mueven (personas, fondos y producto). Nunca una foto fija con zoom.
-  **Motion graphics = 3D** (regla 49): Three.js en local con `pipeline/m3d/` (ej. `geoda/videos/GEO-MOFU-A3-05/`), GEODA 3D con la
-  etiqueta real, cámara siempre en movimiento, rebotes, partículas, texto 3D; nada de gráficos planos.
+  **PROHIBIDOS los motion graphics** (regla 53, Camilo 2-dic): ni escenas 3D (`pipeline/m3d/`), ni 2D (`mg*.py`), ni gráficos
+  animados sobre fotos (X, tachados, relojes, sellos, contadores). Todo es video con aspecto real: personas/manos/lugares
+  (Kling/WAN), producto real (kit, video desde la foto real, o compuesto con `endcard_anim.py`). Lo que el guion pedía como
+  gráfico se cuenta con una escena real. Solo quedan como gráficos el texto del hook, los subtítulos, la tarjeta del CTA y
+  los emojis del guion como íconos.
 - **POV: la voz nunca dice "POV"** (regla 50); "POV:" solo en el texto en pantalla.
-  Producto real: foto real animada (`pipeline/motion_v3.py`: giro, destellos, brillo) o fondo en video + producto real
+  Producto real: video desde la foto real (Kling, sin giros) o fondo en video + producto real
   compuesto cuadro a cuadro (`tools/endcard_anim.py fondo.mp4 salida.mp4 dur alto base [x1,x2] [tubo]`). Cierre listo:
   `geoda/kit/producto/endcard_bano_anim.mp4` (10 s, producto en caja 259,960,801,1600).
 - **La piedra no deja residuo**: nada de marca blanca, espuma, polvo ni rastro tipo roll-on; es un cristal translúcido que no
@@ -107,8 +110,8 @@ Salidas pesadas (clips, mp4) en la carpeta de trabajo `G` (`cat ~/.geoda_work`):
      (`ffmpeg -vf "setpts=PTS/0.6,minterpolate=fps=30:mi_mode=mci:mc_mode=aobmc:vsbmc=1"`), nunca congelar una foto.
    - Video con diálogo: `alibaba/wan-3.0/image-to-video` · `{"prompt":…,"image_url":…,"duration":≤15,"resolution":"720p",
      "generate_audio":true}` (US$0,075/s); en el prompt las frases exactas entre «», acento colombiano, "lips perfectly synced".
-   - Hooks y planos del producto que deben moverse: animar la **foto real** en Python (destellos, giros, tachado, X que cae,
-     reloj, nubes) como `pipeline/motion_v3.py` y `pipeline/motion_a101_v2.py`: la etiqueta no se deforma.
+   - Planos del producto que deben moverse: video desde la **foto real** (Kling i2v de `mano.png`, ej. `k_a9_b2`) o producto
+     real compuesto sobre fondo en video (`tools/endcard_anim.py`). Ya NO se usan `motion_v3.py` ni `motion_a101_v2.py` (regla 53).
    - Revisar cada clip con una hoja de cuadros (ffmpeg) antes de usarlo: etiqueta, labios cerrados, piedra igual.
    - Guardar enlaces: `python3 G/tools/assets.py save G/hf geoda/videos/<ID>/assets.json <nombres…>`.
 3. **Voz** (Gemini TTS, gratis): todas las frases de un personaje en **una** petición →
@@ -142,7 +145,7 @@ copia con `python3 geoda/pipeline/tools/nombre_entrega.py --copiar <carpeta_mp4>
 Si un ángulo tiene pocos BOFU, Camilo pide BOFU extra (regla 46): numeración siguiente del ángulo, guion HOOK → PROBLEMA →
 PRODUCTO → SOLUCIÓN → CTA (18-24 s), 4 versiones (HC/HD con hooks nuevos y CTA alterno), formatos distintos entre sí.
 Guiones primero en `geoda/brief_v2/guiones_bofu_extra.md`. Ejemplos hechos: `videos/GEO-BOFU-A1-09` (demo solo manos),
-`-10` (UGC avatar con voz en off y video a 1,15x) y `-11` (motion graphics sin costo, `mg11.py`).
+`-10` (UGC avatar con voz en off y video a 1,15x) y `-11` (motion graphics, `mg11.py`: hecho ANTES de la regla 53, ya no se repite).
 
 ## 3. Cierre del lote
 - Carpeta `GEODA_60/<TOFU|MOFU|BOFU>/<A#>/` con los mp4 vigentes (CTA alternos en `CTA_alternos/`), `LEEME.txt` (video,

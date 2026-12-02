@@ -24,8 +24,9 @@ la misma voz al mismo tiempo; dentro de un video, cada personaje conserva su voz
 
 (Sin `/` ni `:`, que no se permiten en nombres de archivo.)
 
-Formato faceless / motion graphics: referencia `geoda/videos/GEO-MOFU-A1-07/` (`mg.py`: escenas animadas en Python con el
-recorte real del producto, fondo que siempre se mueve, SFX sintetizados; costo US$0).
+**Sin motion graphics desde el 2-dic (regla 53).** Los formatos "Faceless / motion graphics" que falten (ej. A7-04) se hacen
+faceless con video real: manos, producto real del kit, b-roll y escenas Kling, sin gráficos. Los videos de motion graphics ya
+entregados (A1-07, A1-11, A3-05, A3-09, A4-04 e insertos 3D/2D de otros) se hicieron antes de esta regla.
 
 ## Videos extra modelados de referencias (HECHOS)
 | ✓ | GEO-MOFU-A3-08 | Podcast 'ranking de desodorantes' (modelado de un reel que pasó Camilo) | 44-49 s | K5 contraentrega / K2 Navidad |
@@ -126,7 +127,7 @@ En los próximos ángulos: si hay pocos BOFU, agregar BOFU extra igual (guiones 
 ## Lote 10
 | # | Video | Formato | Duración | CTA | Nota |
 |---|---|---|---|---|---|
-| 1 | GEO-MOFU-A7-04 | Faceless / motion graphics | 33 s | Envío a toda Colombia | Faceless/motion: gráficos sobre fotos reales (ref. `pipeline/motion_v3.py`). |
+| 1 | GEO-MOFU-A7-04 | Faceless (SIN motion graphics, regla 53) | 33 s | Envío a toda Colombia | Faceless con video real: manos, producto real del kit, b-roll y escenas Kling; nada de gráficos animados. |
 | 2 | GEO-MOFU-A7-05 | Testimonio | 33 s | Se agota rápido | Testimonio generado: sin contar resultados como reales. |
 | 3 | GEO-BOFU-A7-06 | UGC con avatar IA | 18 s | Combo 2x para regalar | UGC: voz en off storytime, la avatar no mueve los labios (ref. `pipeline/build_a101_v2.py`). |
 | 4 | GEO-TOFU-A8-01 | UGC con avatar IA (storytime) | 36 s | 1 piedra te dura 1 año (ahorro) | UGC: voz en off storytime, la avatar no mueve los labios (ref. `pipeline/build_a101_v2.py`). |

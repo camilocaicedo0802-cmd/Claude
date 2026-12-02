@@ -30,3 +30,12 @@
 Montaje: `cp m3d_a11.js <trabajo>/m3d/a11.js`, `echo '{"mod":"a11","scene":"k7","dur":6.6}' > <trabajo>/m3d/jobs/a11_k7.json`,
 `node render.js scene.html out11/m3_a11_k7.mp4 6.6 jobs/a11_k7.json`; `python3 tools/assets.py fetch assets.json <trabajo>/hf`;
 `python3 build.py` y luego `python3 pipeline/tools/loud14.py <mp4> <salida>` (audio de entrega a -14 LUFS).
+
+## v2 (2-dic) · sin motion graphics (regla 53)
+- Camilo: prohibidos los motion graphics. Solo cambian los hooks A y B: el cierre K7 "1 PIEDRA = 1 AÑO" ya no es la escena 3D;
+  es un baño con una pila de frascos vacíos genéricos sin marca (imagen gpt_image_2_6 + Kling 3.0 Turbo, cámara quieta, luz
+  que se mueve; `k13_k7bg`, en ida y vuelta) y la GEODA real compuesta a la izquierda (`tools/endcard_anim.py k7bg_pp.mp4
+  k7_real.mp4 8 600 1565 300 tubo`), con acercamiento lento hacia la GEODA.
+  Los hooks C y D (cierre de Navidad) no tenían motion graphics: siguen en v1.
+- `m3d_a11.js` y `jobs.txt` quedan solo como historia de la v1.
+- Costo v2: 1 imagen (1 crédito) + 1 clip Kling de 5 s (7,5 créditos) por la cuenta MCP.

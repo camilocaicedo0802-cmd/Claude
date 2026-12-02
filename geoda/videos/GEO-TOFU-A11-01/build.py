@@ -5,8 +5,9 @@ Voz en off: Patricia, mamá (M), Gemini TTS gemini-3.8-flash-tts, voz Sulafat, u
 Patricia y Samuel nunca hablan a cámara: labios cerrados en todos los tramos usados (regla 45).
 El brief repite el hook A en el primer plano (HA = B1): en HA no va B1 (regla 38).
 Hook B: el brief dice 'mi hija' y el cuerpo 'mi hijo'; se grabó 'mi hijo' para que sea un solo personaje (HBx_t.wav = 'mi hija', por si se pide).
+v2 (Camilo, 2-dic): SIN MOTION GRAPHICS (regla 53): el cierre K7 ya no es 3D; es la GEODA real junto a la pila de frascos vacíos.
 Planos: Kling (mamá: camiseta del colegio, cocina, frasco genérico, baño con el hijo, café; hijo: maleta y puerta), producto real
-(GEODA a contraluz del A1-09, grifo y tapa del kit) y cierres: 3D '1 piedra = 1 año' (m3d a401 k7) / GEODA real con moño (Navidad)."""
+(GEODA a contraluz del A1-09, grifo y tapa del kit) y cierres: GEODA real junto a los frascos vacíos / GEODA real con moño (Navidad)."""
 import os, sys, copy
 G = os.environ.get('GEODA_WORK') or open(os.path.expanduser('~/.geoda_work')).read().strip()
 sys.path.insert(0, G)
@@ -14,7 +15,7 @@ import builder as B
 AQUI = os.path.dirname(os.path.abspath(__file__))
 OUT = f'{G}/geo_tofu_a11_01'; TMP = f'{OUT}/tmp'; os.makedirs(TMP, exist_ok=True)
 HF, AU, KIT, VO = f'{G}/hf', f'{G}/audio', f'{G}/kit', f'{AQUI}/vo'
-K7 = f'{G}/m3d/out11/m3_a11_k7.mp4'            # m3d_a11.js (jobs.txt): cierre 3D con la etiqueta siempre de frente
+K7 = f'{TMP}/k7_real.mp4'                      # v2 (regla 53, sin motion graphics): baño con frascos vacíos (Kling) + GEODA real (endcard_anim.py)
 XMAS = f'{TMP}/xmas_ec_bow.mp4'                # fondo k_p_xmas (A2-02) en ida y vuelta + endcard_anim.py + moño (ver NOTAS.md)
 B4A = f'{TMP}/b4a_slow.mp4'                    # k11_b4 0-0,72 s a 0,6x con interpolación (después aparece una tapa inventada); ver NOTAS.md
 
@@ -23,7 +24,7 @@ def vd(k, extra=0.0):
 
 T = lambda *ts: [(x, f'{AU}/sfx_tap.wav', 0.3) for x in ts]
 base = dict(
-    id='GEO_TOFU_A11_01', fmt='UGC', version=1, tmp=TMP, out_dir=OUT, vo_dir=VO,
+    id='GEO_TOFU_A11_01', fmt='UGC', version=2, tmp=TMP, out_dir=OUT, vo_dir=VO,
     min_face=50, ai_label=False, hook_text_until=3.0, music=f'{AU}/music_821.mp3', music_vol=0.09,
     hooks={
         'HA': dict(vo='HA', dur=vd('HA'), subs=False, hook_maxw=840, text=('Mi hijo empezó a sudar', 'y no sabía qué ponerle'),
@@ -86,7 +87,7 @@ def build_shots(cfg, hk):
     if cfg['fmt'].endswith('K2'):
         sh['B8'] = [B.shot(T_, f's11_b8nav_{dd:.2f}', XMAS, dd, z0=1.0, z1=1.12, fx=0.5, fy=0.62) + ([(320, 940, 880, 1620)],)]
     else:
-        sh['B8'] = [B.shot(T_, f's11_b8k7_{dd:.2f}', K7, dd, z0=1.0, z1=1.02) + ([(0, 700, 600, 1700), (600, 900, 1080, 1500)],)]
+        sh['B8'] = [B.shot(T_, f's11_b8k7r_{dd:.2f}', K7, dd, z0=1.0, z1=1.15, fx=0.3, fy=0.75) + ([(120, 900, 1080, 1560)],)]
     return sh
 
 if __name__ == '__main__':
