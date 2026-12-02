@@ -2,7 +2,7 @@
 """GEO-MOFU-A3-11 · Rueda de prensa con un doctor (pedido especial de Camilo, 2-dic) · ~44-47 s · CTA principal K5 Paga contraentrega
 + alterno K2 Navidad.
 El doctor es un personaje hecho con IA (cara: kit/personajes/doctor/doctor_ref.png, imagen IA que entregó Camilo). Por eso el video
-lleva el rótulo 'Recreación con IA' en pantalla y solo dice datos con sustento (sin 'tóxico', sin 'sin químicos', sin '100 % natural',
+no lleva rótulo en pantalla (v2, decisión de Camilo): al publicar se activa la etiqueta de IA de Meta/TikTok. Solo dice datos con sustento (sin 'tóxico', sin 'sin químicos', sin '100 % natural',
 sin parabenos: la lista de ingredientes de GEODA no está confirmada). El doctor habla de la categoría (piedra de alumbre); el nombre de
 la marca y la oferta los dice una voz de marca, no el doctor.
 Voces Gemini TTS (regla 51), una toma por personaje: doctor Rasalgethi (3.1-flash-tts-preview; la cuota del 3.8 estaba agotada),
@@ -19,7 +19,7 @@ AQUI = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, f'{AQUI}/.
 import mg501 as M
 OUT = f'{G}/a311'; TMP = f'{OUT}/tmp'; os.makedirs(TMP, exist_ok=True)
 HF, AU, KIT, VO = f'{G}/hf', f'{G}/audio', f'{G}/kit', f'{AQUI}/vo'
-BACT = f'{G}/a303/tmp/m33_bacterias.mp4'      # videos/GEO-TOFU-A3-03/mg303.py bacterias 4.0 (sudor sin olor -> bacterias -> nube)
+BACT = f'{G}/hf/k311_bact_0.mp4'              # v2 (Camilo): b-roll real de bacterias en la piel al microscopio (Kling), en vez de la animación
 S1 = json.load(open(f'{AQUI}/wan_audio/a_doc_ss.json'))    # dónde empieza cada frase en el clip WAN 1 (w311_doc)
 S2 = json.load(open(f'{AQUI}/wan_audio/a_doc2_ss.json'))   # ... y en el clip WAN 2 (w311_doc2, segundo ángulo)
 LEAD = 0.05                                                # la voz de cada fila del cuerpo arranca 0,05 s después del corte
@@ -29,8 +29,9 @@ def vd(k, extra=0.0):
 
 SH = [(0.0, f'{AU}/sfx_shutter.wav', 0.35), (0.55, f'{AU}/sfx_shutter.wav', 0.28), (1.4, f'{AU}/sfx_shutter.wav', 0.3)]   # cámaras de los fotógrafos
 base = dict(
-    id='GEO_MOFU_A3_11', fmt='PRENSA', version=1, tmp=TMP, out_dir=OUT, vo_dir=VO,
-    min_face=50, ai_label=True, hook_text_until=3.0, music=f'{AU}/music_805.mp3', music_vol=0.06, cut_sfx_vol=0.14,
+    id='GEO_MOFU_A3_11', fmt='PRENSA', version=2, tmp=TMP, out_dir=OUT, vo_dir=VO,
+    min_face=50, ai_label=False,   # v2: sin rótulo en pantalla (Camilo); al publicar se activa la etiqueta de IA de Meta/TikTok
+    hook_text_until=3.0, music=f'{AU}/music_805.mp3', music_vol=0.06, cut_sfx_vol=0.14,
     hooks={
         'HA': dict(vo='HA', dur=vd('HA'), subs=False, text=('¿Qué te echas en la axila', 'todos los días?'), hook_slots=[800],   # al pecho: la cabeza está arriba
                    line='Doctor, ¿qué es lo que realmente nos echamos en la axila todos los días?', sfx=SH),
@@ -43,7 +44,7 @@ base = dict(
     },
     body=[
         dict(key='D1', vo='D1', dur=vd('D1'), line='Mire, el sudor casi no huele.'),
-        dict(key='D2', vo='D2', dur=vd('D2'), line='El olor lo producen las bacterias que viven en la piel.', icon='🦠', icon_x=820, sub_y=440),   # la gota y las bacterias quedan libres
+        dict(key='D2', vo='D2', dur=vd('D2'), line='El olor lo producen las bacterias que viven en la piel.', sub_y=440),   # la colonia de bacterias (abajo) queda libre
         dict(key='D3', vo='D3', dur=vd('D3'), line='Muchos desodorantes lo que hacen es taparlo con perfume.'),
         dict(key='D4', vo='D4', dur=vd('D4'), line='Y ese perfume es una de las causas más comunes de alergia por cosméticos.', sub_y=1190),
         dict(key='D5', vo='D5', dur=vd('D5'), line='Además, muchos dejan rayas blancas y manchas amarillas en la ropa.', sub_y=640,
@@ -90,7 +91,7 @@ def build_shots(cfg, hk):
         'HD': [S('hd2', M.vaiven(k('k311_hd'), 0.0, 1.85, f'{T}/hd_vaiven.mp4'), d['HD'], z0=1.0, z1=1.04) + ([B.protect((382, 689, 746, 1051))],)],
         # doctor hablando (labios = su propia voz): cada plano arranca donde empieza su frase en el clip WAN
         'D1': [S('d1', W1, d['D1'], ss=S1['D1'] - LEAD, z0=1.0, z1=1.03)],
-        'D2': [S('d2', BACT, d['D2'], ss=0.2, z0=1.0, z1=1.08)],
+        'D2': [S('d2b', BACT, d['D2'], ss=0.3, z0=1.0, z1=1.1, fx=0.5, fy=0.6)],
         'D3': [S('d3', k('k_d3_spray'), d['D3'], ss=1.3, z0=1.04, z1=1.14, fy=0.45)],
         'D4': [S('d4a', W1, a4, ss=S1['D4'] - LEAD, z0=1.02, z1=1.05),
                S('d4b', W1, d['D4'] - a4, ss=S1['D4'] - LEAD + a4, z0=1.32, z1=1.36, fx=0.5, fy=0.0, sharpen=True)],   # la etiqueta queda fuera del cuadro (no cortada)   # segunda cámara (más cerrado)

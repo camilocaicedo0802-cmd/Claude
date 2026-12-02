@@ -175,5 +175,29 @@
    "duration": 12,
    "resolution": "720p"
   }
+ },
+ "a3_bact": {
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a2383f-83e4-7e1f-96a0-0fb010dc257d/ecd7f5e0-3485-4e05-ae4a-d9d857f4716e.png"
+  ],
+  "body": {
+   "resolution": "1k",
+   "aspect_ratio": "9:16",
+   "quality": "medium",
+   "enhance_prompt": false,
+   "prompt": "Vertical 9:16 realistic scientific microscope footage still: extreme magnification of the surface of human skin, with its natural texture, fine furrows and a few flakes, covered by colonies of tiny rod-shaped and round bacteria, softly colorized in green and violet like real laboratory microscopy. Shallow depth of field, soft light, subtle dark vignette at the edges, the densest bacteria colony in the lower-middle of the frame and the upper 30% of the frame softer and out of focus. Photorealistic, scientific documentary look. No text, no labels, no scale bar, no watermark, no cartoon."
+  }
+ },
+ "k311_bact": {
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a23840-b38b-7cf9-95b4-24c667d0164f/d16db846-2a8f-4adc-abd1-1525f099ff4d.mp4"
+  ],
+  "body": {
+   "prompt": "Realistic scientific microscope footage: the rod-shaped and round bacteria on the skin surface wriggle, jostle and slowly multiply, a few drift across the frame; the microscope stage drifts very slowly and the focus breathes slightly. Photorealistic laboratory microscopy video, no text, no labels.",
+   "image_url": "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a2383f-83e4-7e1f-96a0-0fb010dc257d/ecd7f5e0-3485-4e05-ae4a-d9d857f4716e.png",
+   "duration": 4,
+   "sound": "off",
+   "cfg_scale": 0.6
+  }
  }
 }
