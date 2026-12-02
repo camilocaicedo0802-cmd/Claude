@@ -10,7 +10,10 @@ prompt = profile + "\nEntre cada frase hay una pausa larga de un segundo (no dig
 body = {"contents": [{"parts": [{"text": prompt}]}], "generationConfig": {"responseModalities": ["AUDIO"],
         "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": voice}}}}}
 q = out + '.req.json'; json.dump(body, open(q, 'w'))
-for M in ['gemini-3.8-flash-lite-tts', 'gemini-3.1-flash-tts-preview', 'gemini-3.8-flash-tts', 'gemini-2.5-flash-preview-tts']:
+import os
+# TTS_MODEL=<modelo> fuerza un solo modelo (regla 47: gemini-3.8-flash-tts; no mezclar modelos en un video)
+MODELS = [os.environ['TTS_MODEL']] if os.environ.get('TTS_MODEL') else ['gemini-3.8-flash-lite-tts', 'gemini-3.1-flash-tts-preview', 'gemini-3.8-flash-tts', 'gemini-2.5-flash-preview-tts']
+for M in MODELS:
     r = subprocess.run(['curl', '-sS', '--max-time', '240', f'https://generativelanguage.googleapis.com/v1beta/models/{M}:generateContent',
                         '-H', 'Content-Type: application/json', '-d', f'@{q}'], capture_output=True, text=True, stdin=subprocess.DEVNULL)
     try:

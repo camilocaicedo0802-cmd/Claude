@@ -1,0 +1,310 @@
+{
+ "p11_mom": {
+  "endpoint": "marketing-studio/image",
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a23709-cecd-755b-b1d5-533bf47862c5/b20484d7-c89b-46f9-9c48-bb3154ac24c2.png"
+  ],
+  "body": {
+   "resolution": "1k",
+   "aspect_ratio": "9:16",
+   "quality": "medium",
+   "enhance_prompt": false,
+   "prompt": "Realistic smartphone UGC photo, vertical 9:16, soft window light. PATRICIA: a 42-year-old Colombian mother, light-tan skin, dark-brown hair tied in a low ponytail with a few loose strands, warm brown eyes, natural minimal makeup, small pearl stud earrings, wearing a sage-green knit cardigan over a plain white t-shirt. She stands in her bright Bogota apartment kitchen with light wooden cabinets and a window, friendly relaxed smile with lips closed, looking at the camera, upper body. Natural skin texture with fine lines, not a model. No text, no logos."
+  }
+ },
+ "p11_son": {
+  "endpoint": "marketing-studio/image",
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a23709-cff4-72cc-99ff-4fdbefb6677e/bc24d0d9-bf49-45d4-9c8c-39330581d0b2.png"
+  ],
+  "body": {
+   "resolution": "1k",
+   "aspect_ratio": "9:16",
+   "quality": "medium",
+   "enhance_prompt": false,
+   "prompt": "Realistic smartphone photo, vertical 9:16, soft window light. SAMUEL: a Colombian schoolboy, a young teenager, short dark-brown hair, light-tan skin, slim, wearing a Colombian school uniform: white polo shirt with a navy-blue collar under a navy-blue zip-up school sweater, grey trousers, a dark-blue school backpack on one shoulder. He stands in the hallway of a Bogota apartment, calm friendly expression with lips closed, fully dressed, upper body. No text, no logos, no school crest."
+  }
+ },
+ "s11_ha": {
+  "endpoint": "marketing-studio/image",
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a2370b-7caf-7aab-98ca-399077b0a655/e6c2a449-9055-495a-958a-71f9375d0717.png"
+  ],
+  "body": {
+   "resolution": "1k",
+   "aspect_ratio": "9:16",
+   "quality": "medium",
+   "enhance_prompt": false,
+   "prompt": "Realistic smartphone UGC video still, vertical 9:16, handheld phone, soft natural window light, realistic Colombian apartment. Subject: the SAME woman as the first reference image (PATRICIA: 42-year-old Colombian mother, dark-brown hair in a low ponytail, small pearl stud earrings, sage-green knit cardigan over a plain white t-shirt). Her mouth is CLOSED, lips pressed together. FRAMING: the top 40% of the frame is plain empty wall or ceiling (space for text); her head is in the middle of the frame; camera fixed at chest height. In her son's slightly messy bedroom (unmade bed, a school backpack on a chair) she crouches and lifts a crumpled white school polo shirt with a navy collar from the floor, holding it up between two fingers at arm's length, eyebrows raised in surprise, eyes wide, looking at the shirt. Natural skin texture, not a model. No text, no logos, no watermarks.",
+   "image_urls": [
+    "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a23709-cecd-755b-b1d5-533bf47862c5/b20484d7-c89b-46f9-9c48-bb3154ac24c2.png"
+   ]
+  }
+ },
+ "s11_hb": {
+  "endpoint": "marketing-studio/image",
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a2370b-7dd8-7f8b-b476-ea4a8df79f2d/cc4a1f11-7dde-4c4d-831c-bca0916bbcc5.png"
+  ],
+  "body": {
+   "resolution": "1k",
+   "aspect_ratio": "9:16",
+   "quality": "medium",
+   "enhance_prompt": false,
+   "prompt": "Realistic smartphone UGC video still, vertical 9:16, handheld phone, soft natural window light, realistic Colombian apartment. Over-the-shoulder shot in the apartment living room. In the foreground on the left edge, seen ONLY FROM BEHIND (back of his head and one shoulder, slightly out of focus, his face is not visible): the SAME boy as the second reference image (SAMUEL: Colombian schoolboy, short dark-brown hair, white polo shirt with navy-blue collar under a navy-blue zip-up school sweater, grey trousers), fully dressed. Facing the camera, the SAME woman as the first reference image (PATRICIA: 42-year-old Colombian mother, dark-brown hair in a low ponytail, small pearl stud earrings, sage-green knit cardigan over a plain white t-shirt) holds out to him, in her right hand at chest height, a deodorant stick with its clear cap on and a small red satin ribbon bow tied on top of the cap. The deodorant is EXACTLY the product of the last two reference images: a white plastic stick tube with a rounded translucent white alum crystal dome on top and the same front label ('Desodorante', big 'GEODA' logo in dark navy with a teal gem as the O, navy pill '100% NATURAL', teal 'EFECTIVO Y SEGURO', '24h'), same shape and proportions, label sharp and facing the camera. She has a warm proud closed-lip smile. Her mouth is CLOSED, lips pressed together. FRAMING: the top 40% of the frame is plain empty wall or ceiling (space for text); her head is in the middle of the frame; camera fixed at chest height. Natural skin texture, not a model. No text, no logos, no watermarks.",
+   "image_urls": [
+    "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a23709-cecd-755b-b1d5-533bf47862c5/b20484d7-c89b-46f9-9c48-bb3154ac24c2.png",
+    "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a23709-cff4-72cc-99ff-4fdbefb6677e/bc24d0d9-bf49-45d4-9c8c-39330581d0b2.png",
+    "https://d3snorpfx4xhv8.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/00cb1085-fa0c-4a03-a446-05649f4e916e.jpeg",
+    "https://d3snorpfx4xhv8.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/6f52cc8c-3f5d-49ad-a82f-8974d41b2c71.jpeg"
+   ]
+  }
+ },
+ "s11_b1": {
+  "endpoint": "marketing-studio/image",
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a2370b-7ee2-7723-9b4f-460f5a82c4cd/3648ca25-f9a0-49b0-8df4-744f0941eaf1.png"
+  ],
+  "body": {
+   "resolution": "1k",
+   "aspect_ratio": "9:16",
+   "quality": "medium",
+   "enhance_prompt": false,
+   "prompt": "Realistic smartphone UGC video still, vertical 9:16, handheld phone, soft natural window light, realistic Colombian apartment. Subject: the SAME woman as the first reference image (PATRICIA: 42-year-old Colombian mother, dark-brown hair in a low ponytail, small pearl stud earrings, sage-green knit cardigan over a plain white t-shirt). Her mouth is CLOSED, lips pressed together. FRAMING: the top 40% of the frame is plain empty wall or ceiling (space for text); her head is in the middle of the frame; camera fixed at chest height. In her bright kitchen with light wooden cabinets she faces the camera, holding the crumpled white school polo shirt in one hand and the other hand open, palm up, in a doubtful shrug; worried, thoughtful expression with eyebrows drawn together. Natural skin texture, not a model. No text, no logos, no watermarks.",
+   "image_urls": [
+    "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a23709-cecd-755b-b1d5-533bf47862c5/b20484d7-c89b-46f9-9c48-bb3154ac24c2.png"
+   ]
+  }
+ },
+ "s11_b2": {
+  "endpoint": "marketing-studio/image",
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a2370b-8038-7ca2-b9a7-1ea5289137b1/d53cfa0d-ae4e-4fde-9de5-59265bd42ed4.png"
+  ],
+  "body": {
+   "resolution": "1k",
+   "aspect_ratio": "9:16",
+   "quality": "medium",
+   "enhance_prompt": false,
+   "prompt": "Realistic smartphone UGC video still, vertical 9:16, handheld phone, soft natural window light, realistic Colombian apartment. Subject: the SAME woman as the first reference image (PATRICIA: 42-year-old Colombian mother, dark-brown hair in a low ponytail, small pearl stud earrings, sage-green knit cardigan over a plain white t-shirt). Her mouth is CLOSED, lips pressed together. FRAMING: the top 40% of the frame is plain empty wall or ceiling (space for text); her head is in the middle of the frame; camera fixed at chest height. In her bathroom next to the sink she holds a plain glossy black aerosol deodorant spray can with NO label, no brand and no text, at arm's length away from her face, turning her head slightly away and wrinkling her nose in dislike; she is about to put it down on the counter. Natural skin texture, not a model. No text, no logos, no watermarks.",
+   "image_urls": [
+    "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a23709-cecd-755b-b1d5-533bf47862c5/b20484d7-c89b-46f9-9c48-bb3154ac24c2.png"
+   ]
+  }
+ },
+ "s11_b4": {
+  "endpoint": "marketing-studio/image",
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a2370b-8143-7924-9046-777b84c11c89/bbfa3fd5-dccc-41fe-8bee-ec66b6f0c8b2.png"
+  ],
+  "body": {
+   "resolution": "1k",
+   "aspect_ratio": "9:16",
+   "quality": "medium",
+   "enhance_prompt": false,
+   "prompt": "Realistic smartphone UGC video still, vertical 9:16, handheld phone, soft natural window light, realistic Colombian apartment. Medium shot in a bright white-tiled apartment bathroom. the SAME woman as the first reference image (PATRICIA: 42-year-old Colombian mother, dark-brown hair in a low ponytail, small pearl stud earrings, sage-green knit cardigan over a plain white t-shirt) stands at the sink on the right and holds upright in her hand, at chest height, a deodorant stick with the cap removed, pointing with the index finger of her other hand at the crystal dome on top. The deodorant is EXACTLY the product of the last two reference images: a white plastic stick tube with a rounded translucent white alum crystal dome on top and the same front label ('Desodorante', big 'GEODA' logo in dark navy with a teal gem as the O, navy pill '100% NATURAL', teal 'EFECTIVO Y SEGURO', '24h'), same shape and proportions, label sharp and facing the camera. Next to her on the left, the SAME boy as the second reference image (SAMUEL: Colombian schoolboy, short dark-brown hair, white polo shirt with navy-blue collar under a navy-blue zip-up school sweater, grey trousers), fully dressed, watches the stick attentively with a curious expression, his mouth closed. Both are fully dressed, upper bodies visible. The faucet behind is closed, everything is dry. Her mouth is CLOSED, lips pressed together. FRAMING: the top 35% of the frame is plain white tiled wall (space for text); both heads are in the middle of the frame; camera fixed. Natural skin texture, not a model. No text, no logos, no watermarks.",
+   "image_urls": [
+    "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a23709-cecd-755b-b1d5-533bf47862c5/b20484d7-c89b-46f9-9c48-bb3154ac24c2.png",
+    "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a23709-cff4-72cc-99ff-4fdbefb6677e/bc24d0d9-bf49-45d4-9c8c-39330581d0b2.png",
+    "https://d3snorpfx4xhv8.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/00cb1085-fa0c-4a03-a446-05649f4e916e.jpeg",
+    "https://d3snorpfx4xhv8.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/6f52cc8c-3f5d-49ad-a82f-8974d41b2c71.jpeg"
+   ]
+  }
+ },
+ "s11_b5": {
+  "endpoint": "marketing-studio/image",
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a2370b-8260-7317-9971-5d725cfd988d/1b567378-df7f-4843-9edd-d24e3ac63205.png"
+  ],
+  "body": {
+   "resolution": "1k",
+   "aspect_ratio": "9:16",
+   "quality": "medium",
+   "enhance_prompt": false,
+   "prompt": "Realistic smartphone UGC video still, vertical 9:16, handheld phone, soft morning window light, realistic Colombian apartment. Subject: the SAME boy as the first reference image (SAMUEL: Colombian schoolboy, short dark-brown hair, white polo shirt with navy-blue collar under a navy-blue zip-up school sweater, grey trousers), fully dressed. Seen from the side in three-quarter back view at the apartment entrance hall near the front door, he lifts his dark-blue school backpack from a chair by one strap, about to put it on his shoulder; his mouth is closed. FRAMING: the top 40% of the frame is plain empty wall (space for text); his head is in the middle of the frame; camera fixed at chest height. No text, no logos, no school crest, no watermarks.",
+   "image_urls": [
+    "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a23709-cff4-72cc-99ff-4fdbefb6677e/bc24d0d9-bf49-45d4-9c8c-39330581d0b2.png"
+   ]
+  }
+ },
+ "s11_b6": {
+  "endpoint": "marketing-studio/image",
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a2370b-8368-7f58-908b-3ce4d2ca8e58/de51203f-6391-47cb-a9cc-4eb1ebb7d73d.png"
+  ],
+  "body": {
+   "resolution": "1k",
+   "aspect_ratio": "9:16",
+   "quality": "medium",
+   "enhance_prompt": false,
+   "prompt": "Realistic smartphone UGC video still, vertical 9:16, handheld phone, soft natural window light, realistic Colombian apartment. Subject: the SAME woman as the first reference image (PATRICIA: 42-year-old Colombian mother, dark-brown hair in a low ponytail, small pearl stud earrings, sage-green knit cardigan over a plain white t-shirt). Her mouth is CLOSED, lips pressed together. FRAMING: the top 40% of the frame is plain empty wall or ceiling (space for text); her head is in the middle of the frame; camera fixed at chest height. In her kitchen in the morning she leans relaxed against the counter holding a ceramic coffee mug with both hands near her chin, shoulders relaxed, a calm satisfied closed-lip smile, looking at the camera. Natural skin texture, not a model. No text, no logos, no watermarks.",
+   "image_urls": [
+    "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a23709-cecd-755b-b1d5-533bf47862c5/b20484d7-c89b-46f9-9c48-bb3154ac24c2.png"
+   ]
+  }
+ },
+ "s11_hc": {
+  "endpoint": "marketing-studio/image",
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a2370b-847c-761e-9eaa-d82fb08d1659/ebaae8f9-308b-4034-b4c8-966ee0ccf1c0.png"
+  ],
+  "body": {
+   "resolution": "1k",
+   "aspect_ratio": "9:16",
+   "quality": "medium",
+   "enhance_prompt": false,
+   "prompt": "Realistic smartphone UGC video still, vertical 9:16, handheld phone, soft natural window light, realistic Colombian apartment. Subject: the SAME woman as the first reference image (PATRICIA: 42-year-old Colombian mother, dark-brown hair in a low ponytail, small pearl stud earrings, sage-green knit cardigan over a plain white t-shirt). Her mouth is CLOSED, lips pressed together. FRAMING: the top 40% of the frame is plain empty wall or ceiling (space for text); her head is in the middle of the frame; camera fixed at chest height. In the apartment hallway she has just pushed open the door of her son's bedroom (messy room with clothes on the floor and sneakers visible through the doorway) and she leans back, wrinkling her nose with a funny disgusted face, waving one open hand in front of her nose. Natural skin texture, not a model. No text, no logos, no watermarks.",
+   "image_urls": [
+    "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a23709-cecd-755b-b1d5-533bf47862c5/b20484d7-c89b-46f9-9c48-bb3154ac24c2.png"
+   ]
+  }
+ },
+ "s11_hd": {
+  "endpoint": "marketing-studio/image",
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a2370b-85a4-7fd5-8141-f2b6a675be70/e4428b28-bc8d-4c64-a840-f1dda79f93af.png"
+  ],
+  "body": {
+   "resolution": "1k",
+   "aspect_ratio": "9:16",
+   "quality": "medium",
+   "enhance_prompt": false,
+   "prompt": "Realistic smartphone UGC video still, vertical 9:16, handheld phone, soft natural window light, realistic Colombian apartment. Subject: the SAME woman as the first reference image (PATRICIA: 42-year-old Colombian mother, dark-brown hair in a low ponytail, small pearl stud earrings, sage-green knit cardigan over a plain white t-shirt). Her mouth is CLOSED, lips pressed together. FRAMING: the top 40% of the frame is plain empty wall or ceiling (space for text); her head is in the middle of the frame; camera fixed at chest height. In her cozy living room next to a decorated Christmas tree with warm lights, she sits on the floor and holds up near her chest a small palm-sized gift box wrapped in kraft paper with a red ribbon, looking at the camera with a playful, mischievous closed-lip smile and one eyebrow raised. Natural skin texture, not a model. No text, no logos, no watermarks.",
+   "image_urls": [
+    "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a23709-cecd-755b-b1d5-533bf47862c5/b20484d7-c89b-46f9-9c48-bb3154ac24c2.png"
+   ]
+  }
+ },
+ "k11_ha": {
+  "endpoint": "kling-video/v3.0/std/image-to-video",
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a23712-cb42-7c2a-86cd-24f6721dafa4/dabbbbd0-d344-43d0-a851-d0dda9da22af.mp4"
+  ],
+  "body": {
+   "prompt": "She lifts the crumpled white school shirt higher in front of her, looks at it, then turns her wide surprised eyes to the camera with raised eyebrows and shakes her head a little. IMPORTANT: her lips stay pressed together the whole time, her teeth are never visible, she does not talk and does not laugh. Realistic handheld smartphone UGC video, natural motion, fixed camera.",
+   "image_url": "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a2370b-7caf-7aab-98ca-399077b0a655/e6c2a449-9055-495a-958a-71f9375d0717.png",
+   "duration": 5,
+   "sound": "off",
+   "cfg_scale": 0.7
+  }
+ },
+ "k11_hb": {
+  "endpoint": "kling-video/v3.0/std/image-to-video",
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a23712-cc5c-7dfc-9705-194127059550/93d6cd2a-9908-47ef-af71-6d76d0fde8f0.mp4"
+  ],
+  "body": {
+   "prompt": "She gently extends the deodorant stick with the red bow toward the boy; the boy, seen only from behind and never turning around, raises his hand and takes the stick from her hand; she nods with a warm proud closed-lip smile. The deodorant stick keeps exactly the same shape and the same label the whole time, it does not rotate and the label always faces the camera. IMPORTANT: her lips stay pressed together the whole time, her teeth are never visible, she does not talk and does not laugh. Realistic handheld smartphone UGC video, natural motion, fixed camera.",
+   "image_url": "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a2370b-7dd8-7f8b-b476-ea4a8df79f2d/cc4a1f11-7dde-4c4d-831c-bca0916bbcc5.png",
+   "duration": 5,
+   "sound": "off",
+   "cfg_scale": 0.7
+  }
+ },
+ "k11_hb2": {
+  "endpoint": "kling-video/v3.0/std/image-to-video",
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a23715-284e-7aa2-b4ba-b0ebb442f862/1b0acfff-85b1-4a58-b171-302ec425e94f.mp4"
+  ],
+  "body": {
+   "prompt": "She holds the deodorant stick with the red bow steady at chest height and lifts it a little to show it, looking at the boy with a calm tender expression; then she slowly extends it toward the boy, who is seen only from behind and never turns around; near the end he raises his hand and takes the stick. The deodorant stick keeps exactly the same shape and the same label the whole time, it does not rotate and the label always faces the camera. IMPORTANT: her lips stay sealed shut the whole time, mouth closed, her teeth are never visible, she does not smile with an open mouth, she does not talk and does not laugh. Realistic handheld smartphone UGC video, natural motion, fixed camera.",
+   "image_url": "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a2370b-7dd8-7f8b-b476-ea4a8df79f2d/cc4a1f11-7dde-4c4d-831c-bca0916bbcc5.png",
+   "duration": 5,
+   "sound": "off",
+   "cfg_scale": 0.8
+  }
+ },
+ "k11_b1": {
+  "endpoint": "kling-video/v3.0/std/image-to-video",
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a23712-cd8a-7481-933d-1089dd72892d/ca64a8ab-2e9c-48f9-983d-f62dad7ff9f5.mp4"
+  ],
+  "body": {
+   "prompt": "She looks down at the white school shirt in her hand, then looks at the camera and shrugs with her free hand open, tilting her head, worried and doubtful. IMPORTANT: her lips stay pressed together the whole time, her teeth are never visible, she does not talk and does not laugh. Realistic handheld smartphone UGC video, natural motion, fixed camera.",
+   "image_url": "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a2370b-7ee2-7723-9b4f-460f5a82c4cd/3648ca25-f9a0-49b0-8df4-744f0941eaf1.png",
+   "duration": 5,
+   "sound": "off",
+   "cfg_scale": 0.7
+  }
+ },
+ "k11_b2": {
+  "endpoint": "kling-video/v3.0/std/image-to-video",
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a23712-cea3-71f2-88fc-9409e95e351b/7b32de16-12b2-4854-aef9-dbe9f093b6a3.mp4"
+  ],
+  "body": {
+   "prompt": "She pulls her head back from the black spray can, wrinkles her nose, shakes her head no, puts the can down on the bathroom counter and pushes it away with her fingers. Nothing is sprayed. IMPORTANT: her lips stay pressed together the whole time, her teeth are never visible, she does not talk and does not laugh. Realistic handheld smartphone UGC video, natural motion, fixed camera.",
+   "image_url": "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a2370b-8038-7ca2-b9a7-1ea5289137b1/d53cfa0d-ae4e-4fde-9de5-59265bd42ed4.png",
+   "duration": 5,
+   "sound": "off",
+   "cfg_scale": 0.7
+  }
+ },
+ "k11_b4": {
+  "endpoint": "kling-video/v3.0/std/image-to-video",
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a23712-cfb9-75de-817d-158e22da7a99/4f7c861d-fbe1-4945-819a-466a0b505a68.mp4"
+  ],
+  "body": {
+   "prompt": "She shows the deodorant stick to the boy and taps the crystal dome on top twice with her index finger, explaining with her hands; the boy looks at the stick and nods attentively. Both keep their mouths closed the whole time, nobody talks. The faucet stays closed, no water. The deodorant stick keeps exactly the same shape and the same label the whole time, it does not rotate and the label always faces the camera. Realistic handheld smartphone UGC video, natural motion, fixed camera.",
+   "image_url": "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a2370b-8143-7924-9046-777b84c11c89/bbfa3fd5-dccc-41fe-8bee-ec66b6f0c8b2.png",
+   "duration": 5,
+   "sound": "off",
+   "cfg_scale": 0.7
+  }
+ },
+ "k11_b5": {
+  "endpoint": "kling-video/v3.0/std/image-to-video",
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a23712-d0e6-7f09-ba9c-bad8578637d3/c01b87a9-9f31-4b29-9b07-17f35b242add.mp4"
+  ],
+  "body": {
+   "prompt": "The boy swings the dark-blue school backpack onto his shoulder, turns toward the front door, opens it and walks out, giving a quick wave with his hand without turning back. His mouth stays closed the whole time, he does not talk. Realistic handheld smartphone UGC video, natural motion, fixed camera.",
+   "image_url": "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a2370b-8260-7317-9971-5d725cfd988d/1b567378-df7f-4843-9edd-d24e3ac63205.png",
+   "duration": 5,
+   "sound": "off",
+   "cfg_scale": 0.7
+  }
+ },
+ "k11_b6": {
+  "endpoint": "kling-video/v3.0/std/image-to-video",
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a23712-d1ea-7ed7-92e9-d992c55a8e53/f1ce6714-e7ee-4241-ad88-bbcac6459e17.mp4"
+  ],
+  "body": {
+   "prompt": "She takes a slow sip from the coffee mug, lowers it a little, breathes out relaxed through her nose and gives a calm satisfied closed-lip smile to the camera, her shoulders dropping. IMPORTANT: her lips stay pressed together the whole time, her teeth are never visible, she does not talk and does not laugh. Realistic handheld smartphone UGC video, natural motion, fixed camera.",
+   "image_url": "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a2370b-8368-7f58-908b-3ce4d2ca8e58/de51203f-6391-47cb-a9cc-4eb1ebb7d73d.png",
+   "duration": 5,
+   "sound": "off",
+   "cfg_scale": 0.7
+  }
+ },
+ "k11_hc": {
+  "endpoint": "kling-video/v3.0/std/image-to-video",
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a23712-d2f7-71d4-8354-a2b1a0302938/694defc3-262a-4a3e-bdd3-d01046abc84a.mp4"
+  ],
+  "body": {
+   "prompt": "She waves her open hand quickly in front of her nose, leans back away from the bedroom doorway, squeezes her eyes and shakes her head with a funny disgusted face, then reaches for the door handle and pulls the bedroom door closed. IMPORTANT: her lips stay pressed together the whole time, her teeth are never visible, she does not talk and does not laugh. Realistic handheld smartphone UGC video, natural motion, fixed camera.",
+   "image_url": "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a2370b-847c-761e-9eaa-d82fb08d1659/ebaae8f9-308b-4034-b4c8-966ee0ccf1c0.png",
+   "duration": 5,
+   "sound": "off",
+   "cfg_scale": 0.7
+  }
+ },
+ "k11_hd": {
+  "endpoint": "kling-video/v3.0/std/image-to-video",
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a23712-d423-7770-9a8b-a4bbe8b37e83/92b2c2e3-631f-4854-b0bf-c62840481a77.mp4"
+  ],
+  "body": {
+   "prompt": "She gives the small gift box a little shake next to her ear, raises one eyebrow with a playful mischievous closed-lip smile at the camera, then holds the box forward toward the camera; the Christmas tree lights twinkle. IMPORTANT: her lips stay pressed together the whole time, her teeth are never visible, she does not talk and does not laugh. Realistic handheld smartphone UGC video, natural motion, fixed camera.",
+   "image_url": "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a2370b-85a4-7fd5-8141-f2b6a675be70/e4428b28-bc8d-4c64-a840-f1dda79f93af.png",
+   "duration": 5,
+   "sound": "off",
+   "cfg_scale": 0.7
+  }
+ },
+ "nota": "k11_hb (1.ª versión) descartado: sonrisa con dientes; se usa k11_hb2 (labios cerrados). k11_b4: solo 0-0,72 s (después aparece una tapa inventada). Reutilizados: k_a9_b2 (A1-09, GEODA a contraluz), k_p_xmas (A2-02, fondo del cierre de Navidad), kit/broll k_grifo_m_0 y k_tapa_0. Cierre K7: m3d_a11.js (3D local).",
+ "costo_usd": 4.13
+}

@@ -1,0 +1,4 @@
+vo.wav (gemini-3.8-flash-tts, Sulafat, una toma de 59,6 s): HA 0.00-3.56 (B1 = HA), HB 4.48-6.62 ('mi hijo'), HBx 7.72-9.66 ('mi hija', sin usar),
+HC 10.41-14.31, HD 15.21-18.61 (sin 'Sí, una piedra' 19.27-20.26: el producto debe salir antes del segundo 10), B2 20.84-23.11,
+B3 24.21-28.84, B4a 29.58-30.41, B4b 31.25-33.23, B5 33.88-36.03, B6 36.77-38.29, B7 39.25-41.44, K7 42.01-49.04,
+K2 52.29-59.36 (50.51-51.13 es la marca '[pausa larga]' leída por el modelo: fuera).

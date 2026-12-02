@@ -149,6 +149,6 @@ En los próximos ángulos: si hay pocos BOFU, agregar BOFU extra igual (guiones 
 | 1 | GEO-TOFU-A10-01 | Street interview | 27 s | Paga contraentrega | Street: WAN 3.0 con audio nativo y ruido de calle (ref. `pipeline/build_a104.py`; se puede reutilizar `kit/personajes/calle/`). |
 | 2 | GEO-TOFU-A10-02 | POV | 21 s | Llévala hoy | POV: voz interior. |
 | 3 | GEO-MOFU-A10-03 | UGC con avatar IA | 33 s | Envío a toda Colombia | UGC: voz en off storytime, la avatar no mueve los labios (ref. `pipeline/build_a101_v2.py`). |
-| 4 | GEO-TOFU-A11-01 | UGC con avatar IA (mamá) | 27 s | 1 piedra te dura 1 año (ahorro) | UGC: voz en off storytime, la avatar no mueve los labios (ref. `pipeline/build_a101_v2.py`). |
+| ✓ | GEO-TOFU-A11-01 (hecho; K7 1 año + alterno Navidad; mamá Patricia, voz Sulafat) | UGC con avatar IA (mamá) | 26-31 s | 1 piedra te dura 1 año (ahorro) | UGC: voz en off storytime, la avatar no mueve los labios (ref. `pipeline/build_a101_v2.py`). |
 | 5 | GEO-BOFU-A11-02 | UGC con avatar IA (familia) | 21 s | Combo 2x para regalar | UGC: voz en off storytime, la avatar no mueve los labios (ref. `pipeline/build_a101_v2.py`). |
 - **Voces sugeridas:** Sulafat (M) y Sadachbia (H)
