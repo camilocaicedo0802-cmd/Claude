@@ -1,0 +1,310 @@
+{
+ "c5_ref": {
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a23888-c485-7f41-95d7-463dda8256ae/aaae575e-82d1-4e2a-8377-b81c75a0f29d.png"
+  ],
+  "body": {
+   "resolution": "1k",
+   "aspect_ratio": "9:16",
+   "quality": "medium",
+   "enhance_prompt": false,
+   "prompt": "3D animated movie still in Pixar style, warm colors, soft cinematic lighting, vertical 9:16, stylized cartoon proportions. FRAMING: the UPPER 35% of the frame is the simple dark top of the closet with no characters and no faces (space for text); all characters are in the middle and lower part of the frame. Inside a cozy wooden bedroom closet at night, lit by a thin blue moonlight beam: a row of cartoon shirts on hangers trembles in fear. Two cartoon shirt characters hang on wooden hangers: a WHITE button-up dress shirt character and a BLACK button-up dress shirt character; each shirt has big glossy expressive cartoon eyes and tiny eyebrows on its chest just below the collar, NO mouth, and its sleeves move like little arms. The white shirt is in the center, hugging itself with its sleeves, eyes wide with fear; the black shirt is next to it on the right, worried. Other plain shirts in soft focus around them, also with scared eyes. No text, no logos, no brands."
+  }
+ },
+ "c5_ha": {
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a23889-a2ba-79b7-837b-858082bd4da9/83cd02bf-abe1-469e-95d2-ccc70c89e29d.png"
+  ],
+  "body": {
+   "resolution": "1k",
+   "aspect_ratio": "9:16",
+   "quality": "medium",
+   "enhance_prompt": false,
+   "prompt": "3D animated movie still in Pixar style, warm colors, soft cinematic lighting, vertical 9:16, stylized cartoon proportions. FRAMING: the UPPER 35% of the frame is simple soft background with no characters and no faces (space for text); all characters are in the middle and lower part of the frame. Inside the same dark wooden closet at night: the SAME white button-up shirt character as the first reference image (big glossy cartoon eyes and tiny eyebrows on its chest below the collar, NO mouth, sleeves like little arms) hangs alone in the center, trembling with fear, sleeves hugging itself, eyes huge and teary; a bright flash of lightning through the small window lights the closet with a cold white glow. No text, no logos, no brands.",
+   "image_urls": [
+    "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a23888-c485-7f41-95d7-463dda8256ae/aaae575e-82d1-4e2a-8377-b81c75a0f29d.png"
+   ]
+  }
+ },
+ "c5_hb": {
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a23889-a40a-7565-a727-9a79872f7f67/5772b041-f2b6-41b0-9760-381ffc097a16.png"
+  ],
+  "body": {
+   "resolution": "1k",
+   "aspect_ratio": "9:16",
+   "quality": "medium",
+   "enhance_prompt": false,
+   "prompt": "3D animated movie still in Pixar style, warm colors, soft cinematic lighting, vertical 9:16, stylized cartoon proportions. FRAMING: the UPPER 35% of the frame is simple soft background with no characters and no faces (space for text); all characters are in the middle and lower part of the frame. Inside the same wooden closet: the SAME white button-up shirt character as the first reference image (big glossy cartoon eyes and tiny eyebrows on its chest below the collar, NO mouth, sleeves like little arms) hangs on its hanger crying big cartoon tears that are YELLOW, two giant yellow teardrops rolling down, and a dull yellow stain on the fabric under its sleeve; sad droopy eyes, dramatic warm-blue lighting. No text, no logos, no brands.",
+   "image_urls": [
+    "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a23888-c485-7f41-95d7-463dda8256ae/aaae575e-82d1-4e2a-8377-b81c75a0f29d.png"
+   ]
+  }
+ },
+ "c5_hc": {
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a23889-abc1-79de-97f2-1b43cde11344/a33226aa-12d8-407c-ace2-eac1195609b7.png"
+  ],
+  "body": {
+   "resolution": "1k",
+   "aspect_ratio": "9:16",
+   "quality": "medium",
+   "enhance_prompt": false,
+   "prompt": "3D animated movie still in Pixar style, warm colors, soft cinematic lighting, vertical 9:16, stylized cartoon proportions. FRAMING: the UPPER 35% of the frame is simple soft background with no characters and no faces (space for text); all characters are in the middle and lower part of the frame. A bedroom with a tall standing mirror: the SAME black button-up shirt character as the first reference image (big glossy cartoon eyes and tiny eyebrows on its chest below the collar, NO mouth, sleeves like little arms) stands in front of the mirror and sees its reflection with chalky white streaks all over its black fabric; it puts one sleeve on its forehead and leans back about to faint, eyes spinning in shock. No text, no logos, no brands.",
+   "image_urls": [
+    "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a23888-c485-7f41-95d7-463dda8256ae/aaae575e-82d1-4e2a-8377-b81c75a0f29d.png"
+   ]
+  }
+ },
+ "c5_hd": {
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a23889-acfa-7c3c-b2a5-2e3999e7241b/808a36c1-2821-4aa0-9c89-1554bae5e780.png"
+  ],
+  "body": {
+   "resolution": "1k",
+   "aspect_ratio": "9:16",
+   "quality": "medium",
+   "enhance_prompt": false,
+   "prompt": "3D animated movie still in Pixar style, warm colors, soft cinematic lighting, vertical 9:16, stylized cartoon proportions. FRAMING: the UPPER 35% of the frame is simple soft background with no characters and no faces (space for text); all characters are in the middle and lower part of the frame. A laundry room: a front-loading washing machine with a big round glass door in the lower middle of the frame; inside, behind the glass with soapy water, the SAME white button-up shirt character as the first reference image (big glossy cartoon eyes and tiny eyebrows on its chest below the collar, NO mouth, sleeves like little arms) spins with a dizzy, exhausted look and a yellow stain still on the fabric under its sleeve; bubbles around. No text, no logos, no brands.",
+   "image_urls": [
+    "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a23888-c485-7f41-95d7-463dda8256ae/aaae575e-82d1-4e2a-8377-b81c75a0f29d.png"
+   ]
+  }
+ },
+ "c5_b2": {
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a23889-a520-7489-b413-f58418fef44e/a23b40a9-92f8-48ff-9a68-1644ca78eb65.png"
+  ],
+  "body": {
+   "resolution": "1k",
+   "aspect_ratio": "9:16",
+   "quality": "medium",
+   "enhance_prompt": false,
+   "prompt": "3D animated movie still in Pixar style, warm colors, soft cinematic lighting, vertical 9:16, stylized cartoon proportions. FRAMING: the UPPER 35% of the frame is simple soft background with no characters and no faces (space for text); all characters are in the middle and lower part of the frame. Inside the same wooden closet in the morning: the SAME white button-up shirt character as the first reference image (big glossy cartoon eyes and tiny eyebrows on its chest below the collar, NO mouth, sleeves like little arms) hides shyly behind a row of other plain shirts, only its eyes and one sleeve peeking out, worried eyes looking at a beam of morning light coming from the door. No text, no logos, no brands.",
+   "image_urls": [
+    "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a23888-c485-7f41-95d7-463dda8256ae/aaae575e-82d1-4e2a-8377-b81c75a0f29d.png"
+   ]
+  }
+ },
+ "c5_b3": {
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a23889-a63d-7c3e-ad2c-1e3c700251e7/6f1eefd0-6525-415d-b3dc-f49fbc903c39.png"
+  ],
+  "body": {
+   "resolution": "1k",
+   "aspect_ratio": "9:16",
+   "quality": "medium",
+   "enhance_prompt": false,
+   "prompt": "3D animated movie still in Pixar style, warm colors, soft cinematic lighting, vertical 9:16, stylized cartoon proportions. FRAMING: the UPPER 35% of the frame is simple soft background with no characters and no faces (space for text); all characters are in the middle and lower part of the frame. Inside the same wooden closet: the SAME black button-up shirt character as the first reference image (big glossy cartoon eyes and tiny eyebrows on its chest below the collar, NO mouth, sleeves like little arms) lifts one sleeve with a grumpy, fed-up look, showing several chalky WHITE streaks smeared on its black fabric under the sleeve; half-closed annoyed eyes. No text, no logos, no brands.",
+   "image_urls": [
+    "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a23888-c485-7f41-95d7-463dda8256ae/aaae575e-82d1-4e2a-8377-b81c75a0f29d.png"
+   ]
+  }
+ },
+ "c5_b4": {
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a23889-a748-71e4-bde5-7f62e3336f81/1fd5522e-2434-4e18-bf4d-c259650aa800.png"
+  ],
+  "body": {
+   "resolution": "1k",
+   "aspect_ratio": "9:16",
+   "quality": "medium",
+   "enhance_prompt": false,
+   "prompt": "3D animated movie still in Pixar style, warm colors, soft cinematic lighting, vertical 9:16, stylized cartoon proportions. FRAMING: the UPPER 35% of the frame is simple soft background with no characters and no faces (space for text); all characters are in the middle and lower part of the frame. The same wooden closet: the closet doors are swinging open and a warm golden magical light pours in; on the floor in the doorway stands GEO, the same character as the second reference image (small translucent milky-white crystal stone, big glossy eyes, tiny eyebrows, NO mouth, tiny stubby arms), small, glowing softly, looking up at the shirts; the SAME white button-up shirt character as the first reference image (big glossy cartoon eyes and tiny eyebrows on its chest below the collar, NO mouth, sleeves like little arms) and the SAME black button-up shirt character as the first reference image (big glossy cartoon eyes and tiny eyebrows on its chest below the collar, NO mouth, sleeves like little arms) on their hangers above look down at it, surprised. No text, no logos, no brands.",
+   "image_urls": [
+    "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a23888-c485-7f41-95d7-463dda8256ae/aaae575e-82d1-4e2a-8377-b81c75a0f29d.png",
+    "https://d3snorpfx4xhv8.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/a84a4adc-1bcb-40d1-9021-18a0f563ac34.png"
+   ]
+  }
+ },
+ "c5_b5": {
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a23889-a861-71f7-a96f-f5a8ec080eff/f4c53aeb-0a41-4ffb-9968-fbecec767a59.png"
+  ],
+  "body": {
+   "resolution": "1k",
+   "aspect_ratio": "9:16",
+   "quality": "medium",
+   "enhance_prompt": false,
+   "prompt": "3D animated movie still in Pixar style, warm colors, soft cinematic lighting, vertical 9:16, stylized cartoon proportions. FRAMING: the UPPER 35% of the frame is simple soft background with no characters and no faces (space for text); all characters are in the middle and lower part of the frame. The same warm-lit wooden closet: GEO, the same character as the second reference image (small translucent milky-white crystal stone, big glossy eyes, tiny eyebrows, NO mouth, tiny stubby arms) stands on the closet shelf in the middle of the frame, waving one tiny arm hello with a friendly confident look and gentle sparkles around it; the SAME white button-up shirt character as the first reference image (big glossy cartoon eyes and tiny eyebrows on its chest below the collar, NO mouth, sleeves like little arms) and the SAME black button-up shirt character as the first reference image (big glossy cartoon eyes and tiny eyebrows on its chest below the collar, NO mouth, sleeves like little arms) next to it lean in curiously, eyes wide and hopeful. No text, no logos, no brands.",
+   "image_urls": [
+    "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a23888-c485-7f41-95d7-463dda8256ae/aaae575e-82d1-4e2a-8377-b81c75a0f29d.png",
+    "https://d3snorpfx4xhv8.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/a84a4adc-1bcb-40d1-9021-18a0f563ac34.png"
+   ]
+  }
+ },
+ "c5_b6": {
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a23889-a993-7edb-acf8-276b4d1d80ea/b832d815-9db5-4e6e-b081-61121073843f.png"
+  ],
+  "body": {
+   "resolution": "1k",
+   "aspect_ratio": "9:16",
+   "quality": "medium",
+   "enhance_prompt": false,
+   "prompt": "3D animated movie still in Pixar style, warm colors, soft cinematic lighting, vertical 9:16, stylized cartoon proportions. FRAMING: the UPPER 35% of the frame is simple soft background with no characters and no faces (space for text); all characters are in the middle and lower part of the frame. A sunny colorful Colombian street with pastel houses, balconies with flowers and bunting: the SAME white button-up shirt character as the first reference image (big glossy cartoon eyes and tiny eyebrows on its chest below the collar, NO mouth, sleeves like little arms), the SAME black button-up shirt character as the first reference image (big glossy cartoon eyes and tiny eyebrows on its chest below the collar, NO mouth, sleeves like little arms) and other shirt characters float and dance happily in the air without hangers, sleeves raised in joy, eyes closed with happiness. No text, no logos, no brands.",
+   "image_urls": [
+    "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a23888-c485-7f41-95d7-463dda8256ae/aaae575e-82d1-4e2a-8377-b81c75a0f29d.png"
+   ]
+  }
+ },
+ "c5_b7": {
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a23889-aaa4-72ce-b778-b5aea8580aa4/552327b5-8651-4107-b3bb-0267a2de5cb6.png"
+  ],
+  "body": {
+   "resolution": "1k",
+   "aspect_ratio": "9:16",
+   "quality": "medium",
+   "enhance_prompt": false,
+   "prompt": "3D animated movie still in Pixar style, warm colors, soft cinematic lighting, vertical 9:16, stylized cartoon proportions. FRAMING: the UPPER 35% of the frame is simple soft background with no characters and no faces (space for text); all characters are in the middle and lower part of the frame. The same sunny colorful Colombian street: the SAME white button-up shirt character as the first reference image (big glossy cartoon eyes and tiny eyebrows on its chest below the collar, NO mouth, sleeves like little arms) jumps high into the air with both sleeves raised in triumph, eyes shining with joy, confetti and sparkles around it, perfectly clean bright white fabric. No text, no logos, no brands.",
+   "image_urls": [
+    "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a23888-c485-7f41-95d7-463dda8256ae/aaae575e-82d1-4e2a-8377-b81c75a0f29d.png"
+   ]
+  }
+ },
+ "k5_ref": {
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a2388b-0e63-79d1-b0bc-12660046701e/c20bc429-05e2-4969-aa3e-1d7bed6728ab.mp4"
+  ],
+  "body": {
+   "prompt": "All the shirts on their hangers tremble and shake with fear, the white shirt hugs itself tighter and blinks nervously, the hangers rattle softly on the rod; the moonlight beam flickers. Static camera, the dark top of the closet stays empty. The characters have NO mouths and never grow mouths. 3D Pixar-style animation, smooth expressive cartoon motion, warm cinematic lighting.",
+   "image_url": "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a23888-c485-7f41-95d7-463dda8256ae/aaae575e-82d1-4e2a-8377-b81c75a0f29d.png",
+   "duration": 4,
+   "sound": "off",
+   "cfg_scale": 0.6
+  }
+ },
+ "k5_ha": {
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a2388b-0f98-7f73-a575-49b8c5821af7/a5ecfd01-3521-499c-a5da-19969f0c8304.mp4"
+  ],
+  "body": {
+   "prompt": "A big lightning flash lights the closet twice; the white shirt jumps in fright on its hanger and trembles, blinking its teary eyes; the other shirts shake. Static camera, the dark top of the closet stays empty. The characters have NO mouths and never grow mouths. 3D Pixar-style animation, smooth expressive cartoon motion, warm cinematic lighting.",
+   "image_url": "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a23889-a2ba-79b7-837b-858082bd4da9/83cd02bf-abe1-469e-95d2-ccc70c89e29d.png",
+   "duration": 4,
+   "sound": "off",
+   "cfg_scale": 0.6
+  }
+ },
+ "k5_hb": {
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a2388b-10b1-7df0-8b99-03fa5db5cd77/87862d80-f507-4df5-864a-714078b5469f.mp4"
+  ],
+  "body": {
+   "prompt": "The white shirt sobs dramatically, its shoulders shaking, and two more big yellow cartoon teardrops roll down and drip; it wipes its eyes with one sleeve. Slow camera push-in. The characters have NO mouths and never grow mouths. 3D Pixar-style animation, smooth expressive cartoon motion, warm cinematic lighting.",
+   "image_url": "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a23889-a40a-7565-a727-9a79872f7f67/5772b041-f2b6-41b0-9760-381ffc097a16.png",
+   "duration": 4,
+   "sound": "off",
+   "cfg_scale": 0.6
+  }
+ },
+ "k5_hc": {
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a2388b-11cd-70d3-963c-1fc38860d33f/e7120d8b-546a-4183-a5be-094f83d270b4.mp4"
+  ],
+  "body": {
+   "prompt": "The black shirt stares at its streaked reflection in the mirror, its eyes spin in shock, it puts a sleeve on its forehead and slowly faints backwards onto the rug. Static camera. The characters have NO mouths and never grow mouths. 3D Pixar-style animation, smooth expressive cartoon motion, warm cinematic lighting.",
+   "image_url": "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a23889-abc1-79de-97f2-1b43cde11344/a33226aa-12d8-407c-ace2-eac1195609b7.png",
+   "duration": 4,
+   "sound": "off",
+   "cfg_scale": 0.6
+  }
+ },
+ "k5_hd": {
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a2388b-12d4-71a6-9b1c-06f99abeba2f/e5a206ee-6582-4372-bc3f-672262694a4f.mp4"
+  ],
+  "body": {
+   "prompt": "The washing machine drum spins fast with soapy water splashing against the round glass door; the white shirt tumbles round and round inside with dizzy spinning eyes, the yellow stain still visible. Static camera. The characters have NO mouths and never grow mouths. 3D Pixar-style animation, smooth expressive cartoon motion, warm cinematic lighting.",
+   "image_url": "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a23889-acfa-7c3c-b2a5-2e3999e7241b/808a36c1-2821-4aa0-9c89-1554bae5e780.png",
+   "duration": 4,
+   "sound": "off",
+   "cfg_scale": 0.6
+  }
+ },
+ "k5_b2": {
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a2388b-1408-7701-a4d4-1b56161c8001/9a573f9d-37ab-4d4a-a6dc-2e71d7e5f9d2.mp4"
+  ],
+  "body": {
+   "prompt": "The white shirt slowly peeks out from behind the other shirts, looks worriedly toward the beam of morning light, then quickly hides back behind them, trembling. Static camera. The characters have NO mouths and never grow mouths. 3D Pixar-style animation, smooth expressive cartoon motion, warm cinematic lighting.",
+   "image_url": "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a23889-a520-7489-b413-f58418fef44e/a23b40a9-92f8-48ff-9a68-1644ca78eb65.png",
+   "duration": 4,
+   "sound": "off",
+   "cfg_scale": 0.6
+  }
+ },
+ "k5_b3": {
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a2388b-1547-73ee-bb57-b8d3279a4a24/2dae0712-52c7-469b-95f6-b652e03de6ec.mp4"
+  ],
+  "body": {
+   "prompt": "The grumpy black shirt lifts its sleeve higher to show the chalky white streaks, rolls its eyes with annoyance and drops its sleeve with a heavy sigh. Static camera. The characters have NO mouths and never grow mouths. 3D Pixar-style animation, smooth expressive cartoon motion, warm cinematic lighting.",
+   "image_url": "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a23889-a63d-7c3e-ad2c-1e3c700251e7/6f1eefd0-6525-415d-b3dc-f49fbc903c39.png",
+   "duration": 4,
+   "sound": "off",
+   "cfg_scale": 0.6
+  }
+ },
+ "k5_b4": {
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a2388b-1672-783d-8b2b-a8d963cd4e9e/3ea12c09-8cb8-4ad5-a308-34944d3ec54d.mp4"
+  ],
+  "body": {
+   "prompt": "The closet doors swing wide open and the warm golden magical light grows stronger; Geo glows and takes a small step forward into the closet, sparkles floating in the air; the shirts above lean forward in surprise. Slow camera push-in. The characters have NO mouths and never grow mouths. 3D Pixar-style animation, smooth expressive cartoon motion, warm cinematic lighting.",
+   "image_url": "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a23889-a748-71e4-bde5-7f62e3336f81/1fd5522e-2434-4e18-bf4d-c259650aa800.png",
+   "duration": 4,
+   "sound": "off",
+   "cfg_scale": 0.6
+  }
+ },
+ "k5_b5": {
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a2388b-17a0-758d-bc85-40fba969862d/52a6cbb2-82f3-4097-b079-a21ea39b479b.mp4"
+  ],
+  "body": {
+   "prompt": "Geo waves its tiny arm hello and gives a friendly confident nod, sparkles twinkle around it; the white shirt and the black shirt lean in, blink and their eyes light up with hope. Static camera. The characters have NO mouths and never grow mouths. 3D Pixar-style animation, smooth expressive cartoon motion, warm cinematic lighting.",
+   "image_url": "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a23889-a861-71f7-a96f-f5a8ec080eff/f4c53aeb-0a41-4ffb-9968-fbecec767a59.png",
+   "duration": 4,
+   "sound": "off",
+   "cfg_scale": 0.6
+  }
+ },
+ "k5_b5b": {
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a2388d-868d-7543-815a-d8e85b0b2da8/bd8a6a7a-f6ca-46f6-8459-bd95e9130137.mp4"
+  ],
+  "body": {
+   "prompt": "Geo bounces gently on the shelf and waves its tiny arm hello twice, then rests both tiny arms on its sides with a calm confident look; small sparkles twinkle around it. IMPORTANT: Geo's face is ONLY two big glossy eyes and tiny eyebrows, it has NO mouth at all, never a smile line, never lips; its face keeps exactly the same design as the first frame. The white shirt and the black shirt next to it blink and lean in a little with hopeful eyes; they also have NO mouths and no hands. Static camera. 3D Pixar-style animation, smooth expressive cartoon motion, warm cinematic lighting.",
+   "image_url": "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a23889-a861-71f7-a96f-f5a8ec080eff/f4c53aeb-0a41-4ffb-9968-fbecec767a59.png",
+   "duration": 4,
+   "sound": "off",
+   "cfg_scale": 0.8
+  }
+ },
+ "k5_b6": {
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a2388b-18ca-7035-9d02-2d4f2675c9c8/2843a356-e15e-4093-a715-85d997f99ba1.mp4"
+  ],
+  "body": {
+   "prompt": "The shirts dance happily in the air down the sunny colorful street, swinging their sleeves up and down and spinning, the bunting flutters in the breeze. Gentle camera tracking forward. The characters have NO mouths and never grow mouths. 3D Pixar-style animation, smooth expressive cartoon motion, warm cinematic lighting.",
+   "image_url": "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a23889-a993-7edb-acf8-276b4d1d80ea/b832d815-9db5-4e6e-b081-61121073843f.png",
+   "duration": 4,
+   "sound": "off",
+   "cfg_scale": 0.6
+  }
+ },
+ "k5_b7": {
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a2388b-19db-7c3b-bc07-fd324cea22dd/3c772df6-9fef-4fb3-bab9-36590e82cb36.mp4"
+  ],
+  "body": {
+   "prompt": "The white shirt jumps even higher with both sleeves raised in triumph, then spins once in the air with joy as colorful confetti rains down. Static camera. The characters have NO mouths and never grow mouths. 3D Pixar-style animation, smooth expressive cartoon motion, warm cinematic lighting.",
+   "image_url": "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a23889-aaa4-72ce-b778-b5aea8580aa4/552327b5-8651-4107-b3bb-0267a2de5cb6.png",
+   "duration": 3,
+   "sound": "off",
+   "cfg_scale": 0.6
+  }
+ }
+}

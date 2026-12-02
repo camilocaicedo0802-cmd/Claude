@@ -9,7 +9,7 @@ Los personajes pueden cambiar entre videos; dentro de un video cada personaje co
 | Camila, avatar UGC de oficina (M, 29, Bogotá) | Leda | UGC con el celular, sincera, como contándole un secreto a una amiga | A1-01 |
 | Presentador de calle (H) | voz nativa WAN 3.0 (toma larga) | energético, acento bogotano | A1-04 |
 | Podcast: presentador e invitada | voces nativas WAN 3.0 (mismas imágenes de `personajes/podcast/`) | conversación natural | A1-05 |
-| Geo, la piedra (Pixar) · ref. `personajes/pixar/geo_ref.png` (sin boca) | Puck | personaje animado, voz aguda, divertida y tierna | A2-02, A3-04 |
+| Geo, la piedra (Pixar) · ref. `personajes/pixar/geo_ref.png` (sin boca) | Puck | personaje animado, voz aguda, divertida y tierna | A2-02, A3-04, A5-03 |
 | Narrador Pixar (H) | Charon | narrador de cuento animado, cálido | A2-02 |
 | Frasco presumido (Pixar) | Fenrir | voz chillona y exagerada, vendedor de feria | A2-02 |
 | Valentina (Pixar, M 25) · ref. `personajes/pixar/valentina_ref.png` | Leda | voz interior alegre y sincera | A2-02 |
@@ -50,6 +50,9 @@ Los personajes pueden cambiar entre videos; dentro de un video cada personaje co
 | Doctor de la rueda de prensa (H, ~45, Bogotá; personaje IA) · `kit/personajes/doctor/doctor_ref.png` | Rasalgethi (gemini-3.1-flash-tts-preview) | médico tranquilo y cálido que explica con datos, sin alarmar; trata de "usted" (regla 51) | A3-11 |
 | Periodistas de la rueda de prensa (M y H) | Aoede (3.8-flash-tts) y Orus (3.1-flash-tts-preview) | directos y curiosos, la pregunta sube al final | A3-11 |
 | Voz de marca del cierre (M, ~30) | Sulafat (gemini-3.1-flash-tts-preview) | cálida y cercana, con una sonrisa | A3-11 |
+| Camisa blanca (Pixar, sin boca) · `videos/GEO-TOFU-A5-03/assets.json` (c5_ref) | Leda (gemini-3.1-flash-tts-preview) | tímida y miedosa, aguda; grito de alegría en '¡Por fin!' | A5-03 |
+| Camisa negra (Pixar, sin boca) | Algenib (gemini-3.8-flash-tts) | gruñona y resignada, humor seco, suspira | A5-03 |
+| Narradora del cuento de las camisas (M, ~30) | Erinome (gemini-3.8-flash-tts) | suspenso dramático con humor, ternura y alegría (regla 51) | A5-03 |
 
 Cada lote tiene dos voces sugeridas en LOTES.md (una M y una H).
 Agregar aquí cada personaje nuevo (y su voz) al crearlo, para que otros videos lo repitan igual.

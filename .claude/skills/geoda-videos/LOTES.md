@@ -101,7 +101,7 @@ En los próximos ángulos: si hay pocos BOFU, agregar BOFU extra igual (guiones 
 |---|---|---|---|---|---|
 | ✓ | GEO-TOFU-A5-01 (hecho; K3 + alterno Navidad) | Demo de producto | 29-32 s | Llévala hoy | Demo: producto real animado (ref. `pipeline/build_a102_v3.py`). |
 | ✓ | GEO-TOFU-A5-02 (hecho; K6 + alterno Navidad) | POV | 21-24 s | Envío a toda Colombia | POV: voz interior. |
-| 3 | GEO-TOFU-A5-03 | Estilo Pixar (3D) | 27 s | Navidad / regalo | Pixar: Geo (la piedra) diseñado a partir de fotos reales de la piedra (misma forma y color); frascos genéricos sin marca; cerrar con 2 s de producto real. |
+| ✓ | GEO-TOFU-A5-03 (hecho; K2 + alterno K3) | Estilo Pixar (3D) | 28-31 s | Navidad / regalo | Pixar: Geo (la piedra) diseñado a partir de fotos reales de la piedra (misma forma y color); frascos genéricos sin marca; cerrar con 2 s de producto real. |
 | 4 | GEO-MOFU-A5-04 | Comparación piedra vs frasco | 33 s | Se agota rápido | Comparación: frascos genéricos sin marca. |
 | 5 | GEO-MOFU-A5-05 | Testimonio | 33 s | Navidad / regalo | Testimonio generado: sin contar resultados como reales. |
 - **Voces sugeridas:** Laomedeia (M) y Algieba (H)
