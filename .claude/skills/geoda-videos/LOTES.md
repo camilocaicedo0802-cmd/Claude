@@ -108,7 +108,7 @@ En los próximos ángulos: si hay pocos BOFU, agregar BOFU extra igual (guiones 
 | # | Video | Formato | Duración | CTA | Nota |
 |---|---|---|---|---|---|
 | 1 | GEO-BOFU-A5-06 | UGC con avatar IA | 18 s | Black Friday | UGC: voz en off storytime, la avatar no mueve los labios (ref. `pipeline/build_a101_v2.py`). |
-| 2 | GEO-TOFU-A6-01 | UGC con avatar IA | 27 s | Paga contraentrega | UGC: voz en off storytime, la avatar no mueve los labios (ref. `pipeline/build_a101_v2.py`). |
+| ✓ | GEO-TOFU-A6-01 (hecho; K5 + alterno Navidad; Valeria, voz Achernar) | UGC con avatar IA | 35-38 s | Paga contraentrega | UGC: voz en off storytime, la avatar no mueve los labios (ref. `pipeline/build_a101_v2.py`). |
 | 3 | GEO-TOFU-A6-02 | Claymation (stop-motion IA) | 27 s | Black Friday | Claymation: prompt base del brief (plastilina, 12 fps), ref. `pipeline/build_a103_v2.py`. |
 | 4 | GEO-MOFU-A6-03 | Diario de 14 días | 51 s | Combo 2x para regalar | Diario 14 días: la misma persona y la misma voz en los 14 días del video. |
 | 5 | GEO-MOFU-A6-04 | Podcast | 42 s | Paga contraentrega | Podcast: WAN 3.0 con audio nativo, una toma larga por persona y su plano solo cuando habla (ref. `pipeline/build_a105.py`; se puede reutilizar `kit/personajes/podcast/`). |

@@ -1,0 +1,6 @@
+vo.wav (gemini-3.1-flash-tts-preview, Achernar, una toma de 108,9 s; el modelo metió pausas de 1-2 s dentro de las frases y
+cut_lines.py las deja en 0,18 s): HA 0.00-5.37 · HAn 6.20-7.48 ('Nadie te lo cuenta.') · HB 8.50-12.23 · HC 13.36-18.18 ·
+HD 19.32-26.40 · B1a 28.48-30.62 · B1b 31.60-35.21 · B2 37.48-43.72 · B3 45.98-50.09 · B4 52.05-55.87 · B5 58.22-64.94 ·
+B6 67.14-73.78 · B7 76.11-83.32. En esa toma 'Geóda' sonó 'Giuda'/'ayuda' (K5 y K2 de vo.wav NO se usan).
+vo_cta.wav (misma voz y modelo; frases_cta.txt): K5 0.33-5.33 ('Geoda' en tres sílabas); K2 = 'Se llama Geoda' (0.33-1.91) +
+0,16 s + resto de su frase (9.25-15.39), porque en las tomas de K2 la marca sonó 'Giuda'.

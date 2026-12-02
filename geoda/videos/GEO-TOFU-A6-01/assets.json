@@ -1,0 +1,378 @@
+{
+ "p61_val": {
+  "endpoint": "marketing-studio/image",
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a2387e-c09f-7e54-9e7a-fa5fdf5784c5/3481fb0c-04c1-4662-9942-0dbc16071928.png"
+  ],
+  "body": {
+   "resolution": "1k",
+   "aspect_ratio": "9:16",
+   "quality": "medium",
+   "enhance_prompt": false,
+   "prompt": "Realistic smartphone UGC photo, vertical 9:16, soft window light. VALERIA: a 27-year-old Colombian woman from Medellin, light-brown skin, long dark-brown hair in loose waves with a middle part, warm brown eyes, natural makeup, small silver hoop earrings, wearing a plain black sleeveless top. She stands in the living room of her bright apartment in Medellin with plants and a window, friendly relaxed smile with lips closed, looking at the camera, upper body. Natural skin texture, not a model. No text, no logos."
+  }
+ },
+ "s61_ha": {
+  "endpoint": "marketing-studio/image",
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a2387f-eb64-7532-9857-565010d879ee/e28d8e0e-9d80-4cdb-b14d-4a514793b85e.png"
+  ],
+  "body": {
+   "resolution": "1k",
+   "aspect_ratio": "9:16",
+   "quality": "medium",
+   "enhance_prompt": false,
+   "prompt": "Realistic smartphone UGC video still, vertical 9:16, handheld phone, soft natural window light, realistic apartment in Medellin, Colombia. Subject: the SAME woman as the reference image (VALERIA: 27-year-old Colombian woman, long dark-brown wavy hair with a middle part, small silver hoop earrings), wearing a plain black sleeveless top, medium shot from the waist up in her bedroom. She has just turned her head and lowered her nose toward her own shoulder as if sniffing herself, and makes an exaggerated surprised face: eyes wide open, eyebrows raised. Her arms are down by her sides, no armpit visible. Her mouth is CLOSED, lips pressed together. FRAMING: the top 40% of the frame is plain empty wall or ceiling (space for text); her head is in the middle of the frame; camera fixed at chest height. Natural skin texture, not a model. No text, no logos, no watermarks.",
+   "image_urls": [
+    "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a2387e-c09f-7e54-9e7a-fa5fdf5784c5/3481fb0c-04c1-4662-9942-0dbc16071928.png"
+   ]
+  }
+ },
+ "s61_hb": {
+  "endpoint": "marketing-studio/image",
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a2387f-ec87-7ae3-ad43-680cbc2d8db8/b998d918-17d4-452d-aac7-97a92a967588.png"
+  ],
+  "body": {
+   "resolution": "1k",
+   "aspect_ratio": "9:16",
+   "quality": "medium",
+   "enhance_prompt": false,
+   "prompt": "Realistic smartphone UGC video still, vertical 9:16, handheld phone, soft natural window light, realistic apartment in Medellin, Colombia. Close-up of only her hands (light-brown skin, same woman as the reference image) in her bright bedroom: one hand holds a plain white generic antiperspirant stick with NO label, no brand and no text up close to the camera, the other hand holds an uncapped red marker touching the stick, about to draw a big red X across it. Her face is NOT in the frame. FRAMING: the top 40% of the frame is plain bright wall (space for text); the stick is in the middle of the frame. Natural skin texture, not a model. No text, no logos, no watermarks.",
+   "image_urls": [
+    "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a2387e-c09f-7e54-9e7a-fa5fdf5784c5/3481fb0c-04c1-4662-9942-0dbc16071928.png"
+   ]
+  }
+ },
+ "s61_b1": {
+  "endpoint": "marketing-studio/image",
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a2387f-ed9b-768b-8956-c2f8d5e264bc/213cf927-84d7-4fe3-b485-5427f1e3315f.png"
+  ],
+  "body": {
+   "resolution": "1k",
+   "aspect_ratio": "9:16",
+   "quality": "medium",
+   "enhance_prompt": false,
+   "prompt": "Realistic smartphone UGC video still, vertical 9:16, handheld phone, soft natural window light, realistic apartment in Medellin, Colombia. Subject: the SAME woman as the reference image (VALERIA: 27-year-old Colombian woman, long dark-brown wavy hair with a middle part, small silver hoop earrings), wearing a plain black sleeveless top. In her bedroom she holds up toward the camera, in one hand, a black t-shirt with visible chalky white deodorant streaks near the armholes, and in the other hand a plain white generic antiperspirant stick with NO label, no brand and no text; annoyed, frustrated expression. Her mouth is CLOSED, lips pressed together. FRAMING: the top 40% of the frame is plain empty wall or ceiling (space for text); her head is in the middle of the frame; camera fixed at chest height. Natural skin texture, not a model. No text, no logos, no watermarks.",
+   "image_urls": [
+    "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a2387e-c09f-7e54-9e7a-fa5fdf5784c5/3481fb0c-04c1-4662-9942-0dbc16071928.png"
+   ]
+  }
+ },
+ "s61_b1b": {
+  "endpoint": "marketing-studio/image",
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a2388d-5ad4-7aa7-a7cb-565e3515d88a/0e9d6709-dfae-45e5-8188-e0c66f1b2b47.png"
+  ],
+  "body": {
+   "resolution": "1k",
+   "aspect_ratio": "9:16",
+   "quality": "medium",
+   "enhance_prompt": false,
+   "prompt": "Realistic smartphone UGC video still, vertical 9:16, handheld phone, soft natural window light, bright bedroom in Medellin. Close-up of only the hands of the woman in the reference image (light-brown skin) holding a black cotton t-shirt up to the camera, showing obvious chalky white deodorant streaks and marks around the armhole and the side seam. Her face is NOT in the frame. FRAMING: the top 35% of the frame is plain bright wall (space for text); the t-shirt fills the middle and lower part of the frame. No text, no logos, no watermarks.",
+   "image_urls": [
+    "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a2387e-c09f-7e54-9e7a-fa5fdf5784c5/3481fb0c-04c1-4662-9942-0dbc16071928.png"
+   ]
+  }
+ },
+ "s61_b2": {
+  "endpoint": "marketing-studio/image",
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a2387f-eea8-72ea-9391-b71023497e4f/fcfea167-29c6-423d-8403-655e4cdd7f01.png"
+  ],
+  "body": {
+   "resolution": "1k",
+   "aspect_ratio": "9:16",
+   "quality": "medium",
+   "enhance_prompt": false,
+   "prompt": "Realistic smartphone UGC video still, vertical 9:16, handheld phone, soft natural window light, realistic apartment in Medellin, Colombia. Subject: the SAME woman as the reference image (VALERIA: 27-year-old Colombian woman, long dark-brown wavy hair with a middle part, small silver hoop earrings), wearing a plain black sleeveless top. In her living room on a warm afternoon she fans her face and neck with one open hand, slightly uncomfortable and puzzled, elbows close to her body. Her mouth is CLOSED, lips pressed together. FRAMING: the top 40% of the frame is plain empty wall or ceiling (space for text); her head is in the middle of the frame; camera fixed at chest height. Natural skin texture, not a model. No text, no logos, no watermarks.",
+   "image_urls": [
+    "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a2387e-c09f-7e54-9e7a-fa5fdf5784c5/3481fb0c-04c1-4662-9942-0dbc16071928.png"
+   ]
+  }
+ },
+ "s61_b3": {
+  "endpoint": "marketing-studio/image",
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a2387f-efce-771a-a5db-17c786879e30/168f9779-7afb-4711-b34f-3eab12554dfa.png"
+  ],
+  "body": {
+   "resolution": "1k",
+   "aspect_ratio": "9:16",
+   "quality": "medium",
+   "enhance_prompt": false,
+   "prompt": "Realistic smartphone UGC video still, vertical 9:16, handheld phone, soft natural window light, realistic apartment in Medellin, Colombia. Close-up of a simple paper calendar pinned with a magnet on a white kitchen fridge: a plain grid of days with small numbers, NO month name, no brand, no other words. A woman's hand (light-brown skin, same woman as the reference image) holds a black marker and is drawing a line across the days of the first week. No face in the frame. FRAMING: the top 35% of the frame is the plain white fridge door. No watermarks.",
+   "image_urls": [
+    "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a2387e-c09f-7e54-9e7a-fa5fdf5784c5/3481fb0c-04c1-4662-9942-0dbc16071928.png"
+   ]
+  }
+ },
+ "s61_b4": {
+  "endpoint": "marketing-studio/image",
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a2387f-f0d8-7e2b-a39b-78e00d269341/437a7b5c-5f42-48b8-b362-5e81e971aa74.png"
+  ],
+  "body": {
+   "resolution": "1k",
+   "aspect_ratio": "9:16",
+   "quality": "medium",
+   "enhance_prompt": false,
+   "prompt": "Realistic smartphone UGC video still, vertical 9:16, handheld phone, bright sunny day. Subject: the SAME woman as the reference image (VALERIA: 27-year-old Colombian woman, long dark-brown wavy hair with a middle part, small silver hoop earrings), wearing a light denim jacket over a black top. She walks down a sunny tree-lined street in El Poblado, Medellin, smiling confidently and relaxed at the camera. Her mouth is CLOSED, lips pressed together. FRAMING: the top 40% of the frame is sky and soft tree canopy (space for text); her head is in the middle of the frame. Natural skin texture, not a model. No text, no logos, no watermarks.",
+   "image_urls": [
+    "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a2387e-c09f-7e54-9e7a-fa5fdf5784c5/3481fb0c-04c1-4662-9942-0dbc16071928.png"
+   ]
+  }
+ },
+ "s61_b7bg": {
+  "endpoint": "marketing-studio/image",
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a2387f-f1e4-7e36-992e-1601078d7598/dd6af172-9e6c-4bf8-b23f-e561a0565ff4.png"
+  ],
+  "body": {
+   "resolution": "1k",
+   "aspect_ratio": "9:16",
+   "quality": "medium",
+   "enhance_prompt": false,
+   "prompt": "Realistic photo, vertical 9:16, soft natural window light. A light wooden desk by a window in a Medellin apartment, seen from the front at desk height. A simple paper desk calendar (plain grid of days with small numbers, NO month name, no brand, no other words) lies flat on the desk in the center-front, and a small green plant stands at the far right. Nothing else on the desk. FRAMING: the top 45% of the frame is plain light wall (space for text); the desk surface is at about 80% of the frame height. No people, no watermarks.",
+   "image_urls": [
+    "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a2387e-c09f-7e54-9e7a-fa5fdf5784c5/3481fb0c-04c1-4662-9942-0dbc16071928.png"
+   ]
+  }
+ },
+ "s61_cta": {
+  "endpoint": "marketing-studio/image",
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a2387f-f2e3-7f65-b297-2419c8ebe417/acb98f4b-012b-48fa-b69b-b8257d44832a.png"
+  ],
+  "body": {
+   "resolution": "1k",
+   "aspect_ratio": "9:16",
+   "quality": "medium",
+   "enhance_prompt": false,
+   "prompt": "Realistic smartphone UGC video still, vertical 9:16, handheld phone, soft natural window light, realistic apartment in Medellin, Colombia. Subject: the SAME woman as the reference image (VALERIA: 27-year-old Colombian woman, long dark-brown wavy hair with a middle part, small silver hoop earrings), wearing a light denim jacket over a black top. At the open front door of her apartment she receives a plain brown cardboard box with NO logos and no text from a delivery man who is seen only from behind at the right edge of the frame (motorcycle helmet and a plain grey jacket, face not visible), and with her other hand she gives him folded Colombian peso banknotes; satisfied closed-lip smile. Her mouth is CLOSED, lips pressed together. FRAMING: the top 40% of the frame is plain empty wall or ceiling (space for text); her head is in the middle of the frame; camera fixed at chest height. Natural skin texture, not a model. No text, no logos, no watermarks.",
+   "image_urls": [
+    "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a2387e-c09f-7e54-9e7a-fa5fdf5784c5/3481fb0c-04c1-4662-9942-0dbc16071928.png"
+   ]
+  }
+ },
+ "s61_cta3": {
+  "endpoint": "marketing-studio/image",
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a2388e-47aa-76e1-bb91-a60d4aec1c6c/944e4545-3348-4dcf-be38-486b3ba8ad46.png"
+  ],
+  "body": {
+   "resolution": "1k",
+   "aspect_ratio": "9:16",
+   "quality": "medium",
+   "enhance_prompt": false,
+   "prompt": "Realistic smartphone UGC video still, vertical 9:16, handheld phone, soft daylight. Over-the-shoulder shot from behind the woman of the reference image (long dark-brown wavy hair, light denim jacket): we see her back, her hair and her shoulder in the left foreground, her face is NOT visible. She stands at the open front door of her apartment and is handing folded Colombian peso banknotes to a delivery man in the doorway, who holds out a plain brown cardboard box with NO logos and no text toward her. The delivery man wears a full-face motorcycle helmet with a dark visor closed (his face is not visible) and a plain grey jacket. FRAMING: the top 35% of the frame is the plain door frame and hallway wall (space for text). No text, no logos, no watermarks.",
+   "image_urls": [
+    "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a2387e-c09f-7e54-9e7a-fa5fdf5784c5/3481fb0c-04c1-4662-9942-0dbc16071928.png"
+   ]
+  }
+ },
+ "s61_hc": {
+  "endpoint": "marketing-studio/image",
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a2387f-f3f9-7c6f-aef5-df53bcf0fb72/06afe4cd-1481-4e19-9f79-88c13e799f52.png"
+  ],
+  "body": {
+   "resolution": "1k",
+   "aspect_ratio": "9:16",
+   "quality": "medium",
+   "enhance_prompt": false,
+   "prompt": "Realistic smartphone UGC video still, vertical 9:16, handheld phone, warm night light. Subject: the SAME woman as the reference image (VALERIA: 27-year-old Colombian woman, long dark-brown wavy hair with a middle part, small silver hoop earrings), wearing a red party dress. At a lively Christmas house party with warm string lights, a decorated Christmas tree and people dancing blurred in the background, she holds a glass of soda and looks at the camera with a nervous, worried expression, elbows pressed close to her body. Her mouth is CLOSED, lips pressed together. FRAMING: the top 40% of the frame is plain empty wall or ceiling (space for text); her head is in the middle of the frame; camera fixed at chest height. Natural skin texture, not a model. No text, no logos, no watermarks.",
+   "image_urls": [
+    "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a2387e-c09f-7e54-9e7a-fa5fdf5784c5/3481fb0c-04c1-4662-9942-0dbc16071928.png"
+   ]
+  }
+ },
+ "s61_hd": {
+  "endpoint": "marketing-studio/image",
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a2387f-f511-7c37-b0cd-de526d9cc220/581ce0ad-24a3-4566-82c8-a4c6d0798b05.png"
+  ],
+  "body": {
+   "resolution": "1k",
+   "aspect_ratio": "9:16",
+   "quality": "medium",
+   "enhance_prompt": false,
+   "prompt": "Realistic smartphone UGC video still, vertical 9:16, handheld phone, soft natural window light, realistic apartment in Medellin, Colombia. Subject: the SAME woman as the reference image (VALERIA: 27-year-old Colombian woman, long dark-brown wavy hair with a middle part, small silver hoop earrings), wearing a plain black sleeveless top. In her white bathroom she confidently drops a plain white generic antiperspirant stick with NO label, no brand and no text into a small bathroom trash bin, with a determined proud closed-lip smile. Her mouth is CLOSED, lips pressed together. FRAMING: the top 40% of the frame is plain empty wall or ceiling (space for text); her head is in the middle of the frame; camera fixed at chest height. Natural skin texture, not a model. No text, no logos, no watermarks.",
+   "image_urls": [
+    "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a2387e-c09f-7e54-9e7a-fa5fdf5784c5/3481fb0c-04c1-4662-9942-0dbc16071928.png"
+   ]
+  }
+ },
+ "k61_ha": {
+  "endpoint": "kling-video/v3.0/std/image-to-video",
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a23880-f4c4-77ae-b03f-42528f05a11d/d8f83bd5-5da0-4a18-9c27-8a41b40c6b3f.mp4"
+  ],
+  "body": {
+   "prompt": "She brings her nose a little closer to her shoulder and sniffs, then pulls her head back and looks at the camera with exaggerated wide-eyed surprise, eyebrows raised. Her arms stay down by her sides. IMPORTANT: her lips stay pressed together the whole time, her teeth are never visible, she does not talk and does not laugh. Realistic handheld smartphone UGC video, natural motion.",
+   "image_url": "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a2387f-eb64-7532-9857-565010d879ee/e28d8e0e-9d80-4cdb-b14d-4a514793b85e.png",
+   "duration": 5,
+   "sound": "off",
+   "cfg_scale": 0.7
+  }
+ },
+ "k61_hb": {
+  "endpoint": "kling-video/v3.0/std/image-to-video",
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a23880-f5cb-7c06-8fc4-ee0deed607af/7cd00cf1-9a2b-4360-9f4a-f5d2c11de85e.mp4"
+  ],
+  "body": {
+   "prompt": "The hand quickly draws a big red X across the white stick with the red marker in two firm strokes; the red X stays on the stick. The stick does not rotate. No face appears. Realistic smartphone video, natural motion.",
+   "image_url": "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a2387f-ec87-7ae3-ad43-680cbc2d8db8/b998d918-17d4-452d-aac7-97a92a967588.png",
+   "duration": 5,
+   "sound": "off",
+   "cfg_scale": 0.7
+  }
+ },
+ "k61_b1": {
+  "endpoint": "kling-video/v3.0/std/image-to-video",
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a23880-f6cb-729d-9a83-fb8fb1137370/cc850296-d70a-4c45-bba9-d54bcd1d7607.mp4"
+  ],
+  "body": {
+   "prompt": "She shakes the black t-shirt slightly to show the white streaks, then lowers it with a frustrated sigh through her nose and shakes her head a little. IMPORTANT: her lips stay pressed together the whole time, her teeth are never visible, she does not talk and does not laugh. Realistic handheld smartphone UGC video, natural motion.",
+   "image_url": "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a2387f-ed9b-768b-8956-c2f8d5e264bc/213cf927-84d7-4fe3-b485-5427f1e3315f.png",
+   "duration": 5,
+   "sound": "off",
+   "cfg_scale": 0.7
+  }
+ },
+ "k61_b1b": {
+  "endpoint": "kling-video/v3.0/std/image-to-video",
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a2388d-c1a7-7bd0-9821-7aa214e44d78/113f2b02-b646-4712-91d6-de82b7f7ca19.mp4"
+  ],
+  "body": {
+   "prompt": "Her thumb rubs one of the white streaks on the black t-shirt, but the mark stays; then she shakes the shirt slightly in frustration. No face appears. Realistic handheld smartphone video, natural motion.",
+   "image_url": "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a2388d-5ad4-7aa7-a7cb-565e3515d88a/0e9d6709-dfae-45e5-8188-e0c66f1b2b47.png",
+   "duration": 5,
+   "sound": "off",
+   "cfg_scale": 0.6
+  }
+ },
+ "k61_b2": {
+  "endpoint": "kling-video/v3.0/std/image-to-video",
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a23880-f7cb-740a-897c-16957c51f4c3/6c01cce9-9fb0-4c41-85c9-0d4c6a0052fd.mp4"
+  ],
+  "body": {
+   "prompt": "She keeps fanning her face and neck with her hand, then glances down at her own shoulder, puzzled, frowning slightly. Her elbows stay close to her body. IMPORTANT: her lips stay pressed together the whole time, her teeth are never visible, she does not talk and does not laugh. Realistic handheld smartphone UGC video, natural motion.",
+   "image_url": "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a2387f-eea8-72ea-9391-b71023497e4f/fcfea167-29c6-423d-8403-655e4cdd7f01.png",
+   "duration": 5,
+   "sound": "off",
+   "cfg_scale": 0.7
+  }
+ },
+ "k61_b3": {
+  "endpoint": "kling-video/v3.0/std/image-to-video",
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a23880-f8e4-7aa4-985a-30adb1b35ac2/ff5976ca-9971-4239-9ddd-1a8693d6af4a.mp4"
+  ],
+  "body": {
+   "prompt": "The hand finishes drawing the marker line across the first week of the calendar and then taps the marker on the last crossed day; the paper stays still. No face appears. Realistic smartphone video, natural motion.",
+   "image_url": "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a2387f-efce-771a-a5db-17c786879e30/168f9779-7afb-4711-b34f-3eab12554dfa.png",
+   "duration": 5,
+   "sound": "off",
+   "cfg_scale": 0.7
+  }
+ },
+ "k61_b4": {
+  "endpoint": "kling-video/v3.0/std/image-to-video",
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a23880-f9f2-7ef9-b208-c00d70db84df/1d76f76b-c81a-4076-8621-9ac68c1aafcf.mp4"
+  ],
+  "body": {
+   "prompt": "She walks along the sunny tree-lined street toward the camera, smiling, relaxed and confident, her hair moving in the breeze; handheld selfie walk, the camera moves backwards with her. IMPORTANT: her lips stay pressed together the whole time, her teeth are never visible, she does not talk and does not laugh. Realistic handheld smartphone UGC video, natural motion.",
+   "image_url": "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a2387f-f0d8-7e2b-a39b-78e00d269341/437a7b5c-5f42-48b8-b362-5e81e971aa74.png",
+   "duration": 5,
+   "sound": "off",
+   "cfg_scale": 0.7
+  }
+ },
+ "k61_b7bg": {
+  "endpoint": "kling-video/v3.0/std/image-to-video",
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a23880-faf1-7ad3-8512-3ac47e3b5dca/f4f2dede-2511-487d-bb9e-0a2538a37487.mp4"
+  ],
+  "body": {
+   "prompt": "Static camera, no camera movement at all. Soft window light slowly drifts across the desk and the wall, and the plant leaves sway gently. The calendar does not move. Realistic video.",
+   "image_url": "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a2387f-f1e4-7e36-992e-1601078d7598/dd6af172-9e6c-4bf8-b23f-e561a0565ff4.png",
+   "duration": 5,
+   "sound": "off",
+   "cfg_scale": 0.7
+  }
+ },
+ "k61_cta": {
+  "endpoint": "kling-video/v3.0/std/image-to-video",
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a23880-fc34-7dd9-b4dc-0c06577e709a/bc5d969d-e98c-4e76-ac79-834607f96e2b.mp4"
+  ],
+  "body": {
+   "prompt": "She hands the folded banknotes to the delivery man, takes the cardboard box with both hands and holds it up happily with a closed-lip smile; the delivery man's arm leaves the frame. IMPORTANT: her lips stay pressed together the whole time, her teeth are never visible, she does not talk and does not laugh. Realistic handheld smartphone UGC video, natural motion.",
+   "image_url": "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a2387f-f2e3-7f65-b297-2419c8ebe417/acb98f4b-012b-48fa-b69b-b8257d44832a.png",
+   "duration": 5,
+   "sound": "off",
+   "cfg_scale": 0.7
+  }
+ },
+ "k61_cta2": {
+  "endpoint": "kling-video/v3.0/std/image-to-video",
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a2388c-66cc-7fb1-9fb3-caeb68ac7a2c/0ad7c8e9-136d-4946-a34a-7328a0c9dba2.mp4"
+  ],
+  "body": {
+   "prompt": "She hands the folded banknotes to the delivery man and takes the cardboard box with both hands, then holds it against her chest with a calm satisfied look; the delivery man's arm leaves the frame. IMPORTANT: her lips stay sealed shut the whole time, a gentle closed-lip smile, her teeth are never visible, she does not talk and does not laugh. Realistic handheld smartphone UGC video, natural motion.",
+   "image_url": "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a2387f-f2e3-7f65-b297-2419c8ebe417/acb98f4b-012b-48fa-b69b-b8257d44832a.png",
+   "duration": 5,
+   "sound": "off",
+   "cfg_scale": 0.8
+  }
+ },
+ "k61_cta3": {
+  "endpoint": "kling-video/v3.0/std/image-to-video",
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a2388f-2f64-78dc-9717-a6a1921256fd/592acfb9-fb76-4695-af32-100307147f57.mp4"
+  ],
+  "body": {
+   "prompt": "She hands the banknotes to the delivery man, he takes them and gives her the cardboard box; she takes the box with both hands and pulls it toward herself. Her face stays out of view, she never turns around. The delivery man keeps his helmet visor closed. Realistic handheld smartphone video, natural motion.",
+   "image_url": "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a2388e-47aa-76e1-bb91-a60d4aec1c6c/944e4545-3348-4dcf-be38-486b3ba8ad46.png",
+   "duration": 5,
+   "sound": "off",
+   "cfg_scale": 0.6
+  }
+ },
+ "k61_hc": {
+  "endpoint": "kling-video/v3.0/std/image-to-video",
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a23880-fd47-7c11-9fb9-b956452b79e5/c246c98a-1887-44e4-925b-5971a6579a03.mp4"
+  ],
+  "body": {
+   "prompt": "She glances sideways at the people dancing behind her, then back at the camera with a worried look, pressing her elbows against her sides and raising her eyebrows; she does not drink. The Christmas lights twinkle. IMPORTANT: her lips stay pressed together the whole time, her teeth are never visible, she does not talk and does not laugh. Realistic handheld smartphone UGC video, natural motion.",
+   "image_url": "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a2387f-f3f9-7c6f-aef5-df53bcf0fb72/06afe4cd-1481-4e19-9f79-88c13e799f52.png",
+   "duration": 5,
+   "sound": "off",
+   "cfg_scale": 0.7
+  }
+ },
+ "k61_hd": {
+  "endpoint": "kling-video/v3.0/std/image-to-video",
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a23880-fe5f-7ef5-872e-5ca3b9f2e290/d7272023-1720-45d2-b8ee-51a4c32391ec.mp4"
+  ],
+  "body": {
+   "prompt": "She drops the white stick into the trash bin, it falls inside, she dusts off her hands and nods proudly at the camera. IMPORTANT: her lips stay pressed together the whole time, her teeth are never visible, she does not talk and does not laugh. Realistic handheld smartphone UGC video, natural motion.",
+   "image_url": "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a2387f-f511-7c37-b0cd-de526d9cc220/581ce0ad-24a3-4566-82c8-a4c6d0798b05.png",
+   "duration": 5,
+   "sound": "off",
+   "cfg_scale": 0.7
+  }
+ },
+ "nota": "k61_cta y k61_cta2 descartados (sonrisa con dientes): se usa k61_cta3 (de espaldas). Tramos: k61_ha 0-2,5 s + 2,5-5,04 a 0,75x (tmp/ha_tail.mp4); k61_b1 0-2,4 s (después abre la boca); k61_b1b encuadre cerrado abajo-izquierda (asoma una cara arriba a la derecha desde 1,5 s); k61_hb desde 1,1 s. Reutilizados: k_a9_b2 (A1-09), kit/broll k_grifo_m_0 y k_brazo_seco_flip_0, endcard_bano_anim, xmas_ec_bow (A11-01). s61_b7bg/k61_b7bg = fondo para la GEODA real sobre el calendario.",
+ "costo_usd": 4.95
+}
