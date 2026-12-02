@@ -1,0 +1,52 @@
+{
+ "p2_b2": {
+  "resolution": "1k",
+  "aspect_ratio": "9:16",
+  "quality": "medium",
+  "enhance_prompt": false,
+  "prompt": "Vertical 9:16 realistic smartphone photo in the hallway of a Colombian apartment in the morning. Seen from behind (his face is NOT visible): The SAME man as the reference image (Colombian, about 30, light-brown skin, short dark hair with a clean fade) wearing the SAME plain matte black long-sleeve button-up shirt and dark grey trousers, walks toward the open front door with keys in his hand; bright daylight comes in through the door. On the hallway wall beside him hangs a tall mirror, and he walks past it without looking at it. He is in the middle of the frame. No text, no watermark, no logos, no brand names. The GEODA deodorant stick does not appear.",
+  "image_urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a2379a-df67-7869-b2f3-b25b69cd7502/33ce06a4-79bb-4371-b161-2831962b347c.png"
+  ]
+ },
+ "p2_b4": {
+  "resolution": "1k",
+  "aspect_ratio": "9:16",
+  "quality": "medium",
+  "enhance_prompt": false,
+  "prompt": "Vertical 9:16 realistic smartphone photo on a rooftop terrace bar in Medellin at golden hour, city and mountains softly blurred in the background. Three friends seen from BEHIND, standing close together for a selfie (no faces visible, only the backs of their heads): in the middle, The SAME man as the reference image (Colombian, about 30, light-brown skin, short dark hair with a clean fade) wearing the SAME plain matte black long-sleeve button-up shirt and dark grey trousers, with both arms stretched over the shoulders of his two friends; the friend on the right, a woman with long dark hair in a yellow blouse, holds a phone up high at arm's length to take the selfie, the phone's back facing us; the friend on the left is a man in a light blue t-shirt. They are in the middle of the frame. No text, no watermark, no logos, no brand names. The GEODA deodorant stick does not appear.",
+  "image_urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a2379a-df67-7869-b2f3-b25b69cd7502/33ce06a4-79bb-4371-b161-2831962b347c.png"
+  ]
+ },
+ "p2_b5": {
+  "resolution": "1k",
+  "aspect_ratio": "9:16",
+  "quality": "medium",
+  "enhance_prompt": false,
+  "prompt": "Vertical 9:16 realistic smartphone photo at the open front door of a Colombian family house, warm afternoon light. Seen from behind (his face is NOT visible): The SAME man as the reference image (Colombian, about 30, light-brown skin, short dark hair with a clean fade) wearing the SAME plain matte black long-sleeve button-up shirt and dark grey trousers, bends slightly and hugs his mother tightly; she is a shorter woman in her sixties with grey hair in a bun wearing a floral blouse, her face is completely hidden against his shoulder (her face is NOT visible), and her two arms wrap around his back with her hands resting on his black shirt. Plants in pots by the door. No text, no watermark, no logos, no brand names. The GEODA deodorant stick does not appear.",
+  "image_urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a2379a-df67-7869-b2f3-b25b69cd7502/33ce06a4-79bb-4371-b161-2831962b347c.png"
+  ]
+ },
+ "p2_hc": {
+  "resolution": "1k",
+  "aspect_ratio": "9:16",
+  "quality": "medium",
+  "enhance_prompt": false,
+  "prompt": "Vertical 9:16 realistic smartphone photo in a cozy Colombian living room during a Christmas novena at night: a decorated Christmas tree with warm lights and a nativity scene (pesebre) softly blurred in the background, family members sitting and standing, softly blurred and seen only from behind. In the middle of the frame, seen from behind (his face is NOT visible), The SAME man as the reference image (Colombian, about 30, light-brown skin, short dark hair with a clean fade) wearing the SAME plain matte black long-sleeve button-up shirt and dark grey trousers, joyfully raises both arms high above his head shaking two wooden maracas. Warm festive light. No text, no watermark, no logos, no brand names. The GEODA deodorant stick does not appear.",
+  "image_urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a2379a-df67-7869-b2f3-b25b69cd7502/33ce06a4-79bb-4371-b161-2831962b347c.png"
+  ]
+ },
+ "p2_hd": {
+  "resolution": "1k",
+  "aspect_ratio": "9:16",
+  "quality": "medium",
+  "enhance_prompt": false,
+  "prompt": "Vertical 9:16 realistic smartphone photo at a lively house party at night with warm string lights and people dancing softly blurred in the background, seen only from behind. In the middle of the frame, framed from the chin down to the hips (his head is out of the frame, the face is NOT visible), The SAME man as the reference image (Colombian, about 30, light-brown skin, short dark hair with a clean fade) wearing the SAME plain matte black long-sleeve button-up shirt and dark grey trousers, is taking off a grey blazer: the blazer is halfway down his arms behind his back, his chest in the black shirt pushed forward confidently. No text, no watermark, no logos, no brand names. The GEODA deodorant stick does not appear.",
+  "image_urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a2379a-df67-7869-b2f3-b25b69cd7502/33ce06a4-79bb-4371-b161-2831962b347c.png"
+  ]
+ }
+}

@@ -1,0 +1,56 @@
+{
+ "p2_b3": {
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a2379a-df67-7869-b2f3-b25b69cd7502/33ce06a4-79bb-4371-b161-2831962b347c.png"
+  ],
+  "body": {
+   "resolution": "1k",
+   "aspect_ratio": "9:16",
+   "quality": "medium",
+   "enhance_prompt": false,
+   "prompt": "Vertical 9:16 realistic smartphone photo in a bright modern meeting room in Bogota, daylight. Seen from behind at a three-quarter angle (his face is NOT visible): a Colombian man around 30 years old with light-brown skin, short dark hair with a clean fade, athletic average build, wearing a plain matte black long-sleeve button-up shirt and dark grey trousers, stands in front of a whiteboard with a hand-drawn bar chart and raises his right arm high, pointing at the top of the chart with a marker. Two coworkers sit at the table in the foreground, softly blurred and seen only from behind. He stands in the middle of the frame. No text, no watermark, no logos, no brand names. The GEODA deodorant stick does not appear."
+  }
+ },
+ "p2_hb": {
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a2379a-e086-71de-be53-916e09c6bb5b/9b06f4e1-eaeb-44c0-988c-39a3f1ae3c0f.png"
+  ],
+  "body": {
+   "resolution": "1k",
+   "aspect_ratio": "9:16",
+   "quality": "medium",
+   "enhance_prompt": false,
+   "prompt": "Vertical 9:16 realistic first-person POV photo in a dim bedroom: two man's hands with light-brown skin pull open the double doors of a wooden wardrobe; inside, in the center, a single plain matte black long-sleeve button-up shirt hangs on a wooden hanger, glowing as if sacred: strong golden heavenly light rays burst from behind it and tiny sparkles float in the air, while the other clothes stay in shadow. The glowing shirt is in the middle of the frame; the upper 30% of the frame is the dark top of the wardrobe. No face visible. No text, no watermark, no logos, no brand names. The GEODA deodorant stick does not appear."
+  }
+ },
+ "p2_ha": {
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a2379b-c84b-779f-8bab-d70e53dd719d/e052a3c5-b794-4fcd-ae89-c9f4aea11fc8.png"
+  ],
+  "body": {
+   "resolution": "1k",
+   "aspect_ratio": "9:16",
+   "quality": "medium",
+   "enhance_prompt": false,
+   "prompt": "Vertical 9:16 realistic smartphone mirror photo inside a modern elevator with brushed steel walls and a large mirror. The SAME man as the reference image (Colombian, about 30, light-brown skin, short dark hair with a clean fade) wearing the SAME plain matte black long-sleeve button-up shirt and dark grey trousers, is reflected in the elevator mirror from the waist up: with his right hand he holds his smartphone in front of his face, so the phone completely covers his face (his face is NOT visible), and with his left hand crossed over his chest he anxiously covers the underarm area of his raised right arm, hiding it. His head is in the middle of the frame; the upper 30% of the frame is the plain brushed steel wall and the ceiling light of the elevator. No text, no watermark, no logos, no brand names. The GEODA deodorant stick does not appear.",
+   "image_urls": [
+    "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a2379a-df67-7869-b2f3-b25b69cd7502/33ce06a4-79bb-4371-b161-2831962b347c.png"
+   ]
+  }
+ },
+ "p2_b1": {
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a2379b-c964-7e49-852a-515173745308/7520c2e3-779f-4624-bb93-5c422f247c32.png"
+  ],
+  "body": {
+   "resolution": "1k",
+   "aspect_ratio": "9:16",
+   "quality": "medium",
+   "enhance_prompt": false,
+   "prompt": "Vertical 9:16 realistic smartphone photo of a wall mirror in the restroom of an office, soft cool light. The SAME man as the reference image (Colombian, about 30, light-brown skin, short dark hair with a clean fade) wearing the SAME plain matte black long-sleeve button-up shirt and dark grey trousers, is reflected in the mirror framed from the chin down to the waist (his head is out of the frame, the face is NOT visible): he lifts his left elbow and twists his torso to nervously inspect the underarm area of his black shirt, pinching the fabric there with his right hand. White tiles and a sink edge around the mirror. No text, no watermark, no logos, no brand names. The GEODA deodorant stick does not appear.",
+   "image_urls": [
+    "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a2379a-df67-7869-b2f3-b25b69cd7502/33ce06a4-79bb-4371-b161-2831962b347c.png"
+   ]
+  }
+ }
+}
