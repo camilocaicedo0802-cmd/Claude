@@ -45,6 +45,7 @@ Los personajes pueden cambiar entre videos; dentro de un video cada personaje co
 | Host de podcast de bienestar (H, ~34, Bogotá) | Sadaltager (gemini-3.8-flash-tts) | curioso y un poco escéptico con humor, preguntas que suben (regla 51) | A4-05 |
 | Persona del equipo de GEODA en el podcast (M, ~36, Medellín) | Kore (gemini-3.8-flash-tts) | segura, cálida y práctica, enumera los cuidados con claridad; nunca 'fundadora' | A4-05 |
 | Valeria, avatar UGC (M, ~29, Bogotá) · ref. `personajes/valeria/valeria_ref.png` | Laomedeia (gemini-3.8-flash-tts) | amiga que cuenta una historia corta con una sonrisa; complicidad y humor; consejo urgente al cierre | A4-06 |
+| Paula, demo 'lo probé todo el día' solo manos (M, ~29, Bogotá) | Laomedeia (gemini-3.8-flash-tts) | reto e intriga al inicio, fastidio cómico con las manchas, suspenso antes de mostrar la camisa y orgullo en el resultado (regla 51); escribir 'Geóda' | A5-01 |
 
 Cada lote tiene dos voces sugeridas en LOTES.md (una M y una H).
 Agregar aquí cada personaje nuevo (y su voz) al crearlo, para que otros videos lo repitan igual.

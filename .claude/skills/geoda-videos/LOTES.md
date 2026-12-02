@@ -96,7 +96,7 @@ En los próximos ángulos: si hay pocos BOFU, agregar BOFU extra igual (guiones 
 ## Lote 7
 | # | Video | Formato | Duración | CTA | Nota |
 |---|---|---|---|---|---|
-| 1 | GEO-TOFU-A5-01 | Demo de producto | 27 s | Llévala hoy | Demo: producto real animado (ref. `pipeline/build_a102_v3.py`). |
+| ✓ | GEO-TOFU-A5-01 (hecho; K3 + alterno Navidad) | Demo de producto | 29-32 s | Llévala hoy | Demo: producto real animado (ref. `pipeline/build_a102_v3.py`). |
 | 2 | GEO-TOFU-A5-02 | POV | 24 s | Envío a toda Colombia | POV: voz interior. |
 | 3 | GEO-TOFU-A5-03 | Estilo Pixar (3D) | 27 s | Navidad / regalo | Pixar: Geo (la piedra) diseñado a partir de fotos reales de la piedra (misma forma y color); frascos genéricos sin marca; cerrar con 2 s de producto real. |
 | 4 | GEO-MOFU-A5-04 | Comparación piedra vs frasco | 33 s | Se agota rápido | Comparación: frascos genéricos sin marca. |
