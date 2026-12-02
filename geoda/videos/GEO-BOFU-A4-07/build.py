@@ -20,7 +20,7 @@ HF, AU = f'{G}/hf', f'{G}/audio'
 VO = f'{AQUI}/vo'
 XMAS = f'{G}/a202/tmp/xmas_ec_bow.mp4'
 CINCO = f'{TMP}/cinco_real.mp4'          # mesa de la bodega (Kling) + 5 GEODA reales
-CTA_K8 = f'{TMP}/cta_k8_real.mp4'        # mesa de la bodega + 3 GEODA reales, 2 con moño
+CTA_K8 = f'{TMP}/cta35_real.mp4'         # mesa de la bodega + 5 GEODA reales (3 atrás, 2 adelante): 'paga 3 lleva 5' (v2)
 BOTON = f'{G}/m3d/out407/m3_a407_hb.mp4'
 w = lambda n: f'{HF}/w47_{n}_0.mp4'
 
@@ -34,7 +34,7 @@ MED = dict(z0=1.0, z1=1.04, fx=0.5, fy=0.45)
 CLOSE = dict(z0=1.3, z1=1.36, fx=0.5, fy=0.4, sharpen=True)
 
 base = dict(
-    id='GEO_BOFU_A4_07', fmt='FOUNDER', version=1, tmp=TMP, out_dir=OUT, vo_dir=VO,
+    id='GEO_BOFU_A4_07', fmt='FOUNDER', version=2, tmp=TMP, out_dir=OUT, vo_dir=VO,
     min_face=50, ai_label=False, hook_text_until=3.0, hook_slots=[290, 330, 360], music=f'{AU}/music_847.mp3', music_vol=0.08, cut_sfx_vol=0.14,
     hooks={
         'HA': dict(vo='HA', dur=vd('HA'), subs=False, text=('Por qué armamos', 'el combo familiar'),
@@ -53,14 +53,15 @@ base = dict(
         dict(key='B3', vo='B3', dur=vd('B3'), line='Pagas tres, y llevas cinco.', sfx=[(0.3, f'{AU}/sfx_glint.wav', 0.35)]),
         dict(key='B4', vo='B4', dur=vd('B4'), line='Y cada piedra te dura un año.'),
         dict(key='B5', vo='B5', dur=vd('B5'), line='Y la pagas cuando te llegue, con catorce días de garantía.', sfx=[(0.6, f'{AU}/sfx_scratch.wav', 0.3)]),
-        dict(key='B6', vo='K8', dur=vd('K8', 0.5), line='Paga dos y lleva tres: una para ti y dos para regalar. Pídelo hoy.',
-             sfx=[(0.38, f'{AU}/sfx_glint.wav', 0.3), (0.63, f'{AU}/sfx_glint.wav', 0.3)]),
+        # v2 (Camilo, 2-dic): el final dice 'paga 3 lleva 5' (la oferta del cuerpo), no el K8 'paga 2 lleva 3'
+        dict(key='B6', vo='K35', dur=vd('K35', 0.5), line='Paga tres y lleva cinco: una para cada uno en la casa. Pídelo hoy.',
+             sfx=[(0.3, f'{AU}/sfx_glint.wav', 0.3)]),
     ],
-    cta=dict(row='B6', delay=0.2, l1='PAGA 2 LLEVA 3', l2='Una para ti y dos para regalar'),
+    cta=dict(row='B6', delay=0.2, l1='PAGA 3 LLEVA 5', l2='Una para cada uno en casa'),
 )
 k2 = copy.deepcopy(base); k2['fmt'] = 'FOUNDER_K2'
-k2['body'][-1] = dict(key='B6', vo='K2', dur=vd('K2', 0.5), line='Regala algo que sí se usa todos los días: GEODA. Paga dos, lleva tres, y repártelas en Navidad.')
-k2['cta'] = dict(row='B6', delay=0.2, l1='REGALO DE NAVIDAD', l2='Paga 2 lleva 3')
+k2['body'][-1] = dict(key='B6', vo='K235', dur=vd('K235', 0.5), line='Regala algo que sí se usa todos los días: GEODA. Paga tres, lleva cinco, y repártelas en Navidad.')
+k2['cta'] = dict(row='B6', delay=0.2, l1='REGALO DE NAVIDAD', l2='Paga 3 lleva 5')
 
 def variant(cfg, hk):
     c = copy.deepcopy(cfg)
@@ -93,7 +94,7 @@ def build_shots(cfg, hk):
     if cfg['fmt'].endswith('K2'):
         sh['B6'] = [B.shot(T, f's47_b6nav_{dd:.2f}', XMAS, dd, z0=1.0, z1=1.12, fx=0.5, fy=0.62) + ([(320, 940, 880, 1620)],)]
     else:
-        sh['B6'] = [B.shot(T, f's47_b6k8_{dd:.2f}', CTA_K8, dd, z0=1.0, z1=1.03, fy=0.6) + ([(200, 640, 880, 1260)],)]
+        sh['B6'] = [B.shot(T, f's47_b6k35_{dd:.2f}', CTA_K8, dd, z0=1.0, z1=1.03, fy=0.6) + ([(260, 800, 820, 1260)],)]
     return sh
 
 if __name__ == '__main__':

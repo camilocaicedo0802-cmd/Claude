@@ -22,3 +22,10 @@
 - Costo: 8 imágenes US$0,51 + 30 s WAN US$2,25 + 10 s Kling US$0,71 = **US$3,47**.
 
 Montaje: composiciones (`endcard_anim.py` sobre `k47_mesa`: 5 GEODA y 3 con moños, ver `G/a407/tmp`) y `python3 build.py`.
+
+## v2 (2-dic) · corrección de Camilo
+- El final dice **"Paga tres y lleva cinco"** (la oferta del cuerpo) en las 4 versiones: HA/HB "Paga tres y lleva cinco: una para
+  cada uno en la casa. Pídelo hoy." con 5 GEODA reales (3 atrás, 2 adelante) en la mesa de la bodega y tarjeta "PAGA 3 LLEVA 5 /
+  Una para cada uno en casa"; HC/HD "Regala algo que sí se usa todos los días: Geóda. Paga tres, lleva cinco, y repártelas en
+  Navidad." con tarjeta "REGALO DE NAVIDAD / Paga 3 lleva 5". Voz Achird, misma voz y perfil (`vo/cierre.wav`, gemini-3.8).
+  STT: "Geoda" bien dicho. Lo demás igual. Sin costo de generación.

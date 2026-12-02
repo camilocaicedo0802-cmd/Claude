@@ -17,3 +17,8 @@
 
 Montaje: tapa al revés (`ffmpeg -i kit/broll/k_tapa_0.mp4 -vf reverse G/a408/tmp/tapa_rev.mp4`), 3D
 (`m3d/runjobs.sh out408 jobs_408.txt` con `m3d_a408.js` como `m3d/a408.js`) y `python3 build.py`.
+
+## v2 (2-dic) · corrección de Camilo
+- Sello de garantía (B5): el "14" ahora es **blanco sólido sobre fondo aguamarina** (el sello 3D del A3-07 dejaba el "4" hueco,
+  con el relleno del color del fondo). Escena nueva `sello` en `m3d_a408.js` (el número es texto plano blanco con sombra, no 3D
+  extruido). Lo demás igual. Sin costo.

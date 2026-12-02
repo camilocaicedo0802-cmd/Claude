@@ -21,14 +21,14 @@ BANO = f'{KIT}/producto/endcard_bano_anim.mp4'          # GEODA real en la repis
 GRIFO = f'{KIT}/broll/k_grifo_m_0.mp4'
 AXILA = f'{HF}/k_p10_axila_0.mp4'                      # aplicación en axila de mujer (A3-10; solo 0,2-2,2 s)
 CAL = f'{G}/m3d/out408/m3_a408_b2.mp4'
-SELLO14 = f'{G}/m3d/out79/m3_a307_b4.mp4'
+SELLO14 = f'{G}/m3d/out408/m3_a408_sello.mp4'   # v2: '14' blanco sólido sobre aguamarina (Camilo, 2-dic; el del A3-07 dejaba el 4 hueco)
 k = lambda n: f'{HF}/{n}_0.mp4'
 
 def vd(key, extra=0.0):
     return round(B.dur_of(f'{VO}/{key}_t.wav') + 0.12 + extra, 2)
 
 base = dict(
-    id='GEO_BOFU_A4_08', fmt='POV', version=1, tmp=TMP, out_dir=OUT, vo_dir=VO,
+    id='GEO_BOFU_A4_08', fmt='POV', version=2, tmp=TMP, out_dir=OUT, vo_dir=VO,
     min_face=50, ai_label=False, hook_text_until=3.0, music=f'{AU}/music_821.mp3', music_vol=0.09,
     hooks={
         'HA': dict(vo='HA', dur=vd('HA'), subs=False, text=('POV: tu único', 'desodorante del año'),
@@ -76,7 +76,7 @@ def build_shots(cfg, hk):
         'B2': lambda: [B.shot(T, f's48_b2_{d["B2"]:.2f}', CAL, d['B2'], ss=0.0, z0=1.0, z1=1.02) + ([(100, 520, 1000, 1500)],)],
         'B3': lambda: [B.shot(T, f's48_b3_{d["B3"]:.2f}', BANO, d['B3'], ss=0.5, z0=1.0, z1=1.05, fy=0.6)],
         'B4': lambda: [B.shot(T, f's48_b4_{d["B4"]:.2f}', k('k_a9_hd2'), d['B4'], ss=0.3, z0=1.0, z1=1.06, fy=0.55) + ([(330, 600, 760, 1420)],)],
-        'B5': lambda: [B.shot(T, f's48_b5_{d["B5"]:.2f}', SELLO14, d['B5'], ss=0.0, speed=round(2.0 / d['B5'], 3), z0=1.0, z1=1.03) + ([(80, 640, 1000, 1500)],)],
+        'B5': lambda: [B.shot(T, f's48_b5_{d["B5"]:.2f}', SELLO14, d['B5'], ss=0.0, z0=1.0, z1=1.03) + ([(80, 640, 1000, 1500)],)],
     }
     sh = {kk: f() for kk, f in sp.items() if kk in d and (kk == hk or not kk.startswith('H'))}
     dd = d['B6']
