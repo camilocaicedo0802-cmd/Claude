@@ -132,15 +132,17 @@ En los próximos ángulos: si hay pocos BOFU, agregar BOFU extra igual (guiones 
 | 1 | GEO-MOFU-A7-04 | ~~Faceless / motion graphics~~ → cambiar formato (regla 53) | 33 s | Envío a toda Colombia | Faceless/motion: gráficos sobre fotos reales (ref. `pipeline/motion_v3.py`). |
 | 2 | GEO-MOFU-A7-05 | Testimonio | 33 s | Se agota rápido | Testimonio generado: sin contar resultados como reales. |
 | 3 | GEO-BOFU-A7-06 | UGC con avatar IA | 18 s | Combo 2x para regalar | UGC: voz en off storytime, la avatar no mueve los labios (ref. `pipeline/build_a101_v2.py`). |
-| 4 | GEO-TOFU-A8-01 | UGC con avatar IA (storytime) | 36 s | 1 piedra te dura 1 año (ahorro) | UGC: voz en off storytime, la avatar no mueve los labios (ref. `pipeline/build_a101_v2.py`). |
-| 5 | GEO-TOFU-A8-02 | Estilo Pixar (3D) | 30 s | Navidad / regalo | Pixar: Geo (la piedra) diseñado a partir de fotos reales de la piedra (misma forma y color); frascos genéricos sin marca; cerrar con 2 s de producto real. |
+| ✓ | GEO-TOFU-A8-01 (hecho 2-dic; K7 1 año + alterno Navidad) | UGC con avatar IA (storytime) | 36 s | 1 piedra te dura 1 año (ahorro) | UGC: voz en off storytime, la avatar no mueve los labios (ref. `pipeline/build_a101_v2.py`). |
+| ✓ | GEO-TOFU-A8-02 (hecho 2-dic; K2 Navidad + alterno K3) | Estilo Pixar (3D) | 30 s | Navidad / regalo | Pixar: Geo (la piedra) diseñado a partir de fotos reales de la piedra (misma forma y color); frascos genéricos sin marca; cerrar con 2 s de producto real. |
 - **Voces sugeridas:** Pulcherrima (M) y Alnilam (H)
 
 ## Lote 11
 | # | Video | Formato | Duración | CTA | Nota |
 |---|---|---|---|---|---|
-| 1 | GEO-MOFU-A8-03 | Founder | 39 s | Llévala hoy | Founder: el brief dice que NO se inventa. Pedir a Camilo el video real del fundador o su autorización para clonar avatar y voz; sin eso, dejarlo pendiente. |
-| 2 | GEO-BOFU-A8-04 | Testimonio (recopilación de reseñas) | 24 s | Navidad / regalo | Reseñas: NO se inventan. Pedir a Camilo las reseñas reales antes de producirlo. |
+| 1 | GEO-MOFU-A8-03 (Camilo 2-dic: persona del equipo, la del A4-05; sin historia inventada) | Founder (adaptado) | 39 s | Llévala hoy | Founder: el brief dice que NO se inventa. Pedir a Camilo el video real del fundador o su autorización para clonar avatar y voz; sin eso, dejarlo pendiente. |
+| 2 | GEO-BOFU-A8-04 (Camilo 2-dic: cambia a UGC avatar H con voz en off; sin reseñas) | ~~Testimonio (recopilación de reseñas)~~ → UGC con avatar IA | 22 s | Navidad / regalo | Reseñas: NO se inventan. Guion en `brief_v2/guiones_bofu_extra.md`. |
+| ✓ | GEO-BOFU-A8-05 (extra, hecho 2-dic; K5 + alterno Navidad) | POV con producto real | 21-22 s | Paga contraentrega | Guion en `brief_v2/guiones_bofu_extra.md`; costo US$0 (todo reutilizado). |
+| 6 | GEO-BOFU-A8-06 (extra 2-dic; K8 + alterno Navidad) | Street interview | ~22 s | Combo 2x para regalar | Presentador + señora + joven con labios WAN; guion en `brief_v2/guiones_bofu_extra.md`. |
 | 3 | GEO-TOFU-A9-01 | UGC con avatar IA | 24 s | Envío a toda Colombia | UGC: voz en off storytime, la avatar no mueve los labios (ref. `pipeline/build_a101_v2.py`). |
 | 4 | GEO-TOFU-A9-02 | Podcast | 36 s | Black Friday | Podcast: WAN 3.0 con audio nativo, una toma larga por persona y su plano solo cuando habla (ref. `pipeline/build_a105.py`; se puede reutilizar `kit/personajes/podcast/`). |
 | 5 | GEO-MOFU-A9-03 | Demo de producto | 33 s | Navidad / regalo | Demo: producto real animado (ref. `pipeline/build_a102_v3.py`). |

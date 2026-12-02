@@ -176,13 +176,13 @@ graphics (regla 53), producto real al final.
 |---|---|---|
 | HA | Te regalaron una piedra de alumbre… y piensas que es cuento. | Manos abren un regalo con una GEODA |
 | HB | Tú, la primera vez que ves una piedra de desodorante. | Manos giran la GEODA, dudosas |
-| HC (K2) | Vas a regalar algo que nadie espera… y todos van a usar. | Manos envuelven una GEODA |
+| HC (K2) | Vas a regalar algo que nadie espera… y que todos van a usar. | Manos envuelven una GEODA |
 | HD (K2) | La cara de tu familia cuando abra esta piedra. | Manos ponen la GEODA con moño bajo el árbol |
 | B1 | La mojas… la pasas… y la dejas secar. | Grifo / aplicación |
-| B2 | Sin perfume, sin manchas en la ropa. | Camiseta clara limpia |
-| B3 | Y a las cinco de la tarde, todavía nada. | Reloj de pared / tarde en la oficina (manos) |
-| B4 | Tienes catorce días de garantía. | GEODA real en la mano |
-| CTA K5 | Pídela hoy: no pagas nada ahora, la pagas cuando te llegue. | Domicilio real |
+| B2 | Sin perfume, y sin manchas en la ropa. (no va en HC/HD) | Camisa clara limpia |
+| B3 | Y a las tres de la tarde, todavía nada. | Reloj de pared que marca las 3 (A1-09) |
+| B4 | Se llama GEODA, y tienes catorce días de garantía. | GEODA real en la mano |
+| CTA K5 | Pídela ya: no pagas nada ahora, la pagas cuando te llegue. | Domicilio real |
 | CTA K2 | Regala algo que sí se usa todos los días: GEODA. Paga dos, lleva tres, y repártelas en Navidad. | GEODA real con moño |
 
 ## GEO-BOFU-A8-06 · Street interview (presentador H + 2 personas) · ~22 s · CTA K8 Combo 2x · alterno K2 Navidad

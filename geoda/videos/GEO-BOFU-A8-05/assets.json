@@ -1,0 +1,110 @@
+{
+ "k_a9_hc": {
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a2188a-4102-751b-843c-b1a6ffc325af/03544b61-304b-4ad5-91b6-ee10e88644e2.mp4"
+  ],
+  "body": {
+   "prompt": "The two hands slowly lift the lid up and out of the frame, revealing the GEODA stick standing in the gift box; the Christmas tree lights twinkle softly in the background; very slow camera push-in. The GEODA stick keeps exactly the same shape and label and does not rotate. Realistic smartphone video.",
+   "image_url": "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a21888-f5e4-7e09-a4e1-50bdd38fb6ea/32f0307c-eec8-4fe4-b526-baff85df0e64.png",
+   "duration": 5,
+   "sound": "off",
+   "cfg_scale": 0.6
+  }
+ },
+ "k_u_b3": {
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a22070-6824-759d-85ec-e28827610f64/178b175f-4bfe-43a4-8878-dca7d958dcb3.mp4"
+  ],
+  "body": {
+   "prompt": "The hand lifts the GEODA stick a bit higher out of the box and tilts it slightly toward the window light, a soft glint on the clear cap; the other hand holds the box. Static camera. The GEODA stick keeps exactly the same shape and label and does not rotate. No faces ever enter the frame, only hands. Realistic smartphone video.",
+   "image_url": "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a2206f-be1a-7826-a3f1-1ec9d0137dd3/d41a8911-8222-4ec5-ba96-b4fa42889763.png",
+   "duration": 5,
+   "sound": "off",
+   "cfg_scale": 0.6
+  }
+ },
+ "k_u_hc": {
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a22070-696d-75b6-a47e-f1c30d570de0/03e8b256-3d0b-4eba-a21f-851df0f9c876.mp4"
+  ],
+  "body": {
+   "prompt": "The hands pull the red ribbon and the bow comes undone, the ribbon slides off the box; the Christmas tree lights twinkle softly in the background. Static camera. No faces ever enter the frame, only hands. Realistic smartphone video.",
+   "image_url": "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a2206f-c062-7865-a4b2-3e1e8fbf1bac/87c4454a-7a80-4b5e-a2f1-d2da54fdbf75.png",
+   "duration": 5,
+   "sound": "off",
+   "cfg_scale": 0.6
+  }
+ },
+ "k_p10_regalos": {
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a2258a-720b-7f7e-aa5e-9c8980a1f6f8/e667fc3d-7097-4420-9267-adc316ca4599.mp4"
+  ],
+  "body": {
+   "prompt": "First-person POV: the hands gently push the red gift box under the Christmas tree next to the others and adjust the gold ribbon; the tree lights twinkle softly; slight handheld camera movement. Realistic handheld smartphone video, natural motion.",
+   "image_url": "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a22589-9549-7bfc-9a89-636955ed120d/5fa4a9e2-b3af-4f54-9736-cc66e333dcd8.png",
+   "duration": 5,
+   "sound": "off",
+   "cfg_scale": 0.5
+  }
+ },
+ "k_j_camisa": {
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a2111d-70f2-7bdb-af4d-bb765f35b422/a716c77a-a6c1-487b-ad38-774b48c01413.mp4"
+  ],
+  "body": {
+   "prompt": "The hands calmly button the light blue shirt, one button and then the next, moving down the shirt. Realistic handheld first-person POV smartphone video, natural light, subtle handheld camera movement.",
+   "image_url": "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a2111b-b438-73f0-9220-33d7d7762fd0/2ebd3a97-0172-4796-9a5d-549dfb98a96a.png",
+   "duration": 3,
+   "sound": "off",
+   "cfg_scale": 0.6
+  }
+ },
+ "k_a9_b1": {
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a2188a-43a2-7383-b74e-e714264a56f5/f4def25b-62f7-41fa-9ae1-d0e0f46d7e8b.mp4"
+  ],
+  "body": {
+   "prompt": "The clock's second hand ticks forward; the man tugs the fabric of his shirt away from his armpit twice and discreetly fans it, uncomfortable. His face never enters the frame. Static camera, no zoom. Realistic smartphone video, afternoon office light.",
+   "image_url": "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a21888-f8ab-7195-868a-ebe2be31c993/7cab1dae-a6da-496f-a9cd-72a5639f0899.png",
+   "duration": 5,
+   "sound": "off",
+   "cfg_scale": 0.6
+  }
+ },
+ "k_a9_b2": {
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a2188a-478d-7bda-b1f9-43d932e1b1cb/1d2ec803-aea7-4610-8031-57051504611d.mp4"
+  ],
+  "body": {
+   "prompt": "Real handheld smartphone close-up by a window. The hand holds the GEODA stick steady and tilts it just a few degrees toward the window light, so a soft glint travels across the translucent crystal, as the camera slowly pushes in. The GEODA stick keeps exactly the same shape and label and does not rotate. Realistic smartphone video.",
+   "image_url": "https://d3snorpfx4xhv8.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/1c52a010-d162-47d5-a2bd-c265749b0eee.jpeg",
+   "duration": 5,
+   "sound": "off",
+   "cfg_scale": 0.6
+  }
+ },
+ "k_a9_dom": {
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a2188a-4639-7cd1-80ff-601d8433b9a1/3bbb7bc9-44fb-4e4d-89a7-270dfacd96e2.mp4"
+  ],
+  "body": {
+   "prompt": "The viewer's hands take the small box from the courier's hands and bring it slightly closer to the camera; the courier lets go and steps back. No faces ever enter the frame. Gentle handheld motion. The GEODA stick keeps exactly the same shape and label and does not rotate. Realistic smartphone video.",
+   "image_url": "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a21888-fbb0-709c-a999-337698b4bd04/d5134fb4-0031-4fac-a5fa-1514de33921f.png",
+   "duration": 5,
+   "sound": "off",
+   "cfg_scale": 0.6
+  }
+ },
+ "k_p10_axila": {
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a225b6-eb43-7664-ad7d-ce90d50f4772/66b43f1a-2042-4ef8-97b4-7f8f1b2cb757.mp4"
+  ],
+  "body": {
+   "prompt": "Her hand slowly glides the stick up and down over the clean underarm twice, the translucent crystal dome touching the skin. It is NOT a roll-on and NOT a cream: it leaves no residue at all, the skin stays completely clean, no white mark, no foam. The stick keeps its plain white back to the camera. Smooth realistic handheld smartphone video, soft light.",
+   "image_url": "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a225b6-6112-7da5-a826-80021c24d605/1d9118c8-5544-4172-b3f4-5589f25fc1ce.png",
+   "duration": 5,
+   "sound": "off",
+   "cfg_scale": 0.6
+  }
+ }
+}

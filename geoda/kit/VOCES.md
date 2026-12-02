@@ -52,6 +52,8 @@ Los personajes pueden cambiar entre videos; dentro de un video cada personaje co
 | Abuela (Pixar, M 72, paisa) · ref. `hf/g82_ref` | Gacrux (gemini-3.8-flash-tts) | cálida, pícara y segura | A8-02 |
 | Nico, el nieto (Pixar, H 16) · ref. `hf/g82_ref` | Puck (gemini-3.8-flash-tts) | burlón y luego tierno | A8-02 |
 | Narrador Pixar 'la piedra de la abuela' (H) | Alnilam (gemini-3.8-flash-tts) | cuento animado con humor y emoción | A8-02 |
+| Persona del equipo GEODA en la bodega (M, 36, Medellín; la del A4-05) · ref. `hf/g45_guest` | Kore (gemini-3.8-flash-tts; B3 y B5 de una 2.ª toma) | cálida y segura, complicidad con humor | A8-03 |
+| Voz interior POV 'te regalaron una piedra' (M, ~30, Bogotá) | Sulafat (gemini-3.1-flash-tts-preview; CTA de una 2.ª toma) | cómplice, con picardía y calma | A8-05 |
 
 Cada lote tiene dos voces sugeridas en LOTES.md (una M y una H).
 Agregar aquí cada personaje nuevo (y su voz) al crearlo, para que otros videos lo repitan igual.
