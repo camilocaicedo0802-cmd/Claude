@@ -1,0 +1,291 @@
+{
+ "g45_guest": {
+  "endpoint": "marketing-studio/image",
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a23405-d87f-77b7-b1f7-ffabe49b4be6/e5570e50-4e39-4acf-9fd2-0e3c3df1fb2a.png"
+  ],
+  "body": {
+   "resolution": "1k",
+   "aspect_ratio": "9:16",
+   "quality": "medium",
+   "enhance_prompt": false,
+   "prompt": "Photorealistic vertical 9:16 photo of a video podcast recording in the SAME cozy dark studio as the reference images (acoustic panels, warm lamps, shelves with books and plants, wooden table, black podcast microphones on arms). Warm light. The upper 35% of the frame shows the studio wall. No text, no logos except the product label. Medium close-up of a 36-year-old Colombian woman with a short dark-brown bob haircut, small gold earrings, a teal blouse, sitting at the wooden table with her podcast microphone on an arm in front of her chest (her mouth fully visible), looking slightly to the left toward the host who is off-camera, friendly and confident, lips closed. On the table in front of her, the white GEODA deodorant stick of the product reference stands upright with its label facing the camera. Her head in the vertical middle of the frame.",
+   "image_urls": [
+    "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a20f87-c2d4-78f1-abd4-89616e715059/faf6a7d9-e002-450e-a33f-a156f9e54e7d.png",
+    "https://d3snorpfx4xhv8.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/00cb1085-fa0c-4a03-a446-05649f4e916e.jpeg"
+   ]
+  }
+ },
+ "g45_two": {
+  "endpoint": "marketing-studio/image",
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a23405-d9d8-7e27-9c19-5089d36f7c30/5845879b-5eca-4b42-83ed-940132bfe16c.png"
+  ],
+  "body": {
+   "resolution": "1k",
+   "aspect_ratio": "9:16",
+   "quality": "medium",
+   "enhance_prompt": false,
+   "prompt": "Photorealistic vertical 9:16 photo of a video podcast recording in the SAME cozy dark studio as the reference images (acoustic panels, warm lamps, shelves with books and plants, wooden table, black podcast microphones on arms). Warm light. The upper 35% of the frame shows the studio wall. No text, no logos except the product label. Wide two-shot across the wooden table: the SAME bearded host as the second reference (same face, olive-green shirt) sits on the left and a 36-year-old Colombian woman with a short dark-brown bob haircut, small gold earrings, a teal blouse sits on the right, both with their podcast microphones, talking to each other; the white GEODA deodorant stick stands upright on the table between them, label to camera. Both heads in the middle of the frame, lips closed.",
+   "image_urls": [
+    "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a20f87-c2d4-78f1-abd4-89616e715059/faf6a7d9-e002-450e-a33f-a156f9e54e7d.png",
+    "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a20f88-7b3c-73a7-ae9e-4824e7e72de9/b1a175de-815c-4072-bd99-fb02907129e9.png"
+   ]
+  }
+ },
+ "g45_ha": {
+  "endpoint": "marketing-studio/image",
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a23405-db2b-712e-b691-e241a0671e4a/fc70537d-633e-4fd4-b8c5-19493ec0b070.png"
+  ],
+  "body": {
+   "resolution": "1k",
+   "aspect_ratio": "9:16",
+   "quality": "medium",
+   "enhance_prompt": false,
+   "prompt": "Photorealistic vertical 9:16 photo of a video podcast recording in the SAME cozy dark studio as the reference images (acoustic panels, warm lamps, shelves with books and plants, wooden table, black podcast microphones on arms). Warm light. The upper 35% of the frame shows the studio wall. No text, no logos except the product label. Wide two-shot: the SAME bearded host as the second reference (same face, olive-green shirt) on the left places a big glass hourglass with sand on the table right next to the white GEODA deodorant stick; a 36-year-old Colombian woman with a short dark-brown bob haircut, small gold earrings, a teal blouse on the right watches it with a smile, lips closed. Both heads in the middle of the frame.",
+   "image_urls": [
+    "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a20f87-c2d4-78f1-abd4-89616e715059/faf6a7d9-e002-450e-a33f-a156f9e54e7d.png",
+    "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a20f88-7b3c-73a7-ae9e-4824e7e72de9/b1a175de-815c-4072-bd99-fb02907129e9.png"
+   ]
+  }
+ },
+ "g45_hb": {
+  "endpoint": "marketing-studio/image",
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a23405-dc7d-7c3e-9352-3c480423590d/6164025c-45a9-48a7-abe1-e065eb2d5cd4.png"
+  ],
+  "body": {
+   "resolution": "1k",
+   "aspect_ratio": "9:16",
+   "quality": "medium",
+   "enhance_prompt": false,
+   "prompt": "Photorealistic vertical 9:16 photo of a video podcast recording in the SAME cozy dark studio as the reference images (acoustic panels, warm lamps, shelves with books and plants, wooden table, black podcast microphones on arms). Warm light. The upper 35% of the frame shows the studio wall. No text, no logos except the product label. Wide two-shot: the SAME bearded host as the second reference (same face, olive-green shirt) on the left leans forward holding a handheld microphone toward a 36-year-old Colombian woman with a short dark-brown bob haircut, small gold earrings, a teal blouse on the right, playful 'no excuses' interview moment; she smiles with her lips closed. The white GEODA stick stands on the table. Both heads in the middle of the frame.",
+   "image_urls": [
+    "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a20f87-c2d4-78f1-abd4-89616e715059/faf6a7d9-e002-450e-a33f-a156f9e54e7d.png",
+    "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a20f88-7b3c-73a7-ae9e-4824e7e72de9/b1a175de-815c-4072-bd99-fb02907129e9.png"
+   ]
+  }
+ },
+ "g45_hc": {
+  "endpoint": "marketing-studio/image",
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a23405-ddb5-79a2-a52d-833e263da15c/9c149388-441b-4b60-809f-91fe18a8d6bc.png"
+  ],
+  "body": {
+   "resolution": "1k",
+   "aspect_ratio": "9:16",
+   "quality": "medium",
+   "enhance_prompt": false,
+   "prompt": "Photorealistic vertical 9:16 photo of a video podcast recording in the SAME cozy dark studio as the reference images (acoustic panels, warm lamps, shelves with books and plants, wooden table, black podcast microphones on arms). Warm light. The upper 35% of the frame shows the studio wall. No text, no logos except the product label. Medium close-up of the SAME bearded host as the reference (same face, olive-green shirt) at the table with his podcast microphone, skeptical raised eyebrow, flipping through a small desk calendar with twelve monthly pages on the table, lips closed. His head in the vertical middle of the frame.",
+   "image_urls": [
+    "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a20f87-c2d4-78f1-abd4-89616e715059/faf6a7d9-e002-450e-a33f-a156f9e54e7d.png",
+    "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a20f88-7b3c-73a7-ae9e-4824e7e72de9/b1a175de-815c-4072-bd99-fb02907129e9.png"
+   ]
+  }
+ },
+ "g45_hd": {
+  "endpoint": "marketing-studio/image",
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a23405-df03-7d2d-8fd0-dc8581044ccd/0ec680de-d2f6-40f8-82b3-caad30cbf456.png"
+  ],
+  "body": {
+   "resolution": "1k",
+   "aspect_ratio": "9:16",
+   "quality": "medium",
+   "enhance_prompt": false,
+   "prompt": "Photorealistic vertical 9:16 photo of a video podcast recording in the SAME cozy dark studio as the reference images (acoustic panels, warm lamps, shelves with books and plants, wooden table, black podcast microphones on arms). Warm light. The upper 35% of the frame shows the studio wall. No text, no logos except the product label. Medium close-up of the SAME bearded host as the reference (same face, olive-green shirt) at the table with his podcast microphone, placing a small wrapped Christmas gift box with a red ribbon bow on the table next to the white GEODA deodorant stick, warm smile, lips closed. His head in the vertical middle of the frame.",
+   "image_urls": [
+    "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a20f87-c2d4-78f1-abd4-89616e715059/faf6a7d9-e002-450e-a33f-a156f9e54e7d.png",
+    "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a20f88-7b3c-73a7-ae9e-4824e7e72de9/b1a175de-815c-4072-bd99-fb02907129e9.png",
+    "https://d3snorpfx4xhv8.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/00cb1085-fa0c-4a03-a446-05649f4e916e.jpeg"
+   ]
+  }
+ },
+ "g45_host": {
+  "endpoint": "marketing-studio/image",
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a23409-2996-798c-84f7-20ec5b0bd5bd/c62c90f5-358a-4731-82fb-1f2252eba63c.png"
+  ],
+  "body": {
+   "resolution": "1k",
+   "aspect_ratio": "9:16",
+   "quality": "medium",
+   "enhance_prompt": false,
+   "prompt": "Photorealistic vertical 9:16 photo of a video podcast recording in the SAME cozy dark studio as the reference image (acoustic panels, warm lamps, shelves with books and plants, wooden table, black podcast microphones on arms). Warm light. The upper 35% of the frame shows the studio wall. No text, no logos. Medium close-up of the SAME man host of the reference image (about 34, short dark hair, trimmed beard, olive-green overshirt over a black t-shirt), sitting at the wooden table with his podcast microphone on an arm in front of his chest (his mouth fully visible), turned three-quarters and looking slightly to the right toward the female guest who is off-camera on the right, curious and engaged, lips closed. A glass of water on the table. His head in the vertical middle of the frame.",
+   "image_urls": [
+    "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a23405-d9d8-7e27-9c19-5089d36f7c30/5845879b-5eca-4b42-83ed-940132bfe16c.png"
+   ]
+  }
+ },
+ "g45_mesa": {
+  "endpoint": "marketing-studio/image",
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a23405-e036-717b-bb3b-419bd76c8355/e244f04f-e980-404a-a428-2fc821ca7880.png"
+  ],
+  "body": {
+   "resolution": "1k",
+   "aspect_ratio": "9:16",
+   "quality": "medium",
+   "enhance_prompt": false,
+   "prompt": "Photorealistic vertical 9:16 close-up of a warm wooden podcast table in a cozy dark studio, soft bokeh of warm lamps and shelves behind, two red satin ribbon bows lying on the table in the front, the middle of the table is empty and clean (space for products). Static shot, shallow depth of field. No text, no people, no products.",
+   "image_urls": [
+    "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a20f87-c2d4-78f1-abd4-89616e715059/faf6a7d9-e002-450e-a33f-a156f9e54e7d.png"
+   ]
+  }
+ },
+ "g45_ducha": {
+  "endpoint": "marketing-studio/image",
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a23405-e173-790c-8ca2-d495a0853779/c77fb7f8-6317-4d94-ad12-0e02d8fa8122.png"
+  ],
+  "body": {
+   "resolution": "1k",
+   "aspect_ratio": "9:16",
+   "quality": "medium",
+   "enhance_prompt": false,
+   "prompt": "Photorealistic vertical 9:16 close-up of a modern bathroom shower with white tiles: water pours down from the rain shower head and splashes on a small built-in tile shelf, steam, droplets everywhere, the shelf is wet. No products, no people, no text."
+  }
+ },
+ "g45_bow": {
+  "endpoint": "marketing-studio/image",
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a2340b-97f2-757d-9fe0-421767686aa2/1716e3fa-fad9-48bb-9f65-6de8a159400a.png"
+  ],
+  "body": {
+   "resolution": "1k",
+   "aspect_ratio": "1:1",
+   "quality": "medium",
+   "enhance_prompt": false,
+   "prompt": "Product photo of a single small red satin ribbon gift bow with two short tails, seen from the front and slightly above, soft warm studio light, realistic satin sheen. Isolated on a flat, evenly lit pure chroma-key green background (#00FF00), no shadow on the background, nothing else in the frame, no text."
+  }
+ },
+ "w45_ha": {
+  "endpoint": "alibaba/wan-3.0/reference-to-video",
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a2340a-a624-77ce-b596-6c193ca007a0/bf529ab4-f1f6-4c7a-ba79-64235188a7ec.mp4"
+  ],
+  "body": {
+   "prompt": "Realistic video podcast recording in a warm cozy studio, static camera on a tripod, the same framing as the reference image. The man host on the left speaks exactly the words of the provided audio with his lips perfectly synced to every syllable, and keeps his lips completely closed during every silence. Natural expressive face, small natural head movements and blinks, like a real podcast host. The microphone stays below his mouth so his mouth is always visible. The woman guest on the right only listens with her lips closed the whole time: she never speaks and never opens her mouth, she just smiles slightly and nods. No text, no subtitles. The white GEODA stick on the table keeps exactly the same shape and label. At the start he firmly sets the big hourglass down on the table next to the GEODA stick, the sand starts falling, then he turns toward the camera with a curious, slightly challenging look and raises his eyebrows on the final question.",
+   "image_urls": [
+    "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a23405-db2b-712e-b691-e241a0671e4a/fc70537d-633e-4fd4-b8c5-19493ec0b070.png"
+   ],
+   "audio_urls": [
+    "https://d3snorpfx4xhv8.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/f20b60f0-11af-4ef5-be63-231e366d93f5.wav"
+   ],
+   "duration": 4,
+   "resolution": "720p"
+  }
+ },
+ "w45_hb": {
+  "endpoint": "alibaba/wan-3.0/reference-to-video",
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a2340a-a769-72df-b9ee-20985a4bf54a/a418b7b7-dfef-468a-8374-52418e52d4ed.mp4"
+  ],
+  "body": {
+   "prompt": "Realistic video podcast recording in a warm cozy studio, static camera on a tripod, the same framing as the reference image. The man host on the left speaks exactly the words of the provided audio with his lips perfectly synced to every syllable, and keeps his lips completely closed during every silence. Natural expressive face, small natural head movements and blinks, like a real podcast host. The microphone stays below his mouth so his mouth is always visible. The woman guest on the right only listens with her lips closed the whole time: she never speaks and never opens her mouth, she just smiles slightly and nods. No text, no subtitles. The white GEODA stick on the table keeps exactly the same shape and label. He holds the handheld microphone toward the guest, looks at the camera and then at her with a direct, playful 'no beating around the bush' attitude.",
+   "image_urls": [
+    "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a23405-dc7d-7c3e-9352-3c480423590d/6164025c-45a9-48a7-abe1-e065eb2d5cd4.png"
+   ],
+   "audio_urls": [
+    "https://d3snorpfx4xhv8.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/3e581fb6-af90-4e9f-82ff-e6e3da458c33.wav"
+   ],
+   "duration": 4,
+   "resolution": "720p"
+  }
+ },
+ "w45_hc": {
+  "endpoint": "alibaba/wan-3.0/reference-to-video",
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a2340a-a8a9-72c2-a1fa-8a0edb7ebf04/95473521-9153-4451-99a0-76037fa27527.mp4"
+  ],
+  "body": {
+   "prompt": "Realistic video podcast recording in a warm cozy studio, static camera on a tripod, the same framing as the reference image. The man host speaks exactly the words of the provided audio with his lips perfectly synced to every syllable, and keeps his lips completely closed during every silence. Natural expressive face, small natural head movements and blinks, like a real podcast host. The microphone stays below his mouth so his mouth is always visible. No text, no subtitles. The white GEODA stick on the table keeps exactly the same shape and label. He flips the pages of the small desk calendar with one hand, shakes his head slightly in disbelief and looks at the camera, skeptical and amused.",
+   "image_urls": [
+    "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a23405-ddb5-79a2-a52d-833e263da15c/9c149388-441b-4b60-809f-91fe18a8d6bc.png"
+   ],
+   "audio_urls": [
+    "https://d3snorpfx4xhv8.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/d2dbab0d-f1e2-4235-b117-cd73842bace0.wav"
+   ],
+   "duration": 4,
+   "resolution": "720p"
+  }
+ },
+ "w45_hd": {
+  "endpoint": "alibaba/wan-3.0/reference-to-video",
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a2340a-a9e1-71c3-a84c-18a22ccabecb/ef87069f-64e6-4f52-a736-6005070ba71d.mp4"
+  ],
+  "body": {
+   "prompt": "Realistic video podcast recording in a warm cozy studio, static camera on a tripod, the same framing as the reference image. The man host speaks exactly the words of the provided audio with his lips perfectly synced to every syllable, and keeps his lips completely closed during every silence. Natural expressive face, small natural head movements and blinks, like a real podcast host. The microphone stays below his mouth so his mouth is always visible. No text, no subtitles. The white GEODA stick on the table keeps exactly the same shape and label. He finishes placing the wrapped gift box with the red bow next to the GEODA stick, then looks up at the camera with a warm, festive smile.",
+   "image_urls": [
+    "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a23405-df03-7d2d-8fd0-dc8581044ccd/0ec680de-d2f6-40f8-82b3-caad30cbf456.png"
+   ],
+   "audio_urls": [
+    "https://d3snorpfx4xhv8.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/bc2b3e01-3489-4060-9a26-818aa4efcefb.wav"
+   ],
+   "duration": 4,
+   "resolution": "720p"
+  }
+ },
+ "w45_host": {
+  "endpoint": "alibaba/wan-3.0/reference-to-video",
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a2340a-ab2e-7f02-bf32-0723e57f9456/ac28ecac-663d-4434-ac75-ed8e48a8f1ca.mp4"
+  ],
+  "body": {
+   "prompt": "Realistic video podcast recording in a warm cozy studio, static camera on a tripod, the same framing as the reference image. The man host, turned toward the guest who is off-camera on the right, speaks exactly the words of the provided audio with his lips perfectly synced to every syllable, and keeps his lips completely closed during every silence. Natural expressive face, small natural head movements and blinks, like a real podcast host. The microphone stays below his mouth so his mouth is always visible. No text, no subtitles. The white GEODA stick on the table keeps exactly the same shape and label. He talks to the guest off-camera on the right, never to the camera. First direct and curious, then on the short second question he raises his eyebrows, skeptical, and on the last question he tilts his head, doubtful and honest.",
+   "image_urls": [
+    "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a23409-2996-798c-84f7-20ec5b0bd5bd/c62c90f5-358a-4731-82fb-1f2252eba63c.png"
+   ],
+   "audio_urls": [
+    "https://d3snorpfx4xhv8.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/929cf7b4-c700-4720-a8bb-dc6363f63b12.wav"
+   ],
+   "duration": 7,
+   "resolution": "720p"
+  }
+ },
+ "w45_guest": {
+  "endpoint": "alibaba/wan-3.0/reference-to-video",
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a2340a-ac6e-7c48-be8e-1c40e71d505d/64795eaa-a3ee-488b-89b2-f49f8a06c8ad.mp4"
+  ],
+  "body": {
+   "prompt": "Realistic video podcast recording in a warm cozy studio, static camera on a tripod, the same framing as the reference image. The woman sits turned three-quarters toward the left of the frame; the host sits off-camera on the left. She speaks exactly the words of the provided audio with her lips perfectly synced to every syllable, and keeps her lips completely closed during every silence. Natural expressive face, small natural head movements, blinks and relaxed hand gestures, like a real podcast guest from the brand team. The microphone stays in front of her chest below her mouth so her mouth is always visible. No text, no subtitles. The white GEODA stick keeps exactly the same shape and label. She talks to the host on the left, calm and confident. In the first silence she picks up the white GEODA stick from the table and holds it up next to her face while she says the second sentence, and on the last sentence she points at the camera with a friendly smile.",
+   "image_urls": [
+    "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a23405-d87f-77b7-b1f7-ffabe49b4be6/e5570e50-4e39-4acf-9fd2-0e3c3df1fb2a.png"
+   ],
+   "audio_urls": [
+    "https://d3snorpfx4xhv8.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/0273b44f-195e-4681-bd05-52e8040d39eb.wav"
+   ],
+   "duration": 8,
+   "resolution": "720p"
+  }
+ },
+ "k45_ducha": {
+  "endpoint": "kling-video/v3.0/std/image-to-video",
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a2340a-adb4-72cb-9adf-cabf20a6faab/f8d71bd0-6443-47c3-a126-bd43e3c84836.mp4"
+  ],
+  "body": {
+   "prompt": "Static camera. Water keeps falling from the rain shower head in a steady stream, droplets splashing on the tiles and the bench, steam slowly rising. Realistic bathroom, no people, no text.",
+   "image_url": "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a23405-e173-790c-8ca2-d495a0853779/c77fb7f8-6317-4d94-ad12-0e02d8fa8122.png",
+   "duration": 5,
+   "sound": "off",
+   "cfg_scale": 0.6
+  }
+ },
+ "k45_mesa": {
+  "endpoint": "kling-video/v3.0/std/image-to-video",
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a2340a-aee0-74aa-bec3-97cd3ec1711f/e97963c0-0d50-4088-b610-b3948f837934.mp4"
+  ],
+  "body": {
+   "prompt": "Static camera on a tripod. Empty podcast studio, the warm lamps in the background flicker softly, the red ribbon bows on the table move very slightly, dust particles float in the warm light. Nothing else changes, no people, no text.",
+   "image_url": "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a23405-e036-717b-bb3b-419bd76c8355/e244f04f-e980-404a-a428-2fc821ca7880.png",
+   "duration": 5,
+   "sound": "off",
+   "cfg_scale": 0.6
+  }
+ }
+}

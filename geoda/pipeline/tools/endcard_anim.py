@@ -21,6 +21,9 @@ if tube:   # solo el tubo, con borde suave donde estaba la tapa
     a[:, 252:] = (a[:, 252:] * np.linspace(1, 0, a.shape[1] - 252)[None, :]).astype(np.uint8)
     prod.putalpha(Image.fromarray(a)); prod = prod.crop(prod.getbbox())
 prod = ImageEnhance.Brightness(prod.resize((int(prod.width * ph / prod.height), ph), Image.LANCZOS)).enhance(1.02)
+if os.environ.get('EC_TINT'):   # tinte del producto para fondos de luz cálida (ej. '1.0,0.93,0.82' = multiplicar R,G,B)
+    _k = [float(v) for v in os.environ['EC_TINT'].split(',')]; _a = prod.getchannel('A')
+    prod = Image.merge('RGB', [c.point(lambda v, m=m: min(255, int(v * m))) for c, m in zip(prod.convert('RGB').split(), _k)]).convert('RGBA'); prod.putalpha(_a)
 xs = xs or [W // 2 - 10]
 A = prod.getchannel('A')
 # capa fija (en coordenadas del fondo, la cámara del fondo no se mueve): sombra + reflejo + producto(s)
