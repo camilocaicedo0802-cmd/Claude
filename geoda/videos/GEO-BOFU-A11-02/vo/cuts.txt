@@ -4,3 +4,4 @@ B2 36.49-39.53, B3 43.33-45.35, B4a 49.13-50.27, B4b 50.60-52.70, B5 56.59-58.28
 La primera toma (gemini-3.8-flash-tts, ritmo ágil) quedó muy rápida (el Hook A daba 15 s, menos del mínimo BOFU) y al regrabar
 la cuota diaria del 3.8 ya estaba agotada (10 peticiones/día): todo el video va con el 3.1 (regla 47), sin mezclar modelos.
 Verificación de frases: tools/verify_lines.py con gemini-3.5-transcribe / gemini-3.5-flash (los modelos habituales estaban sin cupo).
+v2: vo_v2.wav (gemini-3.1-flash-tts-preview, Sadachbia, 16,1 s): K8 0.33-6.90, K2 7.71-15.69 (paga 3, lleva 5). K8/K2 de la v1 en v1/.

@@ -70,18 +70,22 @@ export const S = {
       fx(t, 0.33, 0, 1.6, 0.5); rig(t, { orb0: 0.28, orb: 0.07, drift: -0.04, push: 0.35, ty: 1.9, tx: 0, lift: 1.0 });
     };
   },
-  async b4(ctx, d) {   // sello 3D de 14 días que gira y se clava junto a la GEODA (etiqueta completa en cuadro)
+  async b4(ctx, d) {   // sello de 14 días que gira y se clava junto a la GEODA (etiqueta completa en cuadro)
+    // v2 (Camilo): la cara del sello es plana, fondo aguamarina con '14' y 'DÍAS DE GARANTÍA' en blanco (text3D dejaba el 4
+    // con huecos de otro color) y sin confeti por delante del número.
     const { scene } = ctx; scene.background = L.gradientTexture(bath); const ped = pedestal(C.teal); ped.position.x = 0.72; scene.add(ped); const g = await L.makeGeoda(2.2); g.position.set(0.72, 0.56, 0); scene.add(g);
-    const seal = new THREE.Group(); const disc = new THREE.Mesh(new THREE.CylinderGeometry(1, 1, 0.24, 64), new THREE.MeshPhysicalMaterial({ color: C.teal, roughness: 0.3, clearcoat: 1 }));
+    const AQUA = '#19b8ae';
+    const seal = new THREE.Group(); const disc = new THREE.Mesh(new THREE.CylinderGeometry(1, 1, 0.24, 64), new THREE.MeshStandardMaterial({ color: AQUA, roughness: 0.6 }));
     disc.rotation.x = Math.PI / 2; seal.add(disc); const rim = new THREE.Mesh(new THREE.TorusGeometry(1, 0.08, 16, 64), new THREE.MeshPhysicalMaterial({ color: C.yel, metalness: 0.4, roughness: 0.25, clearcoat: 1 })); seal.add(rim);
-    const n = L.text3D('14', 0.62, 0xffffff, 0.16, 0x0d6f6a); n.position.set(0, 0.12, 0.14); seal.add(n);
-    const face = new THREE.Mesh(new THREE.PlaneGeometry(1.62, 0.42), new THREE.MeshBasicMaterial({ map: canvasTex(512, 144, (c, W, H) => { c.fillStyle = '#ffd23f'; c.textAlign = 'center'; c.textBaseline = 'middle'; fitText(c, 'DÍAS DE GARANTÍA', W - 24, 70); c.fillText('DÍAS DE GARANTÍA', W / 2, H / 2 + 3); }), transparent: true }));
-    face.position.set(0, -0.48, 0.14); seal.add(face); seal.traverse(o => o.castShadow = true); seal.scale.setScalar(0.86); scene.add(seal);
-    const fx = burstFX(scene, 34, 51, [C.yel, C.teal, 0xffffff]); const rig = camRig(ctx);
+    const face = new THREE.Mesh(new THREE.CircleGeometry(0.95, 64), new THREE.MeshBasicMaterial({ map: canvasTex(1024, 1024, (c, W, H) => {
+      c.fillStyle = AQUA; c.fillRect(0, 0, W, H); c.fillStyle = '#ffffff'; c.textAlign = 'center'; c.textBaseline = 'middle';
+      c.font = '900 500px GeodaFont'; c.fillText('14', W / 2, H * 0.42); fitText(c, 'DÍAS DE GARANTÍA', W * 0.74, 96); c.fillText('DÍAS DE GARANTÍA', W / 2, H * 0.745); }) }));
+    face.position.z = 0.125; seal.add(face); seal.traverse(o => o.castShadow = true); scene.add(seal);
+    const upd = L.floaters(scene, 14, 53); const rig = camRig(ctx);
     return t => {
-      const u = clamp((t - 0.05) / 0.45); seal.scale.setScalar(Math.max(1e-3, 0.86 * (0.35 + 0.65 * back(u)))); seal.rotation.set(0.2 * Math.sin(t * 2), (1 - easeOut(u)) * Math.PI * 2 + 0.25 * Math.sin(t * 1.6), 0.08 * Math.sin(t * 2.5));
-      seal.position.set(-0.78, 2.3 + 0.08 * Math.sin(t * 2.2), 0.6); fx(t, 0.45, -0.78, 2.3, 0.8); g.rotation.y = -0.08 + 0.16 * Math.sin(t * 1.2);
-      rig(t, { orb0: 0.25, orb: 0.06, drift: -0.03, push: 0.3, ty: 2.3, tx: 0, lift: 0.7, dist: 13.6 });
+      const u = clamp((t - 0.05) / 0.45); seal.scale.setScalar(Math.max(1e-3, 0.86 * (0.35 + 0.65 * back(u)))); seal.rotation.set(0.12 * Math.sin(t * 2), (1 - easeOut(u)) * Math.PI * 2 + 0.2 * Math.sin(t * 1.6), 0.06 * Math.sin(t * 2.5));
+      seal.position.set(-0.78, 2.3 + 0.08 * Math.sin(t * 2.2), 0.6); g.rotation.y = -0.08 + 0.16 * Math.sin(t * 1.2);
+      upd(t); rig(t, { orb0: 0.25, orb: 0.06, drift: -0.03, push: 0.3, ty: 2.3, tx: 0, lift: 0.7, dist: 13.6, shake: [0.45, 0.1] });
     };
   },
   async hd(ctx, d) {   // Navidad: cinco regalos se abren uno por uno y de cada uno sube una GEODA

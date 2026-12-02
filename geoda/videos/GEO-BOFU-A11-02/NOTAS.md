@@ -27,3 +27,17 @@
 Montaje: `cp m3d_a112.js <trabajo>/m3d/a112.js`; jobs de `jobs.txt` (`{"mod":"a112","scene":"<ha|b1|b2|b3|b4|hd>","dur":…}`) con
 `runjobs.sh <trabajo>/m3d/out112`; `python3 tools/assets.py fetch assets.json <trabajo>/hf`; rehacer `tmp/hb_slow.mp4`, `tmp/k8_ec_bow.mp4`
 y `tmp/xmas_ec_bow.mp4` (comandos arriba y en las notas del A11-01); `python3 build.py` y `python3 pipeline/tools/loud14.py`.
+
+## v2 (2-dic) · correcciones de Camilo
+- **Una sola oferta en todo el video**: el cierre ya no dice "paga 2 y lleva 3" (K8 y K2 del brief), sino **"paga 3, lleva 5"**,
+  igual que el cuerpo. Frases nuevas (misma voz Sadachbia y mismo modelo gemini-3.1-flash-tts-preview, `vo/frases_v2.txt`):
+  "Paga tres y lleva cinco: una para ti y cuatro para tu familia. Pídelo hoy." y "Regala algo que sí se usa todos los días:
+  GEODA. Paga tres, lleva cinco, y reparte en Navidad." Verificadas con transcripción; tono 176 / 174 Hz (cierre v1: 170 Hz).
+  Tarjetas: "PAGA 3 LLEVA 5 · Para toda la familia" y "REGALO DE NAVIDAD · Paga 3 lleva 5". Las frases de la v1 quedan en `vo/v1/`.
+- Cierres con **cinco GEODA reales**: `endcard_anim.py <fondo> <salida> 8 390 1600 132,336,540,744,948 tubo` sobre el baño del
+  kit (`tmp/k8_ec5.mp4`) y sobre la sala con árbol (`EC_TINT=1.0,0.96,0.9`, + moño de 84 px en y=1262 sobre cada una,
+  `tmp/xmas_ec5_bow.mp4`).
+- **Sello de 14 días** (`m3d_a112.js`, escena b4): la cara es plana, fondo aguamarina con "14" y "DÍAS DE GARANTÍA" en blanco,
+  sin brillo y sin confeti por delante. Antes el "14" era `text3D` y el 4 salía con huecos de otro color. OJO: el sello del
+  A3-07 (`m3d_a307.js`, b4) usa ese mismo `text3D`.
+- Duración v2: Hook A 19,9 s · B 23,5 s · C 23,8 s · D 22,6 s. Sin costo adicional (voz y 3D gratis; mismos clips).

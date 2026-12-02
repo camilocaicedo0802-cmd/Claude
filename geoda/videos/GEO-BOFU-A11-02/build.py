@@ -1,5 +1,7 @@
 #!/usr/bin/env python3
-"""GEO-BOFU-A11-02 · UGC con avatar IA (familia) · ~19-24 s · CTA principal K8 'Paga 2 lleva 3' + alterno K2 Navidad (1-24 dic).
+"""GEO-BOFU-A11-02 · UGC con avatar IA (familia) · ~20-24 s · v2 · cierre 'Paga 3 lleva 5' + alterno Navidad (1-24 dic).
+v2 (Camilo, 2-dic): UNA SOLA OFERTA en todo el video. El cierre ya no dice 'paga 2 y lleva 3' (K8/K2 del brief) sino 'paga 3,
+lleva 5', igual que el cuerpo, con cinco GEODA reales en pantalla; y el sello de 14 días va en blanco sobre aguamarina.
 SIN PRECIOS (Camilo, 2-dic): la fila '$139.990: menos de $28.000 por piedra' va como 'Y cada piedra te dura un año'.
 Menores siempre vestidos, sin planos del cuerpo. Sin rótulo IA.
 Voz en off: Julián, papá (H), Gemini TTS gemini-3.1-flash-tts-preview (la cuota diaria del 3.8 se agotó: respaldo de la regla 47,
@@ -9,7 +11,7 @@ El brief repite el hook A en el primer plano (HA = B1): en HA no va B1 (regla 38
 las cinco piedras; con B1 el video pasaba de 24 s).
 Planos: familia (Kling 3.0 Turbo: hook B, entrega en la puerta, 'nadie comparte', hook C) e insertos 3D (regla 49, m3d_a112.js:
 cinco piedras con nombre, paga 3 lleva 5, anillo de 12 meses, sello de 14 días, regalos de Navidad).
-Cierres con producto REAL: tres GEODA (dos con moño) en el baño / GEODA con moño junto al árbol."""
+Cierres con producto REAL: cinco GEODA en el baño / cinco GEODA con moño junto al árbol."""
 import os, sys, copy
 G = os.environ.get('GEODA_WORK') or open(os.path.expanduser('~/.geoda_work')).read().strip()
 sys.path.insert(0, G)
@@ -19,15 +21,15 @@ OUT = f'{G}/geo_bofu_a11_02'; TMP = f'{OUT}/tmp'; os.makedirs(TMP, exist_ok=True
 HF, AU, VO = f'{G}/hf', f'{G}/audio', f'{AQUI}/vo'
 M3 = f'{G}/m3d/out112'                         # m3d_a112.js (jobs.txt)
 HBS = f'{TMP}/hb_slow.mp4'                     # k12_hb 0-2,72 s a 0,75x con interpolación (después sonríen con dientes); ver NOTAS.md
-K8 = f'{TMP}/k8_ec_bow.mp4'                    # baño animado del kit + 3 GEODA reales (endcard_anim.py ... tubo) + 2 moños
-XMAS = f'{TMP}/xmas_ec_bow.mp4'                # cierre de Navidad (el mismo del A11-01)
+K8 = f'{TMP}/k8_ec5.mp4'                       # baño animado del kit + 5 GEODA reales (endcard_anim.py ... tubo); ver NOTAS.md
+XMAS = f'{TMP}/xmas_ec5_bow.mp4'               # sala con árbol (k_p_xmas del A2-02) + 5 GEODA reales + 5 moños
 
 def vd(k, extra=0.0):
     return round(B.dur_of(f'{VO}/{k}_t.wav') + 0.12 + extra, 2)
 
 TH = lambda *ts: [(x, f'{AU}/sfx_thud.wav', 0.35) for x in ts]
 base = dict(
-    id='GEO_BOFU_A11_02', fmt='UGC', version=1, tmp=TMP, out_dir=OUT, vo_dir=VO,
+    id='GEO_BOFU_A11_02', fmt='UGC', version=2, tmp=TMP, out_dir=OUT, vo_dir=VO,
     min_face=50, ai_label=False, hook_text_until=3.0, music=f'{AU}/music_847.mp3', music_vol=0.08,
     hooks={
         'HA': dict(vo='HA', dur=vd('HA'), subs=False, hook_maxw=760, text=('Una piedra para cada uno', 'en la casa'),
@@ -49,16 +51,16 @@ base = dict(
         dict(key='B4', vo='B4a', dur=vd('B4a'), line='Pagas cuando te llegue,'),
         dict(key='B4b', vo='B4b', dur=vd('B4b'), line='y tienes catorce días de garantía.', sfx=TH(0.45)),
         dict(key='B5', vo='B5', dur=vd('B5'), line='Nadie tiene que compartir.', sub_y=1190, sub_cx=620),   # subtítulo a la derecha: no tapa a la hermana
-        dict(key='B6', vo='K8', dur=vd('K8', 0.5), line='Paga dos y lleva tres: una para ti y dos para regalar. Pídelo hoy.',
+        dict(key='B6', vo='K8', dur=vd('K8', 0.5), line='Paga tres y lleva cinco: una para ti y cuatro para tu familia. Pídelo hoy.',
              sfx=[(0.3, f'{AU}/sfx_chime.wav', 0.25)]),
     ],
-    cta=dict(row='B6', delay=0.2, l1='PAGA 2 LLEVA 3', l2='Para ti y para regalar'),
+    cta=dict(row='B6', delay=0.2, l1='PAGA 3 LLEVA 5', l2='Para toda la familia'),
 )
 ha = copy.deepcopy(base); ha['body'] = [r for r in ha['body'] if r['key'] != 'B1']      # regla 38: la frase va solo en el hook
 k2 = copy.deepcopy(base); k2['fmt'] = 'UGC_K2'
-k2['body'][-1] = dict(key='B6', vo='K2', dur=vd('K2', 0.3), line='Regala algo que sí se usa todos los días: GEODA. Paga dos, lleva tres, y reparte en Navidad.',
+k2['body'][-1] = dict(key='B6', vo='K2', dur=vd('K2', 0.3), line='Regala algo que sí se usa todos los días: GEODA. Paga tres, lleva cinco, y reparte en Navidad.',
                       sfx=[(0.3, f'{AU}/sfx_chime.wav', 0.25)])
-k2['cta'] = dict(row='B6', delay=0.2, l1='REGALO DE NAVIDAD', l2='Paga 2 lleva 3')
+k2['cta'] = dict(row='B6', delay=0.2, l1='REGALO DE NAVIDAD', l2='Paga 3 lleva 5')
 hd = copy.deepcopy(k2); hd['body'] = [r for r in hd['body'] if r['key'] != 'B1']         # el hook D ya muestra las cinco piedras
 
 def build_shots(cfg, hk):
@@ -82,9 +84,9 @@ def build_shots(cfg, hk):
     }
     dd = cfg['body'][-1]['dur']
     if cfg['fmt'].endswith('K2'):
-        sh['B6'] = [B.shot(T_, f's12_b6nav_{dd:.2f}', XMAS, dd, z0=1.0, z1=1.12, fx=0.5, fy=0.62) + ([(320, 940, 880, 1620)],)]
+        sh['B6'] = [B.shot(T_, f's12_b6nav5_{dd:.2f}', XMAS, dd, z0=1.0, z1=1.04, fx=0.5, fy=0.75) + ([(20, 1180, 1060, 1630)],)]
     else:
-        sh['B6'] = [B.shot(T_, f's12_b6k8_{dd:.2f}', K8, dd, z0=1.0, z1=1.08, fx=0.5, fy=0.7) + ([(120, 1040, 930, 1640)],)]
+        sh['B6'] = [B.shot(T_, f's12_b6k8x5_{dd:.2f}', K8, dd, z0=1.0, z1=1.04, fx=0.5, fy=0.75) + ([(20, 1180, 1060, 1630)],)]
     return sh
 
 if __name__ == '__main__':
