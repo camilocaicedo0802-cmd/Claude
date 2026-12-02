@@ -1,0 +1,6 @@
+# AUDIO PROFILE: Nieto adolescente (personaje animado)
+## Muchacho colombiano de 16 años, de Bogotá, personaje de una película animada familiar. Habla con su abuela.
+
+### DIRECTOR'S NOTES
+Estilo: voz completamente natural y humana de adolescente. En la primera frase, burlón y cariñoso, un poco displicente; en la segunda, sorprendido y tierno, rendido, con una sonrisa. Nunca robótica ni artificial.
+Acento: bogotano juvenil.

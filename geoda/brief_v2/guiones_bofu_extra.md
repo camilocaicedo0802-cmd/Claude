@@ -131,3 +131,71 @@ El brief pide fundador real o clon con consentimiento y rótulo; sin ese materia
 | B4 | Y lo pagas cuando te llegue, con catorce días de garantía. | Domicilio con la caja |
 | CTA K8 | Paga dos y lleva tres: una para ti y dos para regalar. Pídelo hoy. | Producto real (3 GEODA, 2 con moño) |
 | CTA K2 | Regala algo que sí se usa todos los días: GEODA. Paga dos, lleva tres, y repártelas en Navidad. | GEODA real con moño junto al árbol |
+
+# A8 · "Antes creía que era cuento" (pedido de Camilo, 2-dic)
+Decisiones de Camilo: A8-03 lo hace una persona del equipo (sin historia personal inventada, nunca "fundador"); A8-04 cambia de
+formato (las reseñas reales no están: no se inventa ninguna); se agregan 2 BOFU extra (A8-05 y A8-06). Sin precios, sin motion
+graphics (regla 53), producto real al final.
+
+## GEO-MOFU-A8-03 · Persona del equipo de GEODA (M, la del A4-05) en la bodega · ~33 s · CTA K3 Llévala hoy · alterno K2 Navidad
+| Parte | Voz | Visual |
+|---|---|---|
+| HA | Muchos nos dicen que pensaban que la piedra era cuento. | Ella con una piedra vieja agrietada en una mano y GEODA en la otra |
+| HB | ¿La piedra de alumbre es cuento? Te cuento lo que vemos todos los días. | Ella abre una caja de pedidos y saca una GEODA |
+| HC (K2) | En diciembre nos llegan muchos mensajes de gente que la va a regalar. | Ella le pone un moño a una GEODA entre las cajas |
+| HD (K2) | La pregunta que más nos hacen: ¿de verdad funciona? | Ella lee mensajes en el celular y mira a cámara |
+| B1 | Muchos nos escriben: "yo pensaba que la piedra era cuento". | A cámara |
+| B2 | Y casi siempre es lo mismo: la usaban seca. | Piedra seca con X |
+| B3 | Por eso GEODA viene con instrucciones claras. | Muestra el empaque |
+| B4 | Piedra mineral, sin perfume. | A cámara con la piedra |
+| B5 | Se moja la piedra, no la axila. | Moja la piedra |
+| B6 | Es un cosmético con notificación sanitaria INVIMA. | Empaque; texto NSOC41318-25CO |
+| B7 | Hoy la enviamos a toda Colombia. | Cajas listas para despacho |
+| B8 | Y si no te funciona en catorce días, te devolvemos tu dinero. | A cámara |
+| B9 | Eso es GEODA. | Con la piedra |
+| CTA K3 | Llévala hoy: pídela ya, y la pagas cuando te llegue a la puerta. | Domicilio + producto real |
+| CTA K2 | Regala algo que sí se usa todos los días: GEODA. Paga dos, lleva tres, y repártelas en Navidad. | GEODA real con moño |
+
+## GEO-BOFU-A8-04 · UGC con avatar IA (H, voz en off) · ~22 s · CTA K2 Navidad · alterno K3 Llévala hoy
+(El brief pedía reseñas reales; no las hay -> formato UGC dramatizado, sin decir que es cliente real ni mostrar reseñas.)
+| Parte | Voz | Visual |
+|---|---|---|
+| HA | Yo juraba que la piedra de alumbre era puro cuento. | Él se ríe de la piedra que le muestran |
+| HB | Me burlé de la piedra… y ahora la uso todos los días. | Él guarda la GEODA en su maletín con orgullo |
+| HC (K3) | Si tú también crees que es cuento, haz esto una semana. | Él muestra la piedra a cámara |
+| HD (K3) | La piedra no falla: falla cómo la usas. | Él moja la piedra |
+| B1 | La usaba seca, rapidito, y obvio no me servía. | Pasa la piedra seca, cara de duda |
+| B2 | Ahora la mojo, la paso por la axila limpia, y la dejo secar. | Grifo / aplicación / seca |
+| B3 | Y llego a la noche tranquilo. | Llega a casa relajado |
+| B4 | Se llama GEODA, y tiene catorce días de garantía. | GEODA real en la mano |
+| CTA K2 | Regala algo que sí se usa todos los días: GEODA. Paga dos, lleva tres, y repártelas en Navidad. | GEODA real con moño |
+| CTA K3 | Llévala hoy: pídela ya, y la pagas cuando te llegue a la puerta. | Domicilio + producto real |
+
+## GEO-BOFU-A8-05 · POV con producto real (M, solo manos) · ~20 s · CTA K5 Paga contraentrega · alterno K2 Navidad
+| Parte | Voz | Visual |
+|---|---|---|
+| HA | Te regalaron una piedra de alumbre… y piensas que es cuento. | Manos abren un regalo con una GEODA |
+| HB | Tú, la primera vez que ves una piedra de desodorante. | Manos giran la GEODA, dudosas |
+| HC (K2) | Vas a regalar algo que nadie espera… y todos van a usar. | Manos envuelven una GEODA |
+| HD (K2) | La cara de tu familia cuando abra esta piedra. | Manos ponen la GEODA con moño bajo el árbol |
+| B1 | La mojas… la pasas… y la dejas secar. | Grifo / aplicación |
+| B2 | Sin perfume, sin manchas en la ropa. | Camiseta clara limpia |
+| B3 | Y a las cinco de la tarde, todavía nada. | Reloj de pared / tarde en la oficina (manos) |
+| B4 | Tienes catorce días de garantía. | GEODA real en la mano |
+| CTA K5 | Pídela hoy: no pagas nada ahora, la pagas cuando te llegue. | Domicilio real |
+| CTA K2 | Regala algo que sí se usa todos los días: GEODA. Paga dos, lleva tres, y repártelas en Navidad. | GEODA real con moño |
+
+## GEO-BOFU-A8-06 · Street interview (presentador H + 2 personas) · ~22 s · CTA K8 Combo 2x · alterno K2 Navidad
+| Parte | Voz | Visual |
+|---|---|---|
+| HA | ¿La piedra de alumbre funciona o es cuento? | Presentador en la calle con el micrófono y la GEODA |
+| HB | Le pregunté a la gente si la piedra es cuento. | Presentador acerca el micrófono a una señora |
+| HC (K2) | ¿Regalarías una piedra de desodorante esta Navidad? | Presentador con una GEODA con moño |
+| HD (K2) | Nadie me creía que esto es un desodorante. | Presentador muestra la piedra, la gente duda |
+| B1 | SEÑORA: Mi mamá la usaba toda la vida. Eso no es cuento. | Señora (labios) |
+| B2 | JOVEN: Yo pensaba que era cuento, hasta que me dijeron cómo usarla. | Joven (labios) |
+| B3 | PRESENTADOR: ¿Y cómo se usa? | Presentador |
+| B4 | JOVEN: Se moja la piedra, no la axila. | Joven + inserto grifo |
+| B5 | PRESENTADOR: Una piedra te dura un año, bien cuidada. | Presentador con la GEODA real |
+| CTA K8 | Paga dos y lleva tres: una para ti y dos para regalar. Pídelo hoy. | 3 GEODA reales, 2 con moño |
+| CTA K2 | Regala algo que sí se usa todos los días: GEODA. Paga dos, lleva tres, y repártelas en Navidad. | GEODA real con moño |

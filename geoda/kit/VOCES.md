@@ -48,5 +48,10 @@ Los personajes pueden cambiar entre videos; dentro de un video cada personaje co
 | Julián, del equipo de GEODA en la bodega (H, ~35, Bogotá) · ref. `hf/g47_ref` | Achird (gemini-3.8-flash-tts) | cercano, práctico y con buen humor; nunca 'fundador' | A4-07 |
 | Voz interior POV en segunda persona (M, ~28, Bogotá) | Zephyr (gemini-3.8-flash-tts) | íntima y cómplice; los meses que pasan con suspenso juguetón | A4-08 |
 
+| Carolina, avatar UGC storytime (M, ~30, Bogotá) · ref. `hf/g81_ref` | Achernar (gemini-3.8-flash-tts) | confidencia con humor; vergüenza, incredulidad y alivio | A8-01 |
+| Abuela (Pixar, M 72, paisa) · ref. `hf/g82_ref` | Gacrux (gemini-3.8-flash-tts) | cálida, pícara y segura | A8-02 |
+| Nico, el nieto (Pixar, H 16) · ref. `hf/g82_ref` | Puck (gemini-3.8-flash-tts) | burlón y luego tierno | A8-02 |
+| Narrador Pixar 'la piedra de la abuela' (H) | Alnilam (gemini-3.8-flash-tts) | cuento animado con humor y emoción | A8-02 |
+
 Cada lote tiene dos voces sugeridas en LOTES.md (una M y una H).
 Agregar aquí cada personaje nuevo (y su voz) al crearlo, para que otros videos lo repitan igual.
