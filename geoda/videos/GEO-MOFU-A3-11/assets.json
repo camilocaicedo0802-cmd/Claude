@@ -1,0 +1,179 @@
+{
+ "a3_pod": {
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a237e6-4d01-71b9-8758-6bd125ce8865/b2b1f270-5820-43b7-b508-ecd270537d3e.png"
+  ],
+  "body": {
+   "resolution": "1k",
+   "aspect_ratio": "9:16",
+   "quality": "medium",
+   "enhance_prompt": false,
+   "prompt": "Vertical 9:16 realistic photo of a press conference. Medium shot of the SAME man as the first reference image (a doctor in his mid-40s, short dark hair slightly grey at the temples, clean-shaven, exactly the same face) wearing the SAME white doctor's lab coat over a light blue button-up shirt, standing behind a table in front of him covered with a dense cluster of eight to ten microphones of different colors with blank colored foam windscreens and blank colored mic flags (no logos, no letters, no text on any microphone) pointed at him; the microphones stay below his chin, so his mouth is fully visible. He looks slightly to the left of the camera, toward the reporters, with a calm confident expression and his mouth closed. Behind him, a press conference room with a plain dark teal-blue backdrop wall behind him (no logos, no text, no banners). His head is in the center of the frame and the upper 35% of the frame above his head is the empty plain backdrop wall. Soft studio light. On the front edge of the table, in the lower right of the frame, stands one GEODA deodorant stick with the cap off and its clear cap lying next to it, exactly like the product references (white tube, translucent white alum crystal on top), its label (Desodorante, GEODA, 100% NATURAL, EFECTIVO Y SEGURO, 24h) facing the camera, upright, sharp and readable. Realistic press photo, natural skin, sharp focus. No other text, no watermark, no media logos, no brand names on microphones.",
+   "image_urls": [
+    "https://d3snorpfx4xhv8.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/028b7ff9-c7ea-4ab4-a3a9-11bbeb26dc6b.png",
+    "https://d3snorpfx4xhv8.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/00cb1085-fa0c-4a03-a446-05649f4e916e.jpeg",
+    "https://d3snorpfx4xhv8.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/6f52cc8c-3f5d-49ad-a82f-8974d41b2c71.jpeg"
+   ]
+  }
+ },
+ "a3_pod2": {
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a237ef-cc07-713a-bd1c-3acd5819ed51/02aef38a-c50c-4b37-b164-3e39410230a0.png"
+  ],
+  "body": {
+   "resolution": "1k",
+   "aspect_ratio": "9:16",
+   "quality": "medium",
+   "enhance_prompt": false,
+   "prompt": "Vertical 9:16 realistic close photo of a press conference, second camera angle: chest-up shot of the SAME man as the first reference image (a doctor in his mid-40s, short dark hair slightly grey at the temples, clean-shaven, exactly the same face) wearing the SAME white doctor's lab coat over a light blue button-up shirt, seen from a three-quarter angle from his left side, the same press room as the second reference image. He looks toward the reporters on the right side of the frame, calm and attentive, mouth closed, neutral friendly expression. A cluster of microphones with blank colored foam windscreens (no logos, no letters) enters from the bottom right and stays below his chin, so his mouth is fully visible. Behind him the plain dark teal-blue backdrop wall (no logos, no text); his head is in the middle of the frame and the upper 35% of the frame is the empty backdrop wall. Realistic press photo, natural skin. No text, no watermark.",
+   "image_urls": [
+    "https://d3snorpfx4xhv8.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/028b7ff9-c7ea-4ab4-a3a9-11bbeb26dc6b.png",
+    "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a237e6-4d01-71b9-8758-6bd125ce8865/b2b1f270-5820-43b7-b508-ecd270537d3e.png"
+   ]
+  }
+ },
+ "a3_ha": {
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a237e6-4e0a-72fc-aa8c-9df9623503e3/7c8bd093-897b-49c1-ab1c-dd2d08dacc28.png"
+  ],
+  "body": {
+   "resolution": "1k",
+   "aspect_ratio": "9:16",
+   "quality": "medium",
+   "enhance_prompt": false,
+   "prompt": "Vertical 9:16 realistic over-the-shoulder photo of a press conference, seen from behind a female reporter: only the back of her head with a dark ponytail and her shoulder in a beige blazer are visible in the lower left foreground, and she stretches her arm holding a handheld microphone with a blank red mic flag toward the doctor. In the center, the SAME man as the first reference image (a doctor in his mid-40s, short dark hair slightly grey at the temples, clean-shaven, exactly the same face) wearing the SAME white doctor's lab coat over a light blue button-up shirt, stands behind a table in front of him covered with a dense cluster of eight to ten microphones of different colors with blank colored foam windscreens and blank colored mic flags (no logos, no letters, no text on any microphone), listening attentively to her question with his mouth closed. Behind him, a press conference room with a plain dark teal-blue backdrop wall behind him (no logos, no text, no banners); the upper 35% of the frame is the empty plain backdrop wall. A bright camera flash lights the scene from the right. On the front edge of the table, in the lower right of the frame, stands one GEODA deodorant stick with the cap off and its clear cap lying next to it, exactly like the product references (white tube, translucent white alum crystal on top), its label (Desodorante, GEODA, 100% NATURAL, EFECTIVO Y SEGURO, 24h) facing the camera, upright, sharp and readable. Realistic press photo, natural skin, sharp focus. No other text, no watermark, no media logos, no brand names on microphones.",
+   "image_urls": [
+    "https://d3snorpfx4xhv8.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/028b7ff9-c7ea-4ab4-a3a9-11bbeb26dc6b.png",
+    "https://d3snorpfx4xhv8.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/00cb1085-fa0c-4a03-a446-05649f4e916e.jpeg",
+    "https://d3snorpfx4xhv8.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/6f52cc8c-3f5d-49ad-a82f-8974d41b2c71.jpeg"
+   ]
+  }
+ },
+ "a3_hb": {
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a237e6-4f2d-730a-9f7e-d5345689e2ed/27c25631-96b9-4545-b66b-fe40b5378d13.png"
+  ],
+  "body": {
+   "resolution": "1k",
+   "aspect_ratio": "9:16",
+   "quality": "medium",
+   "enhance_prompt": false,
+   "prompt": "Vertical 9:16 realistic wide photo from the back of a crowded press conference room: rows of reporters, cameramen with video cameras on their shoulders and photographers seen only from behind fill the lower half of the frame, raising microphones, phones and cameras toward the front. At the far end, in the middle of the frame, the SAME man as the first reference image (a doctor in his mid-40s, short dark hair slightly grey at the temples, clean-shaven, exactly the same face) wearing the SAME white doctor's lab coat over a light blue button-up shirt, stands behind a table covered with many microphones. Behind him, a press conference room with a plain dark teal-blue backdrop wall behind him (no logos, no text, no banners); the upper 35% of the frame is the plain backdrop wall and the ceiling lights. Several camera flashes burst in the crowd. No faces of reporters visible. Realistic press photo, natural skin, sharp focus. No other text, no watermark, no media logos, no brand names on microphones.",
+   "image_urls": [
+    "https://d3snorpfx4xhv8.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/028b7ff9-c7ea-4ab4-a3a9-11bbeb26dc6b.png"
+   ]
+  }
+ },
+ "a3_hc": {
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a237e6-5044-724c-afba-553850685efc/f6e0b625-c894-4218-b0ae-2dc74933149c.png"
+  ],
+  "body": {
+   "resolution": "1k",
+   "aspect_ratio": "9:16",
+   "quality": "medium",
+   "enhance_prompt": false,
+   "prompt": "Vertical 9:16 realistic over-the-shoulder photo of a press conference in December, seen from behind a female reporter with short curly hair in a red sweater: only the back of her head and her raised hand holding a handheld microphone with a blank white mic flag are visible in the lower right foreground, pointing the microphone at the doctor. In the center, the SAME man as the first reference image (a doctor in his mid-40s, short dark hair slightly grey at the temples, clean-shaven, exactly the same face) wearing the SAME white doctor's lab coat over a light blue button-up shirt, stands behind a table in front of him covered with a dense cluster of eight to ten microphones of different colors with blank colored foam windscreens and blank colored mic flags (no logos, no letters, no text on any microphone), listening with his mouth closed and a slight curious smile. Behind him, a press conference room with a plain dark teal-blue backdrop wall behind him (no logos, no text, no banners), and at the left side stands a decorated Christmas tree with warm fairy lights. The upper 35% of the frame is the empty backdrop wall. On the front edge of the table, in the lower right of the frame, stands one GEODA deodorant stick with the cap off and its clear cap lying next to it, exactly like the product references (white tube, translucent white alum crystal on top), its label (Desodorante, GEODA, 100% NATURAL, EFECTIVO Y SEGURO, 24h) facing the camera, upright, sharp and readable. Realistic press photo, natural skin, sharp focus. No other text, no watermark, no media logos, no brand names on microphones.",
+   "image_urls": [
+    "https://d3snorpfx4xhv8.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/028b7ff9-c7ea-4ab4-a3a9-11bbeb26dc6b.png",
+    "https://d3snorpfx4xhv8.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/00cb1085-fa0c-4a03-a446-05649f4e916e.jpeg",
+    "https://d3snorpfx4xhv8.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/6f52cc8c-3f5d-49ad-a82f-8974d41b2c71.jpeg"
+   ]
+  }
+ },
+ "a3_hd": {
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a237e6-514a-74e6-b083-124b71ade423/9564b2bf-adf1-457d-beb0-46ec0081e4b4.png"
+  ],
+  "body": {
+   "resolution": "1k",
+   "aspect_ratio": "9:16",
+   "quality": "medium",
+   "enhance_prompt": false,
+   "prompt": "Vertical 9:16 realistic close photo of a press conference: a dense cluster of microphones with blank colored foam windscreens and two smartphones recording are thrust toward the SAME man as the first reference image (a doctor in his mid-40s, short dark hair slightly grey at the temples, clean-shaven, exactly the same face) wearing the SAME white doctor's lab coat over a light blue button-up shirt, by many hands entering from the bottom and the sides of the frame. His face is in the middle of the frame, above the microphones, listening with raised eyebrows and his mouth closed; a photographer's flash bursts on the left. Behind him, a press conference room with a plain dark teal-blue backdrop wall behind him (no logos, no text, no banners); the upper 30% of the frame is the empty plain backdrop wall. Realistic press photo, natural skin, sharp focus. No other text, no watermark, no media logos, no brand names on microphones.",
+   "image_urls": [
+    "https://d3snorpfx4xhv8.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/028b7ff9-c7ea-4ab4-a3a9-11bbeb26dc6b.png"
+   ]
+  }
+ },
+ "k311_ha": {
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a237e8-7d42-71a9-a711-d442b8ade7fe/2e930663-5068-460b-9fdb-6e0ee88562a7.mp4"
+  ],
+  "body": {
+   "prompt": "Camera flashes burst two or three times from the right; the female reporter in the foreground holds her microphone steady toward the doctor while asking; other microphones stay still. Static camera on a tripod, no zoom. The doctor listens attentively to the question and nods slightly once; his lips stay completely closed the whole time, he does not speak. The white GEODA stick on the table keeps exactly the same shape and label and does not move. Realistic press conference video.",
+   "image_url": "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a237e6-4e0a-72fc-aa8c-9df9623503e3/7c8bd093-897b-49c1-ab1c-dd2d08dacc28.png",
+   "duration": 5,
+   "sound": "off",
+   "cfg_scale": 0.6
+  }
+ },
+ "k311_hb": {
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a237e8-7e50-77eb-b165-b4c17b1860da/d676ce5a-2859-4245-be8c-8bff5f458dec.mp4"
+  ],
+  "body": {
+   "prompt": "Camera flashes burst repeatedly across the crowd; reporters and cameramen seen from behind shift slightly and raise their phones and cameras higher toward the front. The doctor at the far end listens with his lips closed. Static camera on a tripod, no zoom. Realistic press conference video.",
+   "image_url": "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a237e6-4f2d-730a-9f7e-d5345689e2ed/27c25631-96b9-4545-b66b-fe40b5378d13.png",
+   "duration": 5,
+   "sound": "off",
+   "cfg_scale": 0.6
+  }
+ },
+ "k311_hc": {
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a237e8-7f71-70c3-b6a4-15f2d33ba39b/dd19e283-828e-4d0f-9556-d4ae81825996.mp4"
+  ],
+  "body": {
+   "prompt": "The Christmas tree lights twinkle; a camera flash bursts once; the reporter in the red sweater holds her microphone steady toward the doctor while asking. Static camera on a tripod, no zoom. The doctor listens attentively to the question and nods slightly once; his lips stay completely closed the whole time, he does not speak. The white GEODA stick on the table keeps exactly the same shape and label and does not move. Realistic press conference video.",
+   "image_url": "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a237e6-5044-724c-afba-553850685efc/f6e0b625-c894-4218-b0ae-2dc74933149c.png",
+   "duration": 5,
+   "sound": "off",
+   "cfg_scale": 0.6
+  }
+ },
+ "k311_hd": {
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a237e8-807e-78c6-b160-07b528d00e32/799e6889-659c-4733-9f3d-1e7208fdec14.mp4"
+  ],
+  "body": {
+   "prompt": "Many hands push the microphones and smartphones a little closer toward the doctor and a photographer's flash bursts twice; the doctor raises his eyebrows, listening, and nods slightly; his lips stay completely closed the whole time, he does not speak. Static camera on a tripod. Realistic press conference video.",
+   "image_url": "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a237e6-514a-74e6-b083-124b71ade423/9564b2bf-adf1-457d-beb0-46ec0081e4b4.png",
+   "duration": 5,
+   "sound": "off",
+   "cfg_scale": 0.6
+  }
+ },
+ "w311_doc": {
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a237e8-7c18-7d56-8e85-8e48af776abf/3d3c7005-e4dc-4853-a9fc-38343e7ab181.mp4"
+  ],
+  "body": {
+   "prompt": "Realistic press conference video, static camera on a tripod, the same framing as the reference image. The doctor in the white lab coat speaks to the reporters standing slightly to the left of the camera, saying exactly the words of the provided audio with his lips perfectly synced to every syllable, and he keeps his lips completely closed during every silence. Natural expressive face, small natural head movements, blinks and calm hand gestures, like a real doctor explaining something clearly at a press conference. The microphones stay below his chin so his mouth is always visible. Occasional camera flashes light his face from the sides. During the third sentence he points with an open hand toward the white GEODA stick on the table; on the last sentence he smiles warmly and nods. The white GEODA stick on the table keeps exactly the same shape and label and does not move. No text, no subtitles.",
+   "image_urls": [
+    "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a237e6-4d01-71b9-8758-6bd125ce8865/b2b1f270-5820-43b7-b508-ecd270537d3e.png"
+   ],
+   "audio_urls": [
+    "https://d3snorpfx4xhv8.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/2f9fbc1e-1edf-4140-8076-466826a583c1.wav"
+   ],
+   "duration": 15,
+   "resolution": "720p"
+  }
+ },
+ "w311_doc2": {
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a237f0-3ff7-7755-a1f8-f8d1d214469b/b4c028f0-38e5-43f8-8e73-5fbe8f0c8ecf.mp4"
+  ],
+  "body": {
+   "prompt": "Realistic press conference video, static camera on a tripod, the same framing as the reference image. The doctor in the white lab coat speaks to the reporters on the right side of the frame, saying exactly the words of the provided audio with his lips perfectly synced to every syllable, and he keeps his lips completely closed during every silence. While he speaks his expression is calm, serious and friendly, without big smiles and without showing his teeth when he is not speaking. Natural small head movements, blinks and calm hand gestures, like a real doctor explaining something clearly at a press conference. The microphones stay below his chin so his mouth is always visible. After the last sentence he gives a small closed-lip smile and nods once. No text, no subtitles.",
+   "image_urls": [
+    "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a237ef-cc07-713a-bd1c-3acd5819ed51/02aef38a-c50c-4b37-b164-3e39410230a0.png"
+   ],
+   "audio_urls": [
+    "https://d3snorpfx4xhv8.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/200602bc-529c-485b-91c2-149876c9f72a.wav"
+   ],
+   "duration": 12,
+   "resolution": "720p"
+  }
+ }
+}

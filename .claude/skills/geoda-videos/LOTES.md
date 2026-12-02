@@ -67,6 +67,9 @@ En los próximos ángulos: si hay pocos BOFU, agregar BOFU extra igual (guiones 
 | ✓ | GEO-TOFU-A3-04 (hecho) | Estilo Pixar (3D) | 27-29 s | Navidad / regalo | Pixar: Geo (la piedra) diseñado a partir de fotos reales de la piedra (misma forma y color); frascos genéricos sin marca; cerrar con 2 s de producto real. |
 - **Voces sugeridas:** Autonoe (M) y Enceladus (H)
 
+## Pedido especial (2-dic)
+| ✓ | GEO-MOFU-A3-11 | Rueda de prensa con un doctor (personaje IA, rótulo 'Recreación con IA') | 44-48 s | K5 contraentrega / K2 Navidad |
+
 ## BOFU extra ángulo A3 (regla 46, 29-nov)
 | # | Video | Formato | Duración | CTA | Nota |
 |---|---|---|---|---|---|

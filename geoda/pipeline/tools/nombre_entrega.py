@@ -18,7 +18,7 @@ PAT = re.compile(r'GEO_(TOFU|MOFU|BOFU)_(A\d+)_(?:[A-Za-z0-9]+_)?(\d{2})_H([A-Z]
 # códigos de formato del brief -> nombre legible al final del nombre de entrega (PODCAST_K2 -> PODCAST)
 FORMATOS = {'UGC': 'UGC', 'DEMO': 'Demo', 'POV': 'POV', 'COMP': 'Comparación', 'MOTION': 'Motion graphics', 'TEST': 'Testimonio',
             'UNBOX': 'Unboxing', 'DIARIO': 'Diario 14 días', 'BASCULA': 'Báscula', 'PIXAR': 'Pixar', 'CLAY': 'Claymation',
-            'PODCAST': 'Podcast', 'STREET': 'Street interview', 'FOUNDER': 'Founder'}
+            'PODCAST': 'Podcast', 'STREET': 'Street interview', 'FOUNDER': 'Founder', 'PRENSA': 'Rueda de prensa'}
 
 def nombre(tecnico, v=None):
     m = PAT.search(os.path.basename(tecnico))
