@@ -1,0 +1,311 @@
+{
+ "g46_ref": {
+  "endpoint": "marketing-studio/image",
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a236fb-2f56-7292-ab8a-eb4eb078a538/6dea5fec-ca67-4e0f-bac1-ac9a58f1e367.png"
+  ],
+  "body": {
+   "resolution": "1k",
+   "aspect_ratio": "9:16",
+   "quality": "medium",
+   "enhance_prompt": false,
+   "prompt": "Photorealistic vertical 9:16 smartphone selfie-style UGC photo, natural window light, a realistic modern Colombian apartment in Bogotá (white walls, plants, wooden furniture), softly blurred background. Medium close-up of Valeria, a 29-year-old Colombian woman with long straight dark-brown hair with a middle part, warm light-brown skin, small silver hoop earrings, a light-blue denim shirt over a white t-shirt, natural makeup, friendly and confident, lips closed in a soft smile, looking at the camera. Her head in the vertical middle of the frame, the upper 30% of the frame shows the wall. No text, no logos."
+  }
+ },
+ "g46_ha": {
+  "endpoint": "marketing-studio/image",
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a236fc-0fdb-7b21-a0ab-cec295d0c392/33bbdd60-fcb6-48a0-9472-f4875faed02e.png"
+  ],
+  "body": {
+   "resolution": "1k",
+   "aspect_ratio": "9:16",
+   "quality": "medium",
+   "enhance_prompt": false,
+   "prompt": "Photorealistic vertical 9:16 smartphone UGC photo, natural window light, realistic modern Colombian apartment in Bogotá, softly blurred background. The SAME woman as the first reference image (Valeria: long straight dark-brown hair with a middle part, small silver hoop earrings, light-blue denim shirt over a white t-shirt). The white deodorant stick is EXACTLY the product of the second reference image (white tube, white mineral stone dome, GEODA label), same shape and label. Her lips are closed. No text, no captions, no logos except the product label. Valeria sits at a wooden dining table and has just opened a cardboard delivery box with both hands; THREE white GEODA deodorant sticks are flying up out of the box in mid-air above it, upright, label facing the camera; she looks at them surprised and happy with closed lips. Her face in the upper middle of the frame, the box and sticks in the lower middle.",
+   "image_urls": [
+    "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a236fb-2f56-7292-ab8a-eb4eb078a538/6dea5fec-ca67-4e0f-bac1-ac9a58f1e367.png",
+    "https://d3snorpfx4xhv8.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/00cb1085-fa0c-4a03-a446-05649f4e916e.jpeg"
+   ]
+  }
+ },
+ "g46_b1": {
+  "endpoint": "marketing-studio/image",
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a236fc-1103-7233-8be0-13434d4e8862/9c0998e9-461e-4048-abbc-ef9b63688b9b.png"
+  ],
+  "body": {
+   "resolution": "1k",
+   "aspect_ratio": "9:16",
+   "quality": "medium",
+   "enhance_prompt": false,
+   "prompt": "Photorealistic vertical 9:16 smartphone UGC photo, natural window light, realistic modern Colombian apartment in Bogotá, softly blurred background. The SAME woman as the first reference image (Valeria: long straight dark-brown hair with a middle part, small silver hoop earrings, light-blue denim shirt over a white t-shirt). The white deodorant stick is EXACTLY the product of the second reference image (white tube, white mineral stone dome, GEODA label), same shape and label. Her lips are closed. No text, no captions, no logos except the product label. In a bright clean white bathroom, Valeria places three white GEODA deodorant sticks standing in a neat row on the bathroom counter next to the sink, labels facing the camera; she is setting down the third one with one hand, smiling with closed lips. Medium shot, her face in the upper part of the frame, the three sticks in the lower middle.",
+   "image_urls": [
+    "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a236fb-2f56-7292-ab8a-eb4eb078a538/6dea5fec-ca67-4e0f-bac1-ac9a58f1e367.png",
+    "https://d3snorpfx4xhv8.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/00cb1085-fa0c-4a03-a446-05649f4e916e.jpeg"
+   ]
+  }
+ },
+ "g46_b4": {
+  "endpoint": "marketing-studio/image",
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a236fc-1248-791b-8c04-5e6079b5b9e6/6412e75a-bc80-4918-aa46-762e8f87dca5.png"
+  ],
+  "body": {
+   "resolution": "1k",
+   "aspect_ratio": "9:16",
+   "quality": "medium",
+   "enhance_prompt": false,
+   "prompt": "Photorealistic vertical 9:16 smartphone UGC photo, natural window light, realistic modern Colombian apartment in Bogotá, softly blurred background. The SAME woman as the first reference image (Valeria: long straight dark-brown hair with a middle part, small silver hoop earrings, light-blue denim shirt over a white t-shirt). The white deodorant stick is EXACTLY the product of the second reference image (white tube, white mineral stone dome, GEODA label), same shape and label. Her lips are closed. No text, no captions, no logos except the product label. At the open front door of her apartment, Valeria receives a small cardboard delivery box from a delivery person whose face is not visible (only his arm and dark jacket on the left edge); she smiles with closed lips and holds the box with both hands. Medium shot, her face in the upper middle of the frame.",
+   "image_urls": [
+    "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a236fb-2f56-7292-ab8a-eb4eb078a538/6dea5fec-ca67-4e0f-bac1-ac9a58f1e367.png",
+    "https://d3snorpfx4xhv8.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/00cb1085-fa0c-4a03-a446-05649f4e916e.jpeg"
+   ]
+  }
+ },
+ "g46_b5": {
+  "endpoint": "marketing-studio/image",
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a236fc-138d-74a8-aede-040a5f55ba42/560319f0-e751-4050-a918-9d136b1fa255.png"
+  ],
+  "body": {
+   "resolution": "1k",
+   "aspect_ratio": "9:16",
+   "quality": "medium",
+   "enhance_prompt": false,
+   "prompt": "Photorealistic vertical 9:16 smartphone UGC photo, natural window light, realistic modern Colombian apartment in Bogotá, softly blurred background. The SAME woman as the first reference image (Valeria: long straight dark-brown hair with a middle part, small silver hoop earrings, light-blue denim shirt over a white t-shirt). The white deodorant stick is EXACTLY the product of the second reference image (white tube, white mineral stone dome, GEODA label), same shape and label. Her lips are closed. No text, no captions, no logos except the product label. Wide shot in a bright white bathroom in front of the mirror: Valeria and her partner Andrés, a 31-year-old Colombian man with short black curly hair, a short beard and a grey t-shirt stand side by side, relaxed and happy, each one holding his or her own white GEODA deodorant stick up to the camera with the label visible; both smile with closed lips. Their faces in the upper middle of the frame.",
+   "image_urls": [
+    "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a236fb-2f56-7292-ab8a-eb4eb078a538/6dea5fec-ca67-4e0f-bac1-ac9a58f1e367.png",
+    "https://d3snorpfx4xhv8.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/00cb1085-fa0c-4a03-a446-05649f4e916e.jpeg"
+   ]
+  }
+ },
+ "g46_hc": {
+  "endpoint": "marketing-studio/image",
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a236fc-14c2-70fb-baa4-c5958ee615ed/0910bb77-d0f4-4360-9376-b176bdd7b003.png"
+  ],
+  "body": {
+   "resolution": "1k",
+   "aspect_ratio": "9:16",
+   "quality": "medium",
+   "enhance_prompt": false,
+   "prompt": "Photorealistic vertical 9:16 smartphone UGC photo, natural window light, realistic modern Colombian apartment in Bogotá, softly blurred background. The SAME woman as the first reference image (Valeria: long straight dark-brown hair with a middle part, small silver hoop earrings, light-blue denim shirt over a white t-shirt). The white deodorant stick is EXACTLY the product of the second reference image (white tube, white mineral stone dome, GEODA label), same shape and label. Her lips are closed. No text, no captions, no logos except the product label. Christmas: in her living room next to a decorated Christmas tree with warm lights, Valeria ties a red satin ribbon bow around a white GEODA deodorant stick held in her hand, label facing the camera; she smiles with closed lips, excited. Medium close-up, her face in the upper middle of the frame, the stick in the lower middle.",
+   "image_urls": [
+    "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a236fb-2f56-7292-ab8a-eb4eb078a538/6dea5fec-ca67-4e0f-bac1-ac9a58f1e367.png",
+    "https://d3snorpfx4xhv8.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/00cb1085-fa0c-4a03-a446-05649f4e916e.jpeg"
+   ]
+  }
+ },
+ "g46_hd": {
+  "endpoint": "marketing-studio/image",
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a236fc-1604-709a-ab7c-557ca5480508/901af04c-514c-4f24-9ce6-7df91fdadb6f.png"
+  ],
+  "body": {
+   "resolution": "1k",
+   "aspect_ratio": "9:16",
+   "quality": "medium",
+   "enhance_prompt": false,
+   "prompt": "Photorealistic vertical 9:16 smartphone UGC photo, natural window light, realistic modern Colombian apartment in Bogotá, softly blurred background. The SAME woman as the first reference image (Valeria: long straight dark-brown hair with a middle part, small silver hoop earrings, light-blue denim shirt over a white t-shirt). The white deodorant stick is EXACTLY the product of the second reference image (white tube, white mineral stone dome, GEODA label), same shape and label. Her lips are closed. No text, no captions, no logos except the product label. Funny scene in a bright white bathroom: her partner Andrés, a 31-year-old Colombian man with short black curly hair, a short beard and a grey t-shirt is sneakily taking Valeria's white GEODA deodorant stick from the bathroom shelf, caught in the act with a guilty grin and closed lips; Valeria stands in the doorway behind him with her arms crossed and a playful accusing look, lips closed. Both faces visible in the upper middle of the frame, the stick in his hand clearly visible.",
+   "image_urls": [
+    "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a236fb-2f56-7292-ab8a-eb4eb078a538/6dea5fec-ca67-4e0f-bac1-ac9a58f1e367.png",
+    "https://d3snorpfx4xhv8.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/00cb1085-fa0c-4a03-a446-05649f4e916e.jpeg"
+   ]
+  }
+ },
+ "g46_shelf": {
+  "endpoint": "marketing-studio/image",
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a236fc-1734-77c6-b87f-d27c053721fb/0dda6170-a7c2-4ad0-a8c8-103e8308ad22.png"
+  ],
+  "body": {
+   "resolution": "1k",
+   "aspect_ratio": "9:16",
+   "quality": "medium",
+   "enhance_prompt": false,
+   "prompt": "Photorealistic vertical 9:16 photo of a small cozy Colombian shop counter display: a light wooden wall shelf with two empty levels, almost sold out, only empty space where products used to be, a small handwritten-style blank paper tag with no text, warm soft window light, plants softly blurred on the sides. The middle shelf level is at the vertical middle of the frame, clean and empty. No products, no text, no logos, no people."
+  }
+ },
+ "g46_ha2": {
+  "endpoint": "marketing-studio/image",
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a23706-bbc1-7b7a-b986-e323be34cfcb/b6ed3ebd-bbe1-4919-b449-a9abf42ec7b9.png"
+  ],
+  "body": {
+   "resolution": "1k",
+   "aspect_ratio": "9:16",
+   "quality": "medium",
+   "enhance_prompt": false,
+   "prompt": "Photorealistic vertical 9:16 smartphone UGC photo, natural window light, realistic modern Colombian apartment in Bogotá, softly blurred background. The SAME woman as the first reference image (Valeria: long straight dark-brown hair with a middle part, small silver hoop earrings, light-blue denim shirt over a white t-shirt). The white deodorant stick is EXACTLY the product of the second reference image (white tube, white mineral stone dome, GEODA label), same shape and label. Her lips are closed. No text, no captions, no logos except the product label. Valeria sits at a wooden dining table and has just opened a cardboard delivery box with both hands; THREE white GEODA deodorant sticks are flying up out of the box in mid-air above it, upright, label facing the camera; she looks at them surprised and happy with closed lips.  FRAMING: wider shot, the camera a bit farther away; the upper 40% of the frame is empty wall and ceiling (nothing important there), the heads are in the vertical middle of the frame (around 45-55% of the height), the hands and the GEODA sticks in the lower third. Lips closed, no teeth.",
+   "image_urls": [
+    "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a236fb-2f56-7292-ab8a-eb4eb078a538/6dea5fec-ca67-4e0f-bac1-ac9a58f1e367.png",
+    "https://d3snorpfx4xhv8.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/00cb1085-fa0c-4a03-a446-05649f4e916e.jpeg"
+   ]
+  }
+ },
+ "g46_hc2": {
+  "endpoint": "marketing-studio/image",
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a23706-bcf1-7eb4-a27b-904026b3c423/2198c583-0cbd-4a0b-8ede-48ad751e3238.png"
+  ],
+  "body": {
+   "resolution": "1k",
+   "aspect_ratio": "9:16",
+   "quality": "medium",
+   "enhance_prompt": false,
+   "prompt": "Photorealistic vertical 9:16 smartphone UGC photo, natural window light, realistic modern Colombian apartment in Bogotá, softly blurred background. The SAME woman as the first reference image (Valeria: long straight dark-brown hair with a middle part, small silver hoop earrings, light-blue denim shirt over a white t-shirt). The white deodorant stick is EXACTLY the product of the second reference image (white tube, white mineral stone dome, GEODA label), same shape and label. Her lips are closed. No text, no captions, no logos except the product label. Christmas: in her living room next to a decorated Christmas tree with warm lights, Valeria ties a red satin ribbon bow around a white GEODA deodorant stick held in her hand, label facing the camera; she smiles with closed lips, excited. Medium shot. FRAMING: wider shot, the camera a bit farther away; the upper 40% of the frame is empty wall and ceiling (nothing important there), the heads are in the vertical middle of the frame (around 45-55% of the height), the hands and the GEODA sticks in the lower third. Lips closed, no teeth.",
+   "image_urls": [
+    "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a236fb-2f56-7292-ab8a-eb4eb078a538/6dea5fec-ca67-4e0f-bac1-ac9a58f1e367.png",
+    "https://d3snorpfx4xhv8.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/00cb1085-fa0c-4a03-a446-05649f4e916e.jpeg"
+   ]
+  }
+ },
+ "g46_hd2": {
+  "endpoint": "marketing-studio/image",
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a23706-be3b-7be5-9ffc-61e0424b88a5/e0c6f2b4-dd3b-403b-a98c-6b80c8ff3997.png"
+  ],
+  "body": {
+   "resolution": "1k",
+   "aspect_ratio": "9:16",
+   "quality": "medium",
+   "enhance_prompt": false,
+   "prompt": "Photorealistic vertical 9:16 smartphone UGC photo, natural window light, realistic modern Colombian apartment in Bogotá, softly blurred background. The SAME woman as the first reference image (Valeria: long straight dark-brown hair with a middle part, small silver hoop earrings, light-blue denim shirt over a white t-shirt). The white deodorant stick is EXACTLY the product of the second reference image (white tube, white mineral stone dome, GEODA label), same shape and label. Her lips are closed. No text, no captions, no logos except the product label. Funny scene in a bright white bathroom: her partner Andrés, a 31-year-old Colombian man with short black curly hair, a short beard and a grey t-shirt is sneakily taking Valeria's white GEODA deodorant stick from the bathroom shelf, caught in the act with a guilty grin and closed lips; Valeria stands in the doorway behind him with her arms crossed and a playful accusing look, lips closed. Both faces visible, the stick in his hand clearly visible. FRAMING: wider shot, the camera a bit farther away; the upper 40% of the frame is empty wall and ceiling (nothing important there), the heads are in the vertical middle of the frame (around 45-55% of the height), the hands and the GEODA sticks in the lower third. Lips closed, no teeth.",
+   "image_urls": [
+    "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a236fb-2f56-7292-ab8a-eb4eb078a538/6dea5fec-ca67-4e0f-bac1-ac9a58f1e367.png",
+    "https://d3snorpfx4xhv8.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/00cb1085-fa0c-4a03-a446-05649f4e916e.jpeg"
+   ]
+  }
+ },
+ "k46_ha": {
+  "endpoint": "kling-video/v3.0/std/image-to-video",
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a236fe-546b-76e3-988a-85448628e2f1/b257ed80-b0b7-4314-83b5-c027d914817d.mp4"
+  ],
+  "body": {
+   "prompt": "The three white deodorant sticks that were flying above the open box fall down slowly and she catches them with both hands, laughing silently with closed lips, delighted. The white GEODA deodorant sticks are rigid solid objects: they keep EXACTLY the same shape, the same smooth white stone dome and the same printed label at all times, never bend, melt or deform. Faces keep the same identity. Lips stay closed the whole time (no talking, no teeth). Subtle handheld smartphone camera, natural light. No text added.",
+   "image_url": "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a236fc-0fdb-7b21-a0ab-cec295d0c392/33bbdd60-fcb6-48a0-9472-f4875faed02e.png",
+   "duration": 5,
+   "sound": "off",
+   "cfg_scale": 0.6
+  }
+ },
+ "k46_b1": {
+  "endpoint": "kling-video/v3.0/std/image-to-video",
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a236fe-5592-7a01-9df4-6472dd0f1a0d/99f34a11-f3fb-48ae-b438-39f1f0aa087f.mp4"
+  ],
+  "body": {
+   "prompt": "She sets the third stick down on the counter next to the other two, lines them up neatly with her fingers, and looks at the camera with a satisfied closed-lip smile. The white GEODA deodorant sticks are rigid solid objects: they keep EXACTLY the same shape, the same smooth white stone dome and the same printed label at all times, never bend, melt or deform. Faces keep the same identity. Lips stay closed the whole time (no talking, no teeth). Subtle handheld smartphone camera, natural light. No text added.",
+   "image_url": "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a236fc-1103-7233-8be0-13434d4e8862/9c0998e9-461e-4048-abbc-ef9b63688b9b.png",
+   "duration": 5,
+   "sound": "off",
+   "cfg_scale": 0.6
+  }
+ },
+ "k46_b4": {
+  "endpoint": "kling-video/v3.0/std/image-to-video",
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a236fe-56b6-7a4d-a39e-7a70494a17a3/ccc1f4dd-ab67-447f-88e5-b19aeea16181.mp4"
+  ],
+  "body": {
+   "prompt": "The delivery person hands her the small cardboard box; she takes it with both hands, holds it up a little and smiles at the camera with closed lips. The white GEODA deodorant sticks are rigid solid objects: they keep EXACTLY the same shape, the same smooth white stone dome and the same printed label at all times, never bend, melt or deform. Faces keep the same identity. Lips stay closed the whole time (no talking, no teeth). Subtle handheld smartphone camera, natural light. No text added.",
+   "image_url": "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a236fc-1248-791b-8c04-5e6079b5b9e6/6412e75a-bc80-4918-aa46-762e8f87dca5.png",
+   "duration": 5,
+   "sound": "off",
+   "cfg_scale": 0.6
+  }
+ },
+ "k46_b5": {
+  "endpoint": "kling-video/v3.0/std/image-to-video",
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a236fe-57da-78e0-8167-ff640d83f64f/3ce880cf-ce92-4432-951f-bc26375a75b1.mp4"
+  ],
+  "body": {
+   "prompt": "Mirror selfie: the couple raise their GEODA sticks a little toward the camera at the same time, look at each other and smile with closed lips, relaxed and happy. The white GEODA deodorant sticks are rigid solid objects: they keep EXACTLY the same shape, the same smooth white stone dome and the same printed label at all times, never bend, melt or deform. Faces keep the same identity. Lips stay closed the whole time (no talking, no teeth). Subtle handheld smartphone camera, natural light. No text added.",
+   "image_url": "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a236fc-138d-74a8-aede-040a5f55ba42/560319f0-e751-4050-a918-9d136b1fa255.png",
+   "duration": 5,
+   "sound": "off",
+   "cfg_scale": 0.6
+  }
+ },
+ "k46_hc": {
+  "endpoint": "kling-video/v3.0/std/image-to-video",
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a236fe-58e8-7146-a5a8-6afd2702985f/2dfef3c1-b2fe-4df9-8aac-40dfc25fd5c1.mp4"
+  ],
+  "body": {
+   "prompt": "She finishes tying the red satin bow around the GEODA stick, pulls the loops tight and shows it to the camera next to the Christmas tree with twinkling lights, smiling with closed lips. The white GEODA deodorant sticks are rigid solid objects: they keep EXACTLY the same shape, the same smooth white stone dome and the same printed label at all times, never bend, melt or deform. Faces keep the same identity. Lips stay closed the whole time (no talking, no teeth). Subtle handheld smartphone camera, natural light. No text added.",
+   "image_url": "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a236fc-14c2-70fb-baa4-c5958ee615ed/0910bb77-d0f4-4360-9376-b176bdd7b003.png",
+   "duration": 5,
+   "sound": "off",
+   "cfg_scale": 0.6
+  }
+ },
+ "k46_hd": {
+  "endpoint": "kling-video/v3.0/std/image-to-video",
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a236fe-59fd-7bae-b59b-548681b466ba/9684f6c5-21f9-4c49-bfc9-d3732c5fcbf5.mp4"
+  ],
+  "body": {
+   "prompt": "The man slowly pulls his hand with the GEODA stick back toward himself with a guilty grin, then notices her and freezes; she keeps her arms crossed, raises an eyebrow and shakes her head slightly, lips closed. The white GEODA deodorant sticks are rigid solid objects: they keep EXACTLY the same shape, the same smooth white stone dome and the same printed label at all times, never bend, melt or deform. Faces keep the same identity. Lips stay closed the whole time (no talking, no teeth). Subtle handheld smartphone camera, natural light. No text added.",
+   "image_url": "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a236fc-1604-709a-ab7c-557ca5480508/901af04c-514c-4f24-9ce6-7df91fdadb6f.png",
+   "duration": 5,
+   "sound": "off",
+   "cfg_scale": 0.6
+  }
+ },
+ "k46_shelf": {
+  "endpoint": "kling-video/v3.0/std/image-to-video",
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a236fe-5b41-7363-bbe0-d6d33011b0a1/f0cd5f50-1d23-4092-a970-42da291c3fb1.mp4"
+  ],
+  "body": {
+   "prompt": "Static camera on a tripod. Warm sunlight from the window slowly moves across the empty wooden shelves, leaves of the plants sway gently, dust particles float in the light. Nothing else changes, no people, no products, no text.",
+   "image_url": "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a236fc-1734-77c6-b87f-d27c053721fb/0dda6170-a7c2-4ad0-a8c8-103e8308ad22.png",
+   "duration": 5,
+   "sound": "off",
+   "cfg_scale": 0.6
+  }
+ },
+ "k46_ha2": {
+  "endpoint": "kling-video/v3.0/std/image-to-video",
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a23707-6f42-7af9-99ee-912222d5a33a/e3486486-ebc7-4ed0-bea9-014c7bb28a6d.mp4"
+  ],
+  "body": {
+   "prompt": "The three white deodorant sticks pop up out of the open box into the air, float for a moment and she catches them with both hands, delighted, with a closed-lip smile. The white GEODA deodorant sticks are rigid solid objects: they keep EXACTLY the same shape, the same smooth white stone dome and the same printed label at all times, never bend, melt or deform. Faces keep the same identity. Lips stay closed the whole time: no talking, no laughing with open mouth, no teeth showing, only soft closed-lip smiles. Subtle handheld smartphone camera, natural light. No text added. Static camera framing, the empty wall above the heads stays empty.",
+   "image_url": "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a23706-bbc1-7b7a-b986-e323be34cfcb/b6ed3ebd-bbe1-4919-b449-a9abf42ec7b9.png",
+   "duration": 5,
+   "sound": "off",
+   "cfg_scale": 0.6
+  }
+ },
+ "k46_hc2": {
+  "endpoint": "kling-video/v3.0/std/image-to-video",
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a23707-706b-7c4a-81e4-c94a6d593f14/923d9327-9f42-4c1b-8319-704f1c01ceef.mp4"
+  ],
+  "body": {
+   "prompt": "She finishes tying the red satin bow around the GEODA stick, pulls the loops tight and shows it to the camera next to the Christmas tree with twinkling lights, smiling with closed lips. The white GEODA deodorant sticks are rigid solid objects: they keep EXACTLY the same shape, the same smooth white stone dome and the same printed label at all times, never bend, melt or deform. Faces keep the same identity. Lips stay closed the whole time: no talking, no laughing with open mouth, no teeth showing, only soft closed-lip smiles. Subtle handheld smartphone camera, natural light. No text added. Static camera framing, the empty wall above the heads stays empty.",
+   "image_url": "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a23706-bcf1-7eb4-a27b-904026b3c423/2198c583-0cbd-4a0b-8ede-48ad751e3238.png",
+   "duration": 5,
+   "sound": "off",
+   "cfg_scale": 0.6
+  }
+ },
+ "k46_hd2": {
+  "endpoint": "kling-video/v3.0/std/image-to-video",
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a23707-71b5-7e0a-87fc-545747c38a85/a891aa6b-dbf1-4e20-ab9c-4b9fb6cd452f.mp4"
+  ],
+  "body": {
+   "prompt": "The man slowly pulls his hand with the GEODA stick back toward himself with a guilty grin, then notices her and freezes; she keeps her arms crossed, raises an eyebrow and shakes her head slightly, lips closed. The white GEODA deodorant sticks are rigid solid objects: they keep EXACTLY the same shape, the same smooth white stone dome and the same printed label at all times, never bend, melt or deform. Faces keep the same identity. Lips stay closed the whole time: no talking, no laughing with open mouth, no teeth showing, only soft closed-lip smiles. Subtle handheld smartphone camera, natural light. No text added. Static camera framing, the empty wall above the heads stays empty.",
+   "image_url": "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a23706-be3b-7be5-9ffc-61e0424b88a5/e0c6f2b4-dd3b-403b-a98c-6b80c8ff3997.png",
+   "duration": 5,
+   "sound": "off",
+   "cfg_scale": 0.6
+  }
+ }
+}
