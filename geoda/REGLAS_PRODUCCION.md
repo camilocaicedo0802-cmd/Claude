@@ -166,7 +166,7 @@ El montador (`pipeline/builder.py`) ya trae estas reglas por defecto.
 48. **Imágenes superpuestas sin fondo y lejos de la cara** (Camilo, 27-nov). Productos y objetos que se superponen al video van
     recortados (sin fondo blanco ni tarjeta), con sombra suave, y nunca sobre la cara de quien habla, tampoco en los
     acercamientos (zona libre: abajo a la izquierda / abajo a la derecha, por encima de la zona segura inferior).
-49. **Motion graphics en 3D, dinámicos y entretenidos** (Camilo, 29-nov, A3-05). Nada de gráficos planos 2D: los motion
+49. **[REEMPLAZADA por la regla 53: ya no se hacen motion graphics]** **Motion graphics en 3D, dinámicos y entretenidos** (Camilo, 29-nov, A3-05). Nada de gráficos planos 2D: los motion
     se hacen en 3D real con Three.js en local (`pipeline/m3d/`: `lib.js` piezas comunes, una escena por plano, `runjobs.sh`
     renderiza en paralelo en el Chromium del entorno, costo US$0). La GEODA se modela en 3D con la etiqueta REAL de la foto
     (torno con la silueta de la foto; girarla máx. ±40° para que la etiqueta no se deforme); frascos genéricos sin marca.
@@ -187,6 +187,11 @@ El montador (`pipeline/builder.py`) ya trae estas reglas por defecto.
     su misma forma y aspecto de cristal mineral. Revisar cuadro a cuadro (recorte ampliado de la cúpula) cada clip IA donde
     la piedra se toque. `kit/broll/k_toalla_0.mp4`: usar solo 0,45-1,5 s (desde ~1,6 s la cúpula se ve como crema); para
     completar el 'sécala', seguir con `k_tapa_0.mp4` (GEODA real con la tapa, intacta).
+53. **PROHIBIDO hacer videos con motion graphics** (Camilo, 2-dic: se los prohibieron porque no se ven vendedores). Ni el formato
+    "Faceless / motion graphics" ni hooks o planos hechos con gráficos animados (2D o 3D: botones, calendarios, sellos, pedestales,
+    contadores, íconos animados). En su lugar: personas reales o avatares IA realistas, producto real y escenas IA realistas
+    (UGC, demo, POV, testimonio, podcast, calle). Los videos del brief con formato motion graphics se cambian a otro formato
+    vendedor (avisar a Camilo cuál). Los motion graphics ya entregados no se rehacen salvo que Camilo lo pida.
 
 ## Entrega
 34. Carpeta `GEODA_60/TOFU|MOFU|BOFU/A1…` con las versiones vigentes, `CTA_alternos/` para los re-exports de CTA y un

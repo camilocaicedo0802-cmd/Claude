@@ -24,7 +24,8 @@ la misma voz al mismo tiempo; dentro de un video, cada personaje conserva su voz
 
 (Sin `/` ni `:`, que no se permiten en nombres de archivo.)
 
-Formato faceless / motion graphics: referencia `geoda/videos/GEO-MOFU-A1-07/` (`mg.py`: escenas animadas en Python con el
+**PROHIBIDO desde el 2-dic (regla 53): no hacer motion graphics; los videos de ese formato se cambian a otro formato vendedor (avisar a Camilo).**
+Formato faceless / motion graphics (solo historia): referencia `geoda/videos/GEO-MOFU-A1-07/` (`mg.py`: escenas animadas en Python con el
 recorte real del producto, fondo que siempre se mueve, SFX sintetizados; costo US$0).
 
 ## Videos extra modelados de referencias (HECHOS)
@@ -128,7 +129,7 @@ En los próximos ángulos: si hay pocos BOFU, agregar BOFU extra igual (guiones 
 ## Lote 10
 | # | Video | Formato | Duración | CTA | Nota |
 |---|---|---|---|---|---|
-| 1 | GEO-MOFU-A7-04 | Faceless / motion graphics | 33 s | Envío a toda Colombia | Faceless/motion: gráficos sobre fotos reales (ref. `pipeline/motion_v3.py`). |
+| 1 | GEO-MOFU-A7-04 | ~~Faceless / motion graphics~~ → cambiar formato (regla 53) | 33 s | Envío a toda Colombia | Faceless/motion: gráficos sobre fotos reales (ref. `pipeline/motion_v3.py`). |
 | 2 | GEO-MOFU-A7-05 | Testimonio | 33 s | Se agota rápido | Testimonio generado: sin contar resultados como reales. |
 | 3 | GEO-BOFU-A7-06 | UGC con avatar IA | 18 s | Combo 2x para regalar | UGC: voz en off storytime, la avatar no mueve los labios (ref. `pipeline/build_a101_v2.py`). |
 | 4 | GEO-TOFU-A8-01 | UGC con avatar IA (storytime) | 36 s | 1 piedra te dura 1 año (ahorro) | UGC: voz en off storytime, la avatar no mueve los labios (ref. `pipeline/build_a101_v2.py`). |

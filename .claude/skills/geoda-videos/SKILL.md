@@ -44,8 +44,10 @@ Habla siempre en español, con frases simples. Al final de **cada respuesta** ma
 - **Etiqueta perfecta o sin etiqueta.** Producto real (foto o clip revisado del kit) mínimo 2-3 s y en el cierre.
   Agua solo en la punta de la piedra. Piedra boca abajo → etiqueta invertida.
 - **Nada de escenas estáticas**: TODOS los planos se mueven (personas, fondos y producto). Nunca una foto fija con zoom.
-  **Motion graphics = 3D** (regla 49): Three.js en local con `pipeline/m3d/` (ej. `geoda/videos/GEO-MOFU-A3-05/`), GEODA 3D con la
-  etiqueta real, cámara siempre en movimiento, rebotes, partículas, texto 3D; nada de gráficos planos.
+- **PROHIBIDO hacer motion graphics** (regla 53, Camilo 2-dic: no se ven vendedores). Ni videos de formato "Faceless / motion
+  graphics" ni hooks o planos con gráficos animados 2D/3D (botones, calendarios, sellos, pedestales, contadores). Usar personas o
+  avatares realistas, producto real y escenas IA realistas. Si el brief pide motion graphics, cambiar el formato (UGC, demo, POV…)
+  y avisar a Camilo. (La regla 49 y `pipeline/m3d/` quedan solo como historia.)
 - **POV: la voz nunca dice "POV"** (regla 50); "POV:" solo en el texto en pantalla.
   Producto real: foto real animada (`pipeline/motion_v3.py`: giro, destellos, brillo) o fondo en video + producto real
   compuesto cuadro a cuadro (`tools/endcard_anim.py fondo.mp4 salida.mp4 dur alto base [x1,x2] [tubo]`). Cierre listo:
