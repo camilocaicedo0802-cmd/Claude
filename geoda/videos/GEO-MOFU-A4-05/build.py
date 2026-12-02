@@ -24,6 +24,8 @@ DUCHA_X = f'{TMP}/ducha_x.mp4'                         # ducha (Kling, a 0,65x) 
 AXILA_H = f'{G}/a303/tmp/axila_vaiven.mp4'             # GEODA real (etiqueta) en la axila
 AXILA_M = f'{HF}/k_p10_axila_0.mp4'                    # pasadas suaves (A3-10)
 TOALLA = f'{os.path.dirname(os.path.dirname(AQUI))}/kit/broll/k_toalla_0.mp4'
+TAPA = f'{os.path.dirname(os.path.dirname(AQUI))}/kit/broll/k_tapa_0.mp4'   # GEODA real con la tapa puesta (piedra intacta)
+# toalla: solo 0,45-1,5 s (desde ~1,6 s la cúpula se ve como crema, deformada: Camilo 2-dic) y se completa con la tapa
 CAIDA = f'{G}/m3d/out405/m3_a405_b6.mp4'
 
 def vd(k, extra=0.0):
@@ -37,7 +39,7 @@ CLOSE_H = dict(z0=1.28, z1=1.34, fx=0.46, fy=0.3, sharpen=True)       # host má
 CLOSE_G = dict(z0=1.12, z1=1.18, fx=0.5, fy=0.32, sharpen=True)
 
 base = dict(
-    id='GEO_MOFU_A4_05', fmt='PODCAST', version=1, tmp=TMP, out_dir=OUT, vo_dir=VO,
+    id='GEO_MOFU_A4_05', fmt='PODCAST', version=2, tmp=TMP, out_dir=OUT, vo_dir=VO,
     min_face=50, ai_label=False, hook_text_until=3.0, music=f'{AU}/music_847.mp3', music_vol=0.08, cut_sfx_vol=0.12,
     hooks={
         'HA': dict(vo='HA', dur=vd('HA'), subs=False, text=('¿De verdad una piedra', 'dura un año?'),
@@ -56,7 +58,7 @@ base = dict(
         dict(key='B1', vo='B1', dur=vd('B1'), line='Vamos sin rodeos. ¿De verdad dura un año?'),
         dict(key='B2', vo='B2', dur=vd('B2'), line='Depende de cómo la cuides.'),
         dict(key='B3', vo='B3', dur=vd('B3'), line='Uno: úsala todos los días, con pasadas suaves.', big='1', big_y=330, icon_x=880),
-        dict(key='B4', vo='B4', dur=vd('B4'), line='Dos: sécala después de usarla.', big='2', big_y=330, icon_x=880),
+        dict(key='B4', vo='B4', dur=vd('B4'), line='Dos: sécala después de usarla.', big='2', big_y=330, icon_x=915, sub_y=440),   # subtítulo arriba: nunca sobre la piedra ni la tapa
         dict(key='B5', vo='B5', dur=vd('B5'), line='Tres: nunca la dejes en la ducha.', big='3', big_y=330, icon_x=880,
              sfx=[(0.0, f'{AU}/amb_ducha.wav', 0.35), (0.38, f'{AU}/sfx_error.wav', 0.3)]),
         dict(key='B6', vo='B6', dur=vd('B6'), line='Y cuatro: que no se te caiga, porque se parte.', big='4', big_y=330, icon_x=200, sub_cx=300, sub_scale=0.9, sub_y=740,
@@ -104,7 +106,8 @@ def build_shots(cfg, hk):
         'B2': lambda: [B.shot(T, f's45_b2_{d["B2"]:.2f}', w('guest'), d['B2'], ss=SS['B2'], **MED) + (None,)],
         'B3': lambda: [B.shot(T, 's45_b3a', AXILA_H, 1.75, ss=0.0, speed=0.85, z0=1.0, z1=1.06) + (None,),
                        B.shot(T, f's45_b3b_{d["B3"]:.2f}', AXILA_M, d['B3'] - 1.75, ss=0.4, z0=1.02, z1=1.08) + (None,)],
-        'B4': lambda: [B.shot(T, f's45_b4_{d["B4"]:.2f}', TOALLA, d['B4'], ss=0.0, z0=1.0, z1=1.06) + (None,)],
+        'B4': lambda: [B.shot(T, 's45_b4a', TOALLA, 1.6, ss=0.45, speed=0.65, z0=1.0, z1=1.05) + (None,),
+                       B.shot(T, f's45_b4b_{d["B4"]:.2f}', TAPA, d['B4'] - 1.6, ss=1.2, z0=1.04, z1=1.08) + (None,)],
         'B5': lambda: [B.shot(T, f's45_b5_{d["B5"]:.2f}', DUCHA_X, d['B5'], ss=0.0, z0=1.0, z1=1.03, fy=0.43) + ([(310, 590, 770, 1050)],)],
         'B6': lambda: [B.shot(T, f's45_b6_{d["B6"]:.2f}', CAIDA, d['B6'], ss=0.0, z0=1.0, z1=1.02) + ([(590, 450, 900, 1500), (390, 820, 900, 1500), (100, 1020, 360, 1330)],)],
         'B7': lambda: [B.shot(T, f's45_b7_{d["B7"]:.2f}', w('host'), d['B7'], ss=SS['B7'], **CLOSE_H) + (None,)],

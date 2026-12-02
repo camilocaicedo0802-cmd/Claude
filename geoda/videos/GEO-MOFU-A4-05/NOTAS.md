@@ -37,3 +37,9 @@
 - Costo A4-05: 10 imágenes US$0,62 + 31 s WAN 3.0 720p US$2,33 + 10 s Kling US$0,71 = **US$3,65** (voces Gemini y 3D sin costo).
 
 Montaje: `bash insertos.sh` (moño, cierre K8, ducha con X, caída 3D) y luego `python3 build.py` (tomas en `assets.json` -> `G/hf`).
+
+## v2 (2-dic) · corrección de Camilo
+- 0:10 (paso 2, "sécala"): en el clip de la toalla del kit la cúpula de la piedra se veía como crema/deformada después de
+  secarla. Ahora el plano usa solo el tramo 0,45-1,5 s de `k_toalla` (a 0,65x, la piedra tapada por la toalla o lisa) y sigue
+  con `k_tapa` (GEODA real con la tapa puesta, intacta) en "usarla". El subtítulo de ese paso va arriba (`sub_y=440`), nunca
+  sobre la piedra ni la tapa. Regla nueva 52. Lo demás igual (labios 0 ms, -14 LUFS); sin costo adicional.

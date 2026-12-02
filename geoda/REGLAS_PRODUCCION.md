@@ -182,6 +182,11 @@ El montador (`pipeline/builder.py`) ya trae estas reglas por defecto.
     narración fluida, expresiva y envolvente, entonaciones naturales, pausas y cambios de ritmo, énfasis en las preguntas,
     suspenso, sorpresa, emoción o intriga según el momento; cercana, auténtica y dinámica, como una persona que cuenta una
     historia y mantiene al espectador conectado de principio a fin. Nunca robótica, monótona ni artificial.
+52. **La piedra es una piedra: nunca se deforma** (Camilo, 2-dic, A4-05). En ninguna toma la cúpula de la GEODA puede verse
+    blanda, cremosa, aplastada, mojada como pasta o con otra forma después de secarla, aplicarla o taparla: conserva siempre
+    su misma forma y aspecto de cristal mineral. Revisar cuadro a cuadro (recorte ampliado de la cúpula) cada clip IA donde
+    la piedra se toque. `kit/broll/k_toalla_0.mp4`: usar solo 0,45-1,5 s (desde ~1,6 s la cúpula se ve como crema); para
+    completar el 'sécala', seguir con `k_tapa_0.mp4` (GEODA real con la tapa, intacta).
 
 ## Entrega
 34. Carpeta `GEODA_60/TOFU|MOFU|BOFU/A1…` con las versiones vigentes, `CTA_alternos/` para los re-exports de CTA y un
