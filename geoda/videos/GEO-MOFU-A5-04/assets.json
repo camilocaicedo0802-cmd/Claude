@@ -1,0 +1,232 @@
+{
+ "m4_ref": {
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a238a5-3504-7fd6-9e51-258efa106049/fd25fff8-4a22-4f9e-8ec0-d177852322b3.png"
+  ],
+  "body": {
+   "resolution": "1k",
+   "aspect_ratio": "9:16",
+   "quality": "medium",
+   "enhance_prompt": false,
+   "prompt": "Vertical 9:16 realistic photo of a simple home test setup: two IDENTICAL plain matte black long-sleeve button-up shirts hang side by side on wooden hangers from a simple metal clothes rack, in front of a plain light grey wall, soft even daylight. The two shirts are clean deep black, with nothing on them. The shirts fill the middle and lower part of the frame; the upper 35% of the frame is the plain empty grey wall. Realistic smartphone photo. No text, no watermark, no logos, no brand names. The GEODA deodorant stick does not appear."
+  }
+ },
+ "m4_ha": {
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a238a5-eb34-7702-b75b-99f867e915d9/1d3de21a-5e0d-4bd2-87e1-cf74e4cbbbc9.png"
+  ],
+  "body": {
+   "resolution": "1k",
+   "aspect_ratio": "9:16",
+   "quality": "medium",
+   "enhance_prompt": false,
+   "prompt": "Vertical 9:16 realistic photo of the SAME two identical plain matte black button-up shirts hanging side by side on the same metal clothes rack in front of the same plain light grey wall as the first reference image. The LEFT shirt has one huge chalky WHITE deodorant streak smeared across its side, under the sleeve; the RIGHT shirt is perfectly clean deep black. The upper 35% of the frame is the plain empty grey wall. No text, no watermark, no logos, no brand names on the generic stick. The GEODA deodorant stick does not appear.",
+   "image_urls": [
+    "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a238a5-3504-7fd6-9e51-258efa106049/fd25fff8-4a22-4f9e-8ec0-d177852322b3.png"
+   ]
+  }
+ },
+ "m4_hb": {
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a238a5-ec4f-7cec-bb47-e19944744c69/856f0607-d9d2-4f7b-aeac-387e1153f40b.png"
+  ],
+  "body": {
+   "resolution": "1k",
+   "aspect_ratio": "9:16",
+   "quality": "medium",
+   "enhance_prompt": false,
+   "prompt": "Vertical 9:16 realistic close photo: two hands hold two deodorants pointed at each other like crossed swords, in front of a plain matte black shirt fabric background: the left hand holds a generic plain white solid stick deodorant with the cap off, its white chalky solid product visible on top (no brand, no label, no text), the right hand holds the GEODA deodorant stick exactly like the product references (white tube, translucent white alum crystal on top, a clear translucent alum crystal, NOT a roll-on, NOT a cream), with its label (Desodorante, GEODA, 100% NATURAL, EFECTIVO Y SEGURO, 24h) facing the camera, upright, sharp and readable. The two products meet in the middle of the frame; the upper 35% of the frame is the plain black fabric background. No text, no watermark, no logos, no brand names on the generic stick.",
+   "image_urls": [
+    "https://d3snorpfx4xhv8.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/00cb1085-fa0c-4a03-a446-05649f4e916e.jpeg",
+    "https://d3snorpfx4xhv8.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/6f52cc8c-3f5d-49ad-a82f-8974d41b2c71.jpeg"
+   ]
+  }
+ },
+ "m4_hc": {
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a238a5-ed69-7473-af85-acd291beafbc/a0df7222-2973-4ef9-8a2d-1be433e60a44.png"
+  ],
+  "body": {
+   "resolution": "1k",
+   "aspect_ratio": "9:16",
+   "quality": "medium",
+   "enhance_prompt": false,
+   "prompt": "Vertical 9:16 realistic top-down photo of a clean white table: a plain matte black button-up shirt lies flat in the middle; on its left side lies a generic plain white solid stick deodorant with the cap off, its white chalky solid product visible on top (no brand, no label, no text), on its right side stands the GEODA deodorant stick exactly like the product references (white tube, translucent white alum crystal on top, a clear translucent alum crystal, NOT a roll-on, NOT a cream), with its label (Desodorante, GEODA, 100% NATURAL, EFECTIVO Y SEGURO, 24h) facing the camera, upright, sharp and readable; a small round kitchen timer sits at the top of the shirt. The upper 30% of the frame is the plain white table. No text, no watermark, no logos, no brand names on the generic stick.",
+   "image_urls": [
+    "https://d3snorpfx4xhv8.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/00cb1085-fa0c-4a03-a446-05649f4e916e.jpeg",
+    "https://d3snorpfx4xhv8.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/6f52cc8c-3f5d-49ad-a82f-8974d41b2c71.jpeg"
+   ]
+  }
+ },
+ "m4_hc2": {
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a238a6-f36c-7dc1-ac03-7f431b6f19cd/6a1027fe-0eac-4bae-9ed7-81406d342fc3.png"
+  ],
+  "body": {
+   "resolution": "1k",
+   "aspect_ratio": "9:16",
+   "quality": "medium",
+   "enhance_prompt": false,
+   "prompt": "Vertical 9:16 realistic top-down photo of a clean white table: a plain matte black button-up shirt lies flat in the middle; on its left side lies a generic plain white solid stick deodorant with the cap off, its white chalky solid product visible on top (no brand, no label, no text), on its right side stands the GEODA deodorant stick exactly like the product references (white tube, translucent white alum crystal on top, a clear translucent alum crystal, NOT a roll-on, NOT a cream), with its label (Desodorante, GEODA, 100% NATURAL, EFECTIVO Y SEGURO, 24h) facing the camera, upright, sharp and readable; a small round white kitchen timer sits at the top of the shirt. There are only these three objects: no loose crystals, no stones, nothing else on the table. The upper 30% of the frame is the plain white table. No text, no watermark, no logos, no brand names on the generic stick.",
+   "image_urls": [
+    "https://d3snorpfx4xhv8.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/00cb1085-fa0c-4a03-a446-05649f4e916e.jpeg",
+    "https://d3snorpfx4xhv8.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/6f52cc8c-3f5d-49ad-a82f-8974d41b2c71.jpeg"
+   ]
+  }
+ },
+ "m4_hd": {
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a238a5-ee69-7dba-89aa-fc066bb3a253/99f0ebe3-61b1-45bd-9258-cfc1eb6f1a7e.png"
+  ],
+  "body": {
+   "resolution": "1k",
+   "aspect_ratio": "9:16",
+   "quality": "medium",
+   "enhance_prompt": false,
+   "prompt": "Vertical 9:16 realistic close photo: a plain matte black button-up shirt lies flat on a bed with a light duvet; a man's hand with light-brown skin holds a generic plain white solid stick deodorant with the cap off, its white chalky solid product visible on top (no brand, no label, no text) just above the black fabric near the armpit seam, about to rub it on the shirt. The upper 35% of the frame is the soft out-of-focus duvet and headboard. No text, no watermark, no logos, no brand names on the generic stick. The GEODA deodorant stick does not appear."
+  }
+ },
+ "m4_b2": {
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a238a5-ef80-7bcc-924b-7cadce7e4271/879188a1-7d37-4d77-bd70-83756146fdd4.png"
+  ],
+  "body": {
+   "resolution": "1k",
+   "aspect_ratio": "9:16",
+   "quality": "medium",
+   "enhance_prompt": false,
+   "prompt": "Vertical 9:16 realistic close photo of the LEFT shirt of the first reference image hanging on its hanger: a man's hand with light-brown skin rubs a generic plain white solid stick deodorant with the cap off, its white chalky solid product visible on top (no brand, no label, no text) firmly on the black fabric at the side under the sleeve, leaving a fresh chalky white streak on the black fabric. The upper 30% of the frame is the plain grey wall. No text, no watermark, no logos, no brand names on the generic stick. The GEODA deodorant stick does not appear.",
+   "image_urls": [
+    "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a238a5-3504-7fd6-9e51-258efa106049/fd25fff8-4a22-4f9e-8ec0-d177852322b3.png"
+   ]
+  }
+ },
+ "m4_b3": {
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a238a5-f09b-7003-a8eb-c071b8698647/66c252c2-9992-45a8-866f-74b44819f5ef.png"
+  ],
+  "body": {
+   "resolution": "1k",
+   "aspect_ratio": "9:16",
+   "quality": "medium",
+   "enhance_prompt": false,
+   "prompt": "Vertical 9:16 realistic close photo of the RIGHT shirt of the first reference image hanging on its hanger: a man's hand with light-brown skin glides the GEODA deodorant stick exactly like the product references (white tube, translucent white alum crystal on top, a clear translucent alum crystal, NOT a roll-on, NOT a cream), with its label (Desodorante, GEODA, 100% NATURAL, EFECTIVO Y SEGURO, 24h) facing the camera, upright, sharp and readable, whose clear crystal top is wet with a few water drops, on the black fabric at the side under the sleeve; the fabric stays perfectly clean deep black, no residue, no white marks. The upper 30% of the frame is the plain grey wall. No text, no watermark, no logos, no brand names on the generic stick.",
+   "image_urls": [
+    "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a238a5-3504-7fd6-9e51-258efa106049/fd25fff8-4a22-4f9e-8ec0-d177852322b3.png",
+    "https://d3snorpfx4xhv8.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/00cb1085-fa0c-4a03-a446-05649f4e916e.jpeg",
+    "https://d3snorpfx4xhv8.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/6f52cc8c-3f5d-49ad-a82f-8974d41b2c71.jpeg"
+   ]
+  }
+ },
+ "m4_b5": {
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a238a5-f1b2-70ce-8299-1492832612a6/ca3084a0-39c4-4cf3-b4ef-17160ef42e7d.png"
+  ],
+  "body": {
+   "resolution": "1k",
+   "aspect_ratio": "9:16",
+   "quality": "medium",
+   "enhance_prompt": false,
+   "prompt": "Vertical 9:16 realistic photo of the SAME two identical plain matte black button-up shirts hanging side by side on the same metal clothes rack in front of the same plain light grey wall as the first reference image: two hands with light-brown skin hold a big plain white bath towel stretched open in front of the two shirts, about to cover both of them completely. The upper 30% of the frame is the plain empty grey wall. No text, no watermark, no logos, no brand names on the generic stick. The GEODA deodorant stick does not appear.",
+   "image_urls": [
+    "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a238a5-3504-7fd6-9e51-258efa106049/fd25fff8-4a22-4f9e-8ec0-d177852322b3.png"
+   ]
+  }
+ },
+ "k4_ref": {
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a238a6-f48a-7352-abf1-7ecfb099c0cf/1fb5d597-f3d1-47e5-b108-3d05d2d1b9dd.mp4"
+  ],
+  "body": {
+   "prompt": "The two black shirts sway gently on their hangers as if touched by a light breeze; very slow camera push-in. The grey wall at the top stays empty. Realistic smartphone video.",
+   "image_url": "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a238a5-3504-7fd6-9e51-258efa106049/fd25fff8-4a22-4f9e-8ec0-d177852322b3.png",
+   "duration": 4,
+   "sound": "off",
+   "cfg_scale": 0.6
+  }
+ },
+ "k4_ha": {
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a238a6-f5a4-7034-bec1-38213608b22a/77f3cf44-cd71-4bda-b3c9-a61552738791.mp4"
+  ],
+  "body": {
+   "prompt": "Slow camera push-in toward the white streak on the left shirt; both shirts sway gently on their hangers. The grey wall at the top stays empty. Realistic smartphone video.",
+   "image_url": "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a238a5-eb34-7702-b75b-99f867e915d9/1d3de21a-5e0d-4bd2-87e1-cf74e4cbbbc9.png",
+   "duration": 4,
+   "sound": "off",
+   "cfg_scale": 0.6
+  }
+ },
+ "k4_hb": {
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a238a6-f6f9-7b3a-b787-cc1582cb4e00/374a86d4-188f-4bf9-9dcb-81b0ac6e1549.mp4"
+  ],
+  "body": {
+   "prompt": "The two hands clash the two deodorants together twice like sword fighters, then hold them crossed and still. The GEODA stick keeps exactly the same shape and label and does not rotate. Realistic smartphone video.",
+   "image_url": "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a238a5-ec4f-7cec-bb47-e19944744c69/856f0607-d9d2-4f7b-aeac-387e1153f40b.png",
+   "duration": 4,
+   "sound": "off",
+   "cfg_scale": 0.6
+  }
+ },
+ "k4_hc": {
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a238a7-97d5-7d28-973f-d6e6078d65d1/860f73c9-80e5-4418-bc2f-0b85b2fb1f4a.mp4"
+  ],
+  "body": {
+   "prompt": "Very slow top-down camera push-in toward the shirt; the white kitchen timer dial slowly turns and the shirt fabric moves slightly. The GEODA stick keeps exactly the same shape and label and does not rotate. Realistic smartphone video.",
+   "image_url": "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a238a6-f36c-7dc1-ac03-7f431b6f19cd/6a1027fe-0eac-4bae-9ed7-81406d342fc3.png",
+   "duration": 4,
+   "sound": "off",
+   "cfg_scale": 0.6
+  }
+ },
+ "k4_hd": {
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a238a6-f812-7f08-a794-a158e4d91a8a/6dafaf29-bdab-43ed-b077-2de2b15da476.mp4"
+  ],
+  "body": {
+   "prompt": "The hand rubs the white deodorant stick firmly back and forth on the black fabric twice, leaving a visible chalky white streak. Slow camera push-in. Realistic smartphone video.",
+   "image_url": "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a238a5-ee69-7dba-89aa-fc066bb3a253/99f0ebe3-61b1-45bd-9258-cfc1eb6f1a7e.png",
+   "duration": 4,
+   "sound": "off",
+   "cfg_scale": 0.6
+  }
+ },
+ "k4_b2": {
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a238a6-f927-71d8-b490-8b66a246f1b3/a2234b39-bc40-4c2b-a918-1a79daa89d0b.mp4"
+  ],
+  "body": {
+   "prompt": "The hand rubs the white deodorant stick up and down twice on the black fabric under the sleeve, and the chalky white streak grows bigger and whiter. Static camera. Realistic smartphone video.",
+   "image_url": "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a238a5-ef80-7bcc-924b-7cadce7e4271/879188a1-7d37-4d77-bd70-83756146fdd4.png",
+   "duration": 4,
+   "sound": "off",
+   "cfg_scale": 0.6
+  }
+ },
+ "k4_b3": {
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a238a6-fa49-74e9-930c-c6b2b91e574b/de0f98dd-a126-4b3a-a871-b6392861302d.mp4"
+  ],
+  "body": {
+   "prompt": "The hand glides the GEODA stick gently up and down twice on the black fabric under the sleeve; it is a clear crystal stone, it leaves no residue: the fabric stays perfectly clean deep black, no white marks, no wet marks. Static camera. The GEODA stick keeps exactly the same shape and label and does not rotate. Realistic smartphone video.",
+   "image_url": "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a238a5-f09b-7003-a8eb-c071b8698647/66c252c2-9992-45a8-866f-74b44819f5ef.png",
+   "duration": 4,
+   "sound": "off",
+   "cfg_scale": 0.6
+  }
+ },
+ "k4_b5": {
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a238a6-fb4e-7c4f-a4ae-29390b2b7879/b49637ba-eb0a-4521-b4f9-b302fb0411b4.mp4"
+  ],
+  "body": {
+   "prompt": "The two hands lift the white towel up and hang it over both shirts, covering them completely, then let go. Static camera. Realistic smartphone video.",
+   "image_url": "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a238a5-f1b2-70ce-8299-1492832612a6/ca3084a0-39c4-4cf3-b4ef-17160ef42e7d.png",
+   "duration": 4,
+   "sound": "off",
+   "cfg_scale": 0.6
+  }
+ }
+}

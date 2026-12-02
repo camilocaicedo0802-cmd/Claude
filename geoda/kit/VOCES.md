@@ -53,6 +53,7 @@ Los personajes pueden cambiar entre videos; dentro de un video cada personaje co
 | Camisa blanca (Pixar, sin boca) · `videos/GEO-TOFU-A5-03/assets.json` (c5_ref) | Leda (gemini-3.1-flash-tts-preview) | tímida y miedosa, aguda; grito de alegría en '¡Por fin!' | A5-03 |
 | Camisa negra (Pixar, sin boca) | Algenib (gemini-3.8-flash-tts) | gruñona y resignada, humor seco, suspira | A5-03 |
 | Narradora del cuento de las camisas (M, ~30) | Erinome (gemini-3.8-flash-tts) | suspenso dramático con humor, ternura y alegría (regla 51) | A5-03 |
+| Narrador de la prueba de las camisas (H, ~30, Bogotá), solo manos | Achird (gemini-3.1-flash-tts-preview) | creador que hace un experimento: intriga, humor, suspenso antes de destapar (regla 51) | A5-04 |
 
 Cada lote tiene dos voces sugeridas en LOTES.md (una M y una H).
 Agregar aquí cada personaje nuevo (y su voz) al crearlo, para que otros videos lo repitan igual.
