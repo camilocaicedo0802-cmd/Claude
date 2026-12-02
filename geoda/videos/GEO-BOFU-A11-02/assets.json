@@ -1,0 +1,122 @@
+{
+ "p12_dad": {
+  "endpoint": "marketing-studio/image",
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a23796-770c-78fd-8bfd-3cff0203562e/623aeb77-71c2-44bf-b517-58e19367cd36.png"
+  ],
+  "body": {
+   "resolution": "1k",
+   "aspect_ratio": "9:16",
+   "quality": "medium",
+   "enhance_prompt": false,
+   "prompt": "Realistic smartphone UGC photo, vertical 9:16, soft window light. JULIAN: a 44-year-old Colombian father, light-tan skin, short black hair with a little grey at the temples, short trimmed dark beard, warm brown eyes, wearing a navy-blue long-sleeve henley shirt. He stands in the living room of his bright Bogota apartment with a grey sofa and a window, friendly relaxed smile with lips closed, looking at the camera, upper body. Natural skin texture, not a model. No text, no logos."
+  }
+ },
+ "s12_hb": {
+  "endpoint": "MCP Higgsfield · gpt_image_2_6 (quality medium, 1k, 9:16)",
+  "job_id": "4a91831d-b090-4ba9-8808-0dd0635615ea",
+  "urls": [
+   "https://d8j0ntlcm91z4.cloudfront.net/user_341Fi9SEm6znl4KtR1dsdfQmKsA/hf_20261202_164217_4a91831d-b090-4ba9-8808-0dd0635615ea.png"
+  ],
+  "body": {
+   "prompt": "Realistic smartphone UGC video still, vertical 9:16, handheld phone, soft natural window light, realistic Colombian apartment. A family of four squeezed together in front of the camera in a bright white-tiled apartment bathroom, all leaning in to fit in the frame, everyone fully dressed: in the center the SAME man as the first reference image (JULIAN: 44-year-old Colombian father, short black hair with a little grey at the temples, short trimmed dark beard, navy-blue long-sleeve henley shirt), who holds ONE deodorant stick toward the camera at chest height; The deodorant is EXACTLY the product of the last two reference images: a white plastic stick tube with a rounded translucent white alum crystal dome on top, a clear plastic cap on, and the same front label ('Desodorante', big 'GEODA' logo in dark navy with a teal gem as the O, navy pill '100% NATURAL', teal 'EFECTIVO Y SEGURO', '24h'), same shape and proportions, label sharp and facing the camera. On the left the SAME woman as the second reference image (PATRICIA: 42-year-old Colombian mother, dark-brown hair in a low ponytail, small pearl stud earrings, sage-green knit cardigan over a plain white t-shirt); on the right the SAME boy as the third reference image (SAMUEL: Colombian schoolboy, short dark-brown hair, white polo shirt with navy-blue collar under a navy-blue zip-up school sweater); and in front, lower, SOFI, a 9-year-old Colombian girl with dark-brown hair in two braids, wearing a yellow sweatshirt. Everyone looks at the camera with a happy closed-lip smile; all mouths are CLOSED, no teeth visible. FRAMING: the top 35% of the frame is plain white tiled wall (space for text); the heads are in the middle of the frame; camera fixed at chest height. Natural skin texture, not models. No text, no logos, no watermarks.",
+   "referencias": [
+    "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a23796-770c-78fd-8bfd-3cff0203562e/623aeb77-71c2-44bf-b517-58e19367cd36.png",
+    "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a23709-cecd-755b-b1d5-533bf47862c5/b20484d7-c89b-46f9-9c48-bb3154ac24c2.png",
+    "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a23709-cff4-72cc-99ff-4fdbefb6677e/bc24d0d9-bf49-45d4-9c8c-39330581d0b2.png",
+    "https://d3snorpfx4xhv8.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/00cb1085-fa0c-4a03-a446-05649f4e916e.jpeg",
+    "https://d3snorpfx4xhv8.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/6f52cc8c-3f5d-49ad-a82f-8974d41b2c71.jpeg"
+   ]
+  }
+ },
+ "s12_b4": {
+  "endpoint": "MCP Higgsfield · gpt_image_2_6 (quality medium, 1k, 9:16)",
+  "job_id": "c118c96e-da20-44d0-8269-e496b0b20e0b",
+  "urls": [
+   "https://d8j0ntlcm91z4.cloudfront.net/user_341Fi9SEm6znl4KtR1dsdfQmKsA/hf_20261202_164217_c118c96e-da20-44d0-8269-e496b0b20e0b.png"
+  ],
+  "body": {
+   "prompt": "Realistic smartphone UGC video still, vertical 9:16, handheld phone, soft natural window light, realistic Colombian apartment. Subject: the SAME man as the first reference image (JULIAN: 44-year-old Colombian father, short black hair with a little grey at the temples, short trimmed dark beard, navy-blue long-sleeve henley shirt). His mouth is CLOSED, lips together. At the open front door of his apartment he receives a plain brown cardboard shipping box with NO logos and no text from a delivery man who is seen only from behind on the right edge of the frame (motorcycle helmet and a plain grey jacket, his face is not visible). The father holds the box with both hands with a satisfied closed-lip smile. FRAMING: the top 40% of the frame is plain empty wall and door frame (space for text); his head is in the middle of the frame; camera fixed at chest height. Natural skin texture, not models. No text, no logos, no watermarks.",
+   "referencias": [
+    "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a23796-770c-78fd-8bfd-3cff0203562e/623aeb77-71c2-44bf-b517-58e19367cd36.png"
+   ]
+  }
+ },
+ "s12_b5": {
+  "endpoint": "MCP Higgsfield · gpt_image_2_6 (quality medium, 1k, 9:16)",
+  "job_id": "f46f101f-7d36-46f4-a911-381ff5967dcc",
+  "urls": [
+   "https://d8j0ntlcm91z4.cloudfront.net/user_341Fi9SEm6znl4KtR1dsdfQmKsA/hf_20261202_164218_f46f101f-7d36-46f4-a911-381ff5967dcc.png"
+  ],
+  "body": {
+   "prompt": "Realistic smartphone UGC video still, vertical 9:16, handheld phone, soft natural window light, realistic Colombian apartment. In the apartment living room, the SAME boy as the first reference image (SAMUEL: Colombian schoolboy, short dark-brown hair, white polo shirt with navy-blue collar under a navy-blue zip-up school sweater, grey trousers), fully dressed, hugs a white deodorant stick tightly against his chest with both hands; his hands cover the whole label, only the clear plastic cap and the white crystal dome peek out above his hands. He turns his shoulders away protectively with a playful look and his mouth CLOSED. On the left edge of the frame his little sister (SOFI, a 9-year-old Colombian girl with dark-brown hair in two braids, wearing a yellow sweatshirt) is seen only from behind, reaching one arm toward the stick; her face is not visible. FRAMING: the top 40% of the frame is plain empty wall (space for text); the boy's head is in the middle of the frame; camera fixed at chest height. Natural skin texture, not models. No text, no logos, no watermarks.",
+   "referencias": [
+    "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a23709-cff4-72cc-99ff-4fdbefb6677e/bc24d0d9-bf49-45d4-9c8c-39330581d0b2.png",
+    "https://d3snorpfx4xhv8.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/00cb1085-fa0c-4a03-a446-05649f4e916e.jpeg",
+    "https://d3snorpfx4xhv8.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/6f52cc8c-3f5d-49ad-a82f-8974d41b2c71.jpeg"
+   ]
+  }
+ },
+ "s12_hc": {
+  "endpoint": "MCP Higgsfield · gpt_image_2_6 (quality medium, 1k, 9:16)",
+  "job_id": "adae7f71-19eb-4f84-af5d-f135bf80161f",
+  "urls": [
+   "https://d8j0ntlcm91z4.cloudfront.net/user_341Fi9SEm6znl4KtR1dsdfQmKsA/hf_20261202_164217_adae7f71-19eb-4f84-af5d-f135bf80161f.png"
+  ],
+  "body": {
+   "prompt": "Realistic smartphone UGC video still, vertical 9:16, handheld phone, soft natural window light, realistic Colombian apartment. Subject: the SAME man as the first reference image (JULIAN: 44-year-old Colombian father, short black hair with a little grey at the temples, short trimmed dark beard, navy-blue long-sleeve henley shirt). His mouth is CLOSED, lips pressed together. In his bathroom next to the mirror he holds up a plain glossy black aerosol deodorant spray can with NO label, no brand and no text, upside down next to his face, clearly empty, and looks at the camera with a deadpan resigned expression, one eyebrow raised. FRAMING: the top 40% of the frame is plain empty wall (space for text); his head is in the middle of the frame; camera fixed at chest height. Natural skin texture, not models. No text, no logos, no watermarks.",
+   "referencias": [
+    "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a23796-770c-78fd-8bfd-3cff0203562e/623aeb77-71c2-44bf-b517-58e19367cd36.png"
+   ]
+  }
+ },
+ "k12_hb": {
+  "endpoint": "MCP Higgsfield · kling3_0_turbo (720p, 5 s, 9:16)",
+  "job_id": "b362ef89-3ce7-47bf-b8d3-2bc0bce7a822",
+  "urls": [
+   "https://d8j0ntlcm91z4.cloudfront.net/user_341Fi9SEm6znl4KtR1dsdfQmKsA/hf_20261202_164639_b362ef89-3ce7-47bf-b8d3-2bc0bce7a822.mp4"
+  ],
+  "body": {
+   "prompt": "The whole family leans in a little closer to the camera together; the father raises the deodorant stick slightly higher toward the camera and nods; the girl waves one hand. Everyone keeps a happy closed-lip smile: all mouths stay closed the whole time, no teeth visible, nobody talks and nobody laughs. The deodorant stick keeps exactly the same shape and the same label, it does not rotate and the label always faces the camera. Realistic handheld smartphone UGC video, natural motion, fixed camera.",
+   "start_image": "s12_hb"
+  }
+ },
+ "k12_b4": {
+  "endpoint": "MCP Higgsfield · kling3_0_turbo (720p, 5 s, 9:16)",
+  "job_id": "c2201b24-db79-450a-83eb-e2d4a753583c",
+  "urls": [
+   "https://d8j0ntlcm91z4.cloudfront.net/user_341Fi9SEm6znl4KtR1dsdfQmKsA/hf_20261202_164641_c2201b24-db79-450a-83eb-e2d4a753583c.mp4"
+  ],
+  "body": {
+   "prompt": "The father takes the cardboard box from the delivery man's hands, lifts it slightly and nods, satisfied; the delivery man's arms move out of the frame. The father's lips stay sealed the whole time in a closed-lip smile, his teeth are never visible, he does not talk and does not laugh. Realistic handheld smartphone UGC video, natural motion, fixed camera.",
+   "start_image": "s12_b4"
+  }
+ },
+ "k12_b5": {
+  "endpoint": "MCP Higgsfield · kling3_0_turbo (720p, 5 s, 9:16)",
+  "job_id": "1e92838e-adf0-4f05-820e-1ab2e73dfd77",
+  "urls": [
+   "https://d8j0ntlcm91z4.cloudfront.net/user_341Fi9SEm6znl4KtR1dsdfQmKsA/hf_20261202_164640_1e92838e-adf0-4f05-820e-1ab2e73dfd77.mp4"
+  ],
+  "body": {
+   "prompt": "The boy hugs the deodorant stick tighter against his chest and twists his shoulders away, shaking his head no with a playful smirk; the little girl, seen only from behind and never turning around, stretches her arm trying to reach it and he dodges. Both mouths stay closed the whole time, nobody talks and nobody laughs. The boy's hands keep covering the stick. Realistic handheld smartphone UGC video, natural motion, fixed camera.",
+   "start_image": "s12_b5"
+  }
+ },
+ "k12_hc": {
+  "endpoint": "MCP Higgsfield · kling3_0_turbo (720p, 5 s, 9:16)",
+  "job_id": "ea80f825-e2e7-4c65-b31d-f04434dc2ac9",
+  "urls": [
+   "https://d8j0ntlcm91z4.cloudfront.net/user_341Fi9SEm6znl4KtR1dsdfQmKsA/hf_20261202_164639_ea80f825-e2e7-4c65-b31d-f04434dc2ac9.mp4"
+  ],
+  "body": {
+   "prompt": "He shakes the empty black spray can next to his ear, then taps its base with his other hand: nothing comes out; he looks at the camera with a resigned deadpan face and raises both eyebrows. His lips stay pressed together the whole time, his teeth are never visible, he does not talk and does not laugh. Nothing is sprayed. Realistic handheld smartphone UGC video, natural motion, fixed camera.",
+   "start_image": "s12_hc"
+  }
+ },
+ "nota": "La API REST de Higgsfield se quedó sin saldo después de p12_dad ('credit balance is too low'): las 4 escenas y los 4 clips se generaron con la cuenta Higgsfield conectada por MCP (créditos del plan). Tramos usados: k12_hb 0-2,72 s a 0,75x (después sonríen con dientes), k12_b4 0,2-1,6 s, k12_b5 0-1,9 s, k12_hc 0,3-3,1 s. Reutilizados: kit/fondos/k_banofondo_anim.mp4 (cierre K8), k_p_xmas del A2-02 (cierre K2). Insertos 3D: m3d_a112.js.",
+ "costo": {
+  "api_rest_usd": 0.05,
+  "mcp_creditos": 34
+ }
+}

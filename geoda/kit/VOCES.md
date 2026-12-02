@@ -45,6 +45,7 @@ Los personajes pueden cambiar entre videos; dentro de un video cada personaje co
 | Host de podcast de bienestar (H, ~34, Bogotá) | Sadaltager (gemini-3.8-flash-tts) | curioso y un poco escéptico con humor, preguntas que suben (regla 51) | A4-05 |
 | Persona del equipo de GEODA en el podcast (M, ~36, Medellín) | Kore (gemini-3.8-flash-tts) | segura, cálida y práctica, enumera los cuidados con claridad; nunca 'fundadora' | A4-05 |
 | Patricia, mamá UGC (M, ~42, Bogotá) · ref. `personajes/patricia/patricia_ref.png`; hijo Samuel (sin voz) · `personajes/samuel/samuel_ref.png` | Sulafat (gemini-3.8-flash-tts) | storytime de mamá: preocupada con gracia al inicio, alivio al descubrir la piedra, orgullosa al final; perfil sin frases entre comillas; escribir 'Geóda' | A11-01 |
+| Julián, papá UGC (H, ~44, Bogotá) · ref. `personajes/julian/julian_ref.png` (familia: `familia_ref.png`) | Sadachbia (gemini-3.1-flash-tts-preview, el 3.8 sin cupo) | papá práctico y con humor, orgulloso de su jugada; pedir ritmo tranquilo y conversado (con 'ágil' el video BOFU quedaba en 15 s) | A11-02 |
 
 Cada lote tiene dos voces sugeridas en LOTES.md (una M y una H).
 Agregar aquí cada personaje nuevo (y su voz) al crearlo, para que otros videos lo repitan igual.
