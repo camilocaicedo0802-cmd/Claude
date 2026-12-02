@@ -61,7 +61,19 @@ Habla siempre en español, con frases simples. Al final de **cada respuesta** ma
   Toda imagen de una persona (cara, cuerpo o sus manos) se anima con Kling y se usa el clip con una acción (oler, rociar,
   aplicar, abotonarse, escribir, colgar la chaqueta…). (Ver también: nada de escenas estáticas.)
 - **Labios**: la voz que se oye es de quien mueve los labios. Avatares UGC = voz en off (la avatar no habla a cámara).
-  Personas que hablan (podcast, calle) = WAN 3.0 con audio nativo, **una toma larga por persona** y solo su plano cuando habla.
+  Personas que hablan (podcast, calle) = **una toma larga por persona** y solo su plano cuando habla, con la voz de Gemini como
+  audio de `alibaba/wan-3.0/reference-to-video` (`image_urls` + `audio_urls`; `pipeline/tools/mkwan.py`: 0,2 s de silencio
+  inicial y relleno al segundo entero). La voz final es ese audio de entrada cortado por frase (`cut_lines.py`) y cada plano
+  arranca donde empieza su frase en el clip (`SS` en `geoda/videos/GEO-MOFU-A4-05/build.py`). Verificar con
+  `pipeline/tools/lagchk.py` (desfase 0 ms; si una frase tiene una pausa interna comprimida, cortarla sin comprimir).
+  Quien escucha debe tener la boca cerrada (revisar cuadro a cuadro; si la abre, acercamiento al que habla o regenerar).
+- **La piedra nunca se deforma** (regla 52, Camilo 2-dic): en ningún clip IA la cúpula puede verse blanda, cremosa o con otra
+  forma. Revisar con un recorte ampliado de la cúpula. `kit/broll/k_toalla_0.mp4` solo 0,45-1,5 s; luego `k_tapa_0.mp4`.
+- **Sin precios** en ningún video (Camilo lo confirmó otra vez en el A4-04): las frases con $ se cambian por "Paga 2, lleva 3" o
+  por "1 piedra te dura 1 año" (compliance del ángulo A4). K4 "Se agota" solo si el inventario de verdad está bajo:
+  dejar la nota "confirmar antes de pautar".
+- **Entrega**: loudnorm en dos pasadas (I=-14, TP=-1.5, `linear=true`) + `aresample=48000,alimiter=limit=0.84:level=disabled`
+  (con `level` activado el limitador sube el volumen a -12,5 LUFS). Verificar -14 ±0,2.
 - **Dentro de cada video, un personaje = una cara y una voz** (no cambian a mitad del video). Alternar voz de mujer y de
   hombre entre videos del lote.
 - **Sin rótulo "Recreación con IA"** en ningún video (`ai_label=False`; decisión de Camilo del 25-nov). Al publicar, se activa la
