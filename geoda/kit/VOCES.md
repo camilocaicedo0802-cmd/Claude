@@ -10,7 +10,7 @@ Los personajes pueden cambiar entre videos; dentro de un video cada personaje co
 | Presentador de calle (H) | voz nativa WAN 3.0 (toma larga) | energético, acento bogotano | A1-04 |
 | Podcast: presentador e invitada | voces nativas WAN 3.0 (mismas imágenes de `personajes/podcast/`) | conversación natural | A1-05 |
 | Geo, la piedra (Pixar) · ref. `personajes/pixar/geo_ref.png` (sin boca) | Puck | personaje animado, voz aguda, divertida y tierna | A2-02, A3-04 |
-| Narrador Pixar (H) | Charon | narrador de cuento animado, cálido | A2-02 |
+| Narrador Pixar (H) | Charon | narrador de cuento animado, cálido; escribir 'Jeo' (si no, dice 'Geo' a la inglesa) | A2-02, A4-09 |
 | Frasco presumido (Pixar) | Fenrir | voz chillona y exagerada, vendedor de feria | A2-02 |
 | Valentina (Pixar, M 25) · ref. `personajes/pixar/valentina_ref.png` | Leda | voz interior alegre y sincera | A2-02 |
 | Narradora faceless/motion (M) | Zephyr | explicativa, clara, ritmo ágil | (desde A1-07) |
@@ -45,6 +45,7 @@ Los personajes pueden cambiar entre videos; dentro de un video cada personaje co
 | Host de podcast de bienestar (H, ~34, Bogotá) | Sadaltager (gemini-3.8-flash-tts) | curioso y un poco escéptico con humor, preguntas que suben (regla 51) | A4-05 |
 | Persona del equipo de GEODA en el podcast (M, ~36, Medellín) | Kore (gemini-3.8-flash-tts) | segura, cálida y práctica, enumera los cuidados con claridad; nunca 'fundadora' | A4-05 |
 | Valeria, avatar UGC (M, ~29, Bogotá) · ref. `personajes/valeria/valeria_ref.png` | Laomedeia (gemini-3.8-flash-tts) | amiga que cuenta una historia corta con una sonrisa; complicidad y humor; consejo urgente al cierre | A4-06 |
+| Julián, del equipo de GEODA en la bodega (H, ~35, Bogotá) · ref. `hf/g47_ref` | Achird (gemini-3.8-flash-tts) | cercano, práctico y con buen humor; nunca 'fundador' | A4-07 |
 | Voz interior POV en segunda persona (M, ~28, Bogotá) | Zephyr (gemini-3.8-flash-tts) | íntima y cómplice; los meses que pasan con suspenso juguetón | A4-08 |
 
 Cada lote tiene dos voces sugeridas en LOTES.md (una M y una H).

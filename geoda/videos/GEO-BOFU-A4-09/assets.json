@@ -1,0 +1,218 @@
+{
+ "g49_ha": {
+  "endpoint": "marketing-studio/image",
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a237ba-de9c-7104-9a0c-91ea07a70d89/9a36c0af-dc8c-4e6c-8e9f-269765653d0f.png"
+  ],
+  "body": {
+   "resolution": "1k",
+   "aspect_ratio": "9:16",
+   "quality": "medium",
+   "enhance_prompt": false,
+   "prompt": "3D animated movie still in the style of a high-end family animated feature film, soft cinematic lighting, vertical 9:16. The main character is GEO, EXACTLY the character of the reference image: a small translucent white crystal mineral stone with big expressive eyes, eyebrows and tiny arms, NO mouth. Generic deodorant bottles have no brand, no text, no logos (plain pastel spray cans and roll-on bottles with simple cartoon eyes). No text anywhere. FRAMING: the upper 40% of the frame is wall or background with nothing important, the characters in the middle and lower part of the frame. A cozy bathroom shelf: Geo stands on the shelf on the right, watching with wide surprised eyes a long line of twelve sad empty generic deodorant bottles walking in single file along the counter toward a small trash bin on the left.",
+   "image_urls": [
+    "https://d3snorpfx4xhv8.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/630d6c05-b03d-475a-89ce-b7897e5df304.png"
+   ]
+  }
+ },
+ "g49_hb": {
+  "endpoint": "marketing-studio/image",
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a237ba-dfd1-7b58-b293-d22c81490a0a/94e1bf82-963f-4409-af34-3ed3b64bc93d.png"
+  ],
+  "body": {
+   "resolution": "1k",
+   "aspect_ratio": "9:16",
+   "quality": "medium",
+   "enhance_prompt": false,
+   "prompt": "3D animated movie still in the style of a high-end family animated feature film, soft cinematic lighting, vertical 9:16. The main character is GEO, EXACTLY the character of the reference image: a small translucent white crystal mineral stone with big expressive eyes, eyebrows and tiny arms, NO mouth. Generic deodorant bottles have no brand, no text, no logos (plain pastel spray cans and roll-on bottles with simple cartoon eyes). No text anywhere. FRAMING: the upper 40% of the frame is wall or background with nothing important, the characters in the middle and lower part of the frame. A cozy bathroom counter: the last sad generic deodorant bottle jumps into a small trash bin full of empty bottles, while Geo, standing on the shelf, waves goodbye with one tiny arm, happy.",
+   "image_urls": [
+    "https://d3snorpfx4xhv8.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/630d6c05-b03d-475a-89ce-b7897e5df304.png"
+   ]
+  }
+ },
+ "g49_hc": {
+  "endpoint": "marketing-studio/image",
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a237ba-e149-7851-a5ab-1ed2186caca4/fa04a2aa-838d-4d00-aae7-3d44e4507644.png"
+  ],
+  "body": {
+   "resolution": "1k",
+   "aspect_ratio": "9:16",
+   "quality": "medium",
+   "enhance_prompt": false,
+   "prompt": "3D animated movie still in the style of a high-end family animated feature film, soft cinematic lighting, vertical 9:16. The main character is GEO, EXACTLY the character of the reference image: a small translucent white crystal mineral stone with big expressive eyes, eyebrows and tiny arms, NO mouth. Generic deodorant bottles have no brand, no text, no logos (plain pastel spray cans and roll-on bottles with simple cartoon eyes). No text anywhere. FRAMING: the upper 40% of the frame is wall or background with nothing important, the characters in the middle and lower part of the frame. A warm living room at Christmas: Geo sits inside an open red gift box with a big red satin bow on its head, under a decorated Christmas tree with glowing lights, excited eyes.",
+   "image_urls": [
+    "https://d3snorpfx4xhv8.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/630d6c05-b03d-475a-89ce-b7897e5df304.png"
+   ]
+  }
+ },
+ "g49_hd": {
+  "endpoint": "marketing-studio/image",
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a237ba-e283-7bc9-b320-5510005345a2/2ba9ecba-e8bf-43ec-a24c-717919fd4418.png"
+  ],
+  "body": {
+   "resolution": "1k",
+   "aspect_ratio": "9:16",
+   "quality": "medium",
+   "enhance_prompt": false,
+   "prompt": "3D animated movie still in the style of a high-end family animated feature film, soft cinematic lighting, vertical 9:16. The main character is GEO, EXACTLY the character of the reference image: a small translucent white crystal mineral stone with big expressive eyes, eyebrows and tiny arms, NO mouth. Generic deodorant bottles have no brand, no text, no logos (plain pastel spray cans and roll-on bottles with simple cartoon eyes). No text anywhere. FRAMING: the upper 40% of the frame is wall or background with nothing important, the characters in the middle and lower part of the frame. A bathroom shelf at Christmas: Geo wears a tiny red Santa hat and stands next to a small wall calendar showing December, curious raised eyebrows, warm festive lights.",
+   "image_urls": [
+    "https://d3snorpfx4xhv8.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/630d6c05-b03d-475a-89ce-b7897e5df304.png"
+   ]
+  }
+ },
+ "g49_b1": {
+  "endpoint": "marketing-studio/image",
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a237ba-e3c9-7ae5-96a7-0106ba860df9/69c089ac-b9a1-435d-9e3d-b31c44c091fa.png"
+  ],
+  "body": {
+   "resolution": "1k",
+   "aspect_ratio": "9:16",
+   "quality": "medium",
+   "enhance_prompt": false,
+   "prompt": "3D animated movie still in the style of a high-end family animated feature film, soft cinematic lighting, vertical 9:16. The main character is GEO, EXACTLY the character of the reference image: a small translucent white crystal mineral stone with big expressive eyes, eyebrows and tiny arms, NO mouth. Generic deodorant bottles have no brand, no text, no logos (plain pastel spray cans and roll-on bottles with simple cartoon eyes). No text anywhere. FRAMING: the upper 40% of the frame is wall or background with nothing important, the characters in the middle and lower part of the frame. A bathroom counter: a row of generic deodorant bottles, each one more empty and saggy than the previous one, the last one completely deflated and sad; Geo watches from the shelf behind.",
+   "image_urls": [
+    "https://d3snorpfx4xhv8.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/630d6c05-b03d-475a-89ce-b7897e5df304.png"
+   ]
+  }
+ },
+ "g49_b2": {
+  "endpoint": "marketing-studio/image",
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a237ba-e535-78db-8d94-5cc2163ff9de/900a457b-528e-4cca-aebd-89d6ff90f430.png"
+  ],
+  "body": {
+   "resolution": "1k",
+   "aspect_ratio": "9:16",
+   "quality": "medium",
+   "enhance_prompt": false,
+   "prompt": "3D animated movie still in the style of a high-end family animated feature film, soft cinematic lighting, vertical 9:16. The main character is GEO, EXACTLY the character of the reference image: a small translucent white crystal mineral stone with big expressive eyes, eyebrows and tiny arms, NO mouth. Generic deodorant bottles have no brand, no text, no logos (plain pastel spray cans and roll-on bottles with simple cartoon eyes). No text anywhere. FRAMING: the upper 40% of the frame is wall or background with nothing important, the characters in the middle and lower part of the frame. A bathroom shelf by a window: Geo stands proudly on the shelf, calm and happy; through the window the sky shows a beautiful sunset turning into night with stars.",
+   "image_urls": [
+    "https://d3snorpfx4xhv8.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/630d6c05-b03d-475a-89ce-b7897e5df304.png"
+   ]
+  }
+ },
+ "g49_b3": {
+  "endpoint": "marketing-studio/image",
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a237ba-e688-7c31-a22c-37c8621cf262/48cb7aa4-bb61-4ff4-bb2d-78cc3a2a43fb.png"
+  ],
+  "body": {
+   "resolution": "1k",
+   "aspect_ratio": "9:16",
+   "quality": "medium",
+   "enhance_prompt": false,
+   "prompt": "3D animated movie still in the style of a high-end family animated feature film, soft cinematic lighting, vertical 9:16. The main character is GEO, EXACTLY the character of the reference image: a small translucent white crystal mineral stone with big expressive eyes, eyebrows and tiny arms, NO mouth. Generic deodorant bottles have no brand, no text, no logos (plain pastel spray cans and roll-on bottles with simple cartoon eyes). No text anywhere. FRAMING: the upper 40% of the frame is wall or background with nothing important, the characters in the middle and lower part of the frame. A bathroom: Geo dries itself with a tiny white towel, standing on a dry shelf outside the shower (the shower with running water is in the background), content and careful.",
+   "image_urls": [
+    "https://d3snorpfx4xhv8.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/630d6c05-b03d-475a-89ce-b7897e5df304.png"
+   ]
+  }
+ },
+ "k49_ha": {
+  "endpoint": "kling-video/v3.0/std/image-to-video",
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a237bb-af11-7f4b-9495-6f29edcad4c2/dff710c4-8fde-4fe9-b282-513d050d1666.mp4"
+  ],
+  "body": {
+   "prompt": "The line of sad empty deodorant bottles waddles along the counter one after another toward the trash bin; Geo watches them pass with wide surprised eyes, blinking and turning its eyes to follow them. 3D animated family-movie style, smooth character animation, soft cinematic lighting, gentle camera push-in. Geo (the translucent crystal stone with eyes) keeps its exact rounded shape and size and has NO mouth; the generic bottles have no brand or text. The empty wall above stays empty. No text.",
+   "image_url": "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a237ba-de9c-7104-9a0c-91ea07a70d89/9a36c0af-dc8c-4e6c-8e9f-269765653d0f.png",
+   "duration": 5,
+   "sound": "off",
+   "cfg_scale": 0.6
+  }
+ },
+ "k49_hb": {
+  "endpoint": "kling-video/v3.0/std/image-to-video",
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a237bb-b029-7667-bbf4-846235aae05f/7c50099c-3ef0-43f5-925e-c7f45f8ec93c.mp4"
+  ],
+  "body": {
+   "prompt": "The last sad deodorant bottle hops into the full trash bin; Geo waves its tiny arm goodbye, happy, eyes smiling. 3D animated family-movie style, smooth character animation, soft cinematic lighting, gentle camera push-in. Geo (the translucent crystal stone with eyes) keeps its exact rounded shape and size and has NO mouth; the generic bottles have no brand or text. The empty wall above stays empty. No text.",
+   "image_url": "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a237ba-dfd1-7b58-b293-d22c81490a0a/94e1bf82-963f-4409-af34-3ed3b64bc93d.png",
+   "duration": 5,
+   "sound": "off",
+   "cfg_scale": 0.6
+  }
+ },
+ "k49_hc": {
+  "endpoint": "kling-video/v3.0/std/image-to-video",
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a237bb-b155-7e48-a726-df43b944837d/efec0dbf-7b11-45d6-8ce4-6ac64fa674bc.mp4"
+  ],
+  "body": {
+   "prompt": "Geo bounces happily inside the open red gift box with the big red bow on its head, Christmas tree lights twinkle softly. 3D animated family-movie style, smooth character animation, soft cinematic lighting, gentle camera push-in. Geo (the translucent crystal stone with eyes) keeps its exact rounded shape and size and has NO mouth; the generic bottles have no brand or text. The empty wall above stays empty. No text.",
+   "image_url": "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a237ba-e149-7851-a5ab-1ed2186caca4/fa04a2aa-838d-4d00-aae7-3d44e4507644.png",
+   "duration": 5,
+   "sound": "off",
+   "cfg_scale": 0.6
+  }
+ },
+ "k49_hc2": {
+  "endpoint": "kling-video/v3.0/std/image-to-video",
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a237cc-d60f-7bab-9581-fef6071d3a27/5f01b63a-b192-4d71-ab25-3b269148169c.mp4"
+  ],
+  "body": {
+   "prompt": "Geo gently sways side to side and blinks happily inside the open red gift box, the big red bow on its head wobbles a little, Christmas tree lights twinkle softly. IMPORTANT: Geo has NO mouth at any moment (only eyes and eyebrows), and keeps its exact rounded shape and size the whole time: no stretching, no squashing, no jumping out of the box. 3D animated family-movie style, soft cinematic lighting, gentle camera push-in. The empty wall above stays empty. No text.",
+   "image_url": "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a237ba-e149-7851-a5ab-1ed2186caca4/fa04a2aa-838d-4d00-aae7-3d44e4507644.png",
+   "duration": 5,
+   "sound": "off",
+   "cfg_scale": 0.75
+  }
+ },
+ "k49_hd": {
+  "endpoint": "kling-video/v3.0/std/image-to-video",
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a237bb-b29a-7769-b3e7-db89f8b2ccbc/5b770cac-0da5-47bf-b9c6-b464718b27a3.mp4"
+  ],
+  "body": {
+   "prompt": "Geo tilts its body, adjusts its little Santa hat with one tiny arm and looks at the December calendar with curious raised eyebrows, then back to the camera. 3D animated family-movie style, smooth character animation, soft cinematic lighting, gentle camera push-in. Geo (the translucent crystal stone with eyes) keeps its exact rounded shape and size and has NO mouth; the generic bottles have no brand or text. The empty wall above stays empty. No text.",
+   "image_url": "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a237ba-e283-7bc9-b320-5510005345a2/2ba9ecba-e8bf-43ec-a24c-717919fd4418.png",
+   "duration": 5,
+   "sound": "off",
+   "cfg_scale": 0.6
+  }
+ },
+ "k49_b1": {
+  "endpoint": "kling-video/v3.0/std/image-to-video",
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a237bb-b3ca-726a-bf44-ac015c2c01c4/b44e2df1-311a-4f2d-83fc-b71cf8e5eb5b.mp4"
+  ],
+  "body": {
+   "prompt": "One after another the generic deodorant bottles on the counter sag and deflate like empty balloons, looking sad; Geo watches from the shelf and blinks slowly. 3D animated family-movie style, smooth character animation, soft cinematic lighting, gentle camera push-in. Geo (the translucent crystal stone with eyes) keeps its exact rounded shape and size and has NO mouth; the generic bottles have no brand or text. The empty wall above stays empty. No text.",
+   "image_url": "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a237ba-e3c9-7ae5-96a7-0106ba860df9/69c089ac-b9a1-435d-9e3d-b31c44c091fa.png",
+   "duration": 5,
+   "sound": "off",
+   "cfg_scale": 0.6
+  }
+ },
+ "k49_b2": {
+  "endpoint": "kling-video/v3.0/std/image-to-video",
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a237bb-b4f8-742c-8e29-46902aa7de70/2c7df33f-b1e4-44b3-a401-3507361e94f8.mp4"
+  ],
+  "body": {
+   "prompt": "Time-lapse: through the window the sky changes quickly from sunset to starry night and then to a bright sunny morning, light sweeping across the shelf, while Geo stays calmly in place, blinking happily. 3D animated family-movie style, smooth character animation, soft cinematic lighting, gentle camera push-in. Geo (the translucent crystal stone with eyes) keeps its exact rounded shape and size and has NO mouth; the generic bottles have no brand or text. The empty wall above stays empty. No text.",
+   "image_url": "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a237ba-e535-78db-8d94-5cc2163ff9de/900a457b-528e-4cca-aebd-89d6ff90f430.png",
+   "duration": 5,
+   "sound": "off",
+   "cfg_scale": 0.6
+  }
+ },
+ "k49_b3": {
+  "endpoint": "kling-video/v3.0/std/image-to-video",
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a237bb-b631-728d-9ec0-744af55eaf40/9e8a07d0-0aa8-47af-85ce-ccb1f79e9256.mp4"
+  ],
+  "body": {
+   "prompt": "Geo pats itself dry with the tiny white towel, then folds the towel and sets it aside on the dry shelf, content; the shower keeps running in the background. 3D animated family-movie style, smooth character animation, soft cinematic lighting, gentle camera push-in. Geo (the translucent crystal stone with eyes) keeps its exact rounded shape and size and has NO mouth; the generic bottles have no brand or text. The empty wall above stays empty. No text.",
+   "image_url": "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a237ba-e688-7c31-a22c-37c8621cf262/48cb7aa4-bb61-4ff4-bb2d-78cc3a2a43fb.png",
+   "duration": 5,
+   "sound": "off",
+   "cfg_scale": 0.6
+  }
+ }
+}

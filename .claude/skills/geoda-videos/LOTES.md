@@ -91,9 +91,9 @@ En los próximos ángulos: si hay pocos BOFU, agregar BOFU extra igual (guiones 
 | ✓ | GEO-MOFU-A4-04 (hecho, sin precios; K7 + alterno Navidad) | Faceless / motion graphics 3D | 30-34 s | 1 piedra te dura 1 año (ahorro) | Faceless/motion: gráficos sobre fotos reales (ref. `pipeline/motion_v3.py`). |
 | ✓ | GEO-MOFU-A4-05 (hecho; invitada = persona del equipo, sin cifras; K8 + alterno Navidad) | Podcast | 30-32 s | Combo 2x para regalar | Podcast: WAN 3.0 con audio nativo, una toma larga por persona y su plano solo cuando habla (ref. `pipeline/build_a105.py`; se puede reutilizar `kit/personajes/podcast/`). |
 | ✓ | GEO-BOFU-A4-06 (hecho, sin precios; K4 — confirmar inventario — + alterno Navidad) | UGC con avatar IA | 19-22 s | Se agota rápido | UGC: voz en off storytime, la avatar no mueve los labios (ref. `pipeline/build_a101_v2.py`). |
-| 5 | GEO-BOFU-A4-07 | Founder | 21 s | Combo 2x para regalar | Founder: el brief dice que NO se inventa. Pedir a Camilo el video real del fundador o su autorización para clonar avatar y voz; sin eso, dejarlo pendiente. |
+| ✓ | GEO-BOFU-A4-07 (hecho 2-dic: persona del equipo, no fundador; K8 + alterno Navidad) | Founder (adaptado) | 19-22 s | Combo 2x para regalar | Julián del equipo GEODA en la bodega, labios WAN; sin precios. |
 | ✓ | GEO-BOFU-A4-08 (extra, hecho 2-dic; K3 + alterno Navidad) | POV con producto real | 21-24 s | Llévala hoy | Guion en `brief_v2/guiones_bofu_extra.md`; costo US$0 (todo reutilizado + 3D). |
-| · | GEO-BOFU-A4-09 (extra) | Estilo Pixar 3D (Geo) | ~21 s | Combo 2x para regalar | Guion en `brief_v2/guiones_bofu_extra.md`. |
+| ✓ | GEO-BOFU-A4-09 (extra, hecho 2-dic; K8 + alterno Navidad) | Estilo Pixar 3D (Geo) | 20-21 s | Combo 2x para regalar | Guion en `brief_v2/guiones_bofu_extra.md`. |
 - **Voces sugeridas:** Erinome (M) y Umbriel (H)
 
 ## Lote 7

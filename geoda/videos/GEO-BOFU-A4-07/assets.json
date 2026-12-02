@@ -1,0 +1,260 @@
+{
+ "g47_ref": {
+  "endpoint": "marketing-studio/image",
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a23798-44f8-7faa-892f-1554c2feaa5b/d17ed5fe-c963-44be-ad02-252c80afc352.png"
+  ],
+  "body": {
+   "resolution": "1k",
+   "aspect_ratio": "9:16",
+   "quality": "medium",
+   "enhance_prompt": false,
+   "prompt": "Photorealistic vertical 9:16 smartphone video still, natural window light, a small real Colombian e-commerce warehouse in Bogotá: metal shelves with plain brown cardboard shipping boxes (no logos, no text), a wooden packing table. Medium shot of Julián, a 35-year-old Colombian man with short dark hair, a short beard, warm light-brown skin, wearing a navy-blue work polo shirt with a small black lapel microphone clipped on the collar, standing behind the wooden table, friendly and confident, looking at the camera, lips closed. FRAMING: the upper 40% of the frame is the warehouse wall and shelves (nothing important there), his head in the vertical middle of the frame, the table top in the lower third. No text, no logos."
+  }
+ },
+ "g47_ha": {
+  "endpoint": "marketing-studio/image",
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a23799-2cd5-7e62-96ef-dafa619f04ab/44775daf-66be-4bab-aab6-9434b7654402.png"
+  ],
+  "body": {
+   "resolution": "1k",
+   "aspect_ratio": "9:16",
+   "quality": "medium",
+   "enhance_prompt": false,
+   "prompt": "Photorealistic vertical 9:16 smartphone video still, natural window light, the SAME small Colombian e-commerce warehouse as the first reference image (metal shelves with plain brown cardboard boxes without logos, wooden packing table). The SAME man as the first reference image (Julián: short dark hair, short beard, navy-blue polo shirt with a small black lapel microphone). The white deodorant sticks are EXACTLY the product of the second reference image (white tube, white mineral stone dome, GEODA label), same shape and label, labels facing the camera. His lips are closed, his mouth clearly visible. No text, no logos except the product labels. FRAMING: the upper 40% of the frame is the warehouse wall and shelves, his head in the vertical middle of the frame, the table top in the lower third. He slams five white GEODA deodorant sticks down on the wooden table in a perfect row at once, with both hands, a confident closed-lip smile, looking at the camera.",
+   "image_urls": [
+    "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a23798-44f8-7faa-892f-1554c2feaa5b/d17ed5fe-c963-44be-ad02-252c80afc352.png",
+    "https://d3snorpfx4xhv8.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/00cb1085-fa0c-4a03-a446-05649f4e916e.jpeg"
+   ]
+  }
+ },
+ "g47_ha2": {
+  "endpoint": "marketing-studio/image",
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a2379a-4f13-76ee-8648-23ec46c4ed3c/8ec47dcd-aa3d-411e-8746-4f4d6493cab1.png"
+  ],
+  "body": {
+   "resolution": "1k",
+   "aspect_ratio": "9:16",
+   "quality": "medium",
+   "enhance_prompt": false,
+   "prompt": "Photorealistic vertical 9:16 smartphone video still, natural window light, the SAME small Colombian e-commerce warehouse as the first reference image (metal shelves with plain brown cardboard boxes without logos, wooden packing table). The SAME man as the first reference image (Julián: short dark hair, short beard, navy-blue polo shirt with a small black lapel microphone). The white deodorant sticks are EXACTLY the product of the second reference image (white tube, white mineral stone dome, GEODA label), same shape and label, labels facing the camera. His lips are closed, his mouth clearly visible. No text, no logos except the product labels. FRAMING: the upper 40% of the frame is the warehouse wall and shelves, his head in the vertical middle of the frame, the table top in the lower third. He slams EXACTLY FIVE (5, not six) white GEODA deodorant sticks down on the wooden table in one perfect row of five at once, with both hands, a confident closed-lip smile, looking at the camera.",
+   "image_urls": [
+    "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a23798-44f8-7faa-892f-1554c2feaa5b/d17ed5fe-c963-44be-ad02-252c80afc352.png",
+    "https://d3snorpfx4xhv8.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/00cb1085-fa0c-4a03-a446-05649f4e916e.jpeg"
+   ]
+  }
+ },
+ "g47_hc": {
+  "endpoint": "marketing-studio/image",
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a23799-2df1-7017-bb58-583c380a9b03/ad240a23-f009-445f-8517-7d6662057611.png"
+  ],
+  "body": {
+   "resolution": "1k",
+   "aspect_ratio": "9:16",
+   "quality": "medium",
+   "enhance_prompt": false,
+   "prompt": "Photorealistic vertical 9:16 smartphone video still, natural window light, the SAME small Colombian e-commerce warehouse as the first reference image (metal shelves with plain brown cardboard boxes without logos, wooden packing table). The SAME man as the first reference image (Julián: short dark hair, short beard, navy-blue polo shirt with a small black lapel microphone). The white deodorant sticks are EXACTLY the product of the second reference image (white tube, white mineral stone dome, GEODA label), same shape and label, labels facing the camera. His lips are closed, his mouth clearly visible. No text, no logos except the product labels. FRAMING: the upper 40% of the frame is the warehouse wall and shelves, his head in the vertical middle of the frame, the table top in the lower third. Christmas season: a small decorated Christmas tree with warm lights on a shelf behind him. He places a white GEODA deodorant stick with a red satin ribbon bow into an open small kraft shipping box on the table, more closed boxes around, happy closed-lip smile, looking at the camera.",
+   "image_urls": [
+    "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a23798-44f8-7faa-892f-1554c2feaa5b/d17ed5fe-c963-44be-ad02-252c80afc352.png",
+    "https://d3snorpfx4xhv8.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/00cb1085-fa0c-4a03-a446-05649f4e916e.jpeg"
+   ]
+  }
+ },
+ "g47_hd": {
+  "endpoint": "marketing-studio/image",
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a23799-2f31-7078-98bd-d9ee08f2b5a5/f4d8717d-3cc8-409a-a427-24392c337d49.png"
+  ],
+  "body": {
+   "resolution": "1k",
+   "aspect_ratio": "9:16",
+   "quality": "medium",
+   "enhance_prompt": false,
+   "prompt": "Photorealistic vertical 9:16 smartphone video still, natural window light, the SAME small Colombian e-commerce warehouse as the first reference image (metal shelves with plain brown cardboard boxes without logos, wooden packing table). The SAME man as the first reference image (Julián: short dark hair, short beard, navy-blue polo shirt with a small black lapel microphone). The white deodorant sticks are EXACTLY the product of the second reference image (white tube, white mineral stone dome, GEODA label), same shape and label, labels facing the camera. His lips are closed, his mouth clearly visible. No text, no logos except the product labels. FRAMING: the upper 40% of the frame is the warehouse wall and shelves, his head in the vertical middle of the frame, the table top in the lower third. He raises one open hand showing five fingers toward the camera, with five white GEODA deodorant sticks standing in a row on the table in front of him, playful closed-lip smile, looking at the camera.",
+   "image_urls": [
+    "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a23798-44f8-7faa-892f-1554c2feaa5b/d17ed5fe-c963-44be-ad02-252c80afc352.png",
+    "https://d3snorpfx4xhv8.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/00cb1085-fa0c-4a03-a446-05649f4e916e.jpeg"
+   ]
+  }
+ },
+ "g47_body": {
+  "endpoint": "marketing-studio/image",
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a23799-305b-7b96-8de4-5e785761c944/e4423868-c796-4aee-9ee4-660e61c44d6a.png"
+  ],
+  "body": {
+   "resolution": "1k",
+   "aspect_ratio": "9:16",
+   "quality": "medium",
+   "enhance_prompt": false,
+   "prompt": "Photorealistic vertical 9:16 smartphone video still, natural window light, the SAME small Colombian e-commerce warehouse as the first reference image (metal shelves with plain brown cardboard boxes without logos, wooden packing table). The SAME man as the first reference image (Julián: short dark hair, short beard, navy-blue polo shirt with a small black lapel microphone). The white deodorant sticks are EXACTLY the product of the second reference image (white tube, white mineral stone dome, GEODA label), same shape and label, labels facing the camera. His lips are closed, his mouth clearly visible. No text, no logos except the product labels. FRAMING: the upper 40% of the frame is the warehouse wall and shelves, his head in the vertical middle of the frame, the table top in the lower third. He stands behind the table with five white GEODA deodorant sticks standing in a row in front of him, both hands resting on the table, relaxed, looking at the camera like he is about to explain something.",
+   "image_urls": [
+    "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a23798-44f8-7faa-892f-1554c2feaa5b/d17ed5fe-c963-44be-ad02-252c80afc352.png",
+    "https://d3snorpfx4xhv8.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/00cb1085-fa0c-4a03-a446-05649f4e916e.jpeg"
+   ]
+  }
+ },
+ "g47_mesa": {
+  "endpoint": "marketing-studio/image",
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a23799-3176-7458-8141-a6800c26abb3/0f566eb9-7857-4ce2-9553-08c9b40ca7f5.png"
+  ],
+  "body": {
+   "resolution": "1k",
+   "aspect_ratio": "9:16",
+   "quality": "medium",
+   "enhance_prompt": false,
+   "prompt": "Photorealistic vertical 9:16 photo in the SAME small warehouse as the reference image (metal shelves with plain brown cardboard boxes, no logos), no people. Low camera at table height: the warm wooden packing table top fills the middle of the frame from 45% to 80% of the height, its center completely empty and clean, softly blurred shelves with boxes behind, natural window light from the left. No products, no text, no logos.",
+   "image_urls": [
+    "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a23798-44f8-7faa-892f-1554c2feaa5b/d17ed5fe-c963-44be-ad02-252c80afc352.png"
+   ]
+  }
+ },
+ "g47_cajas": {
+  "endpoint": "marketing-studio/image",
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a23799-32a0-7320-8314-5c7162053f4d/77635b90-ee20-4416-9e8c-1132d2fc34fc.png"
+  ],
+  "body": {
+   "resolution": "1k",
+   "aspect_ratio": "9:16",
+   "quality": "medium",
+   "enhance_prompt": false,
+   "prompt": "Photorealistic vertical 9:16 close-up on a wooden packing table in a small warehouse, natural window light: two hands closing a small open kraft shipping box with a tape dispenser; inside the box a white GEODA deodorant stick EXACTLY like the product reference (same shape and label) lying on crinkle paper. Other closed boxes behind, softly blurred. No faces, no text, no logos except the product label. The box in the middle of the frame.",
+   "image_urls": [
+    "https://d3snorpfx4xhv8.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/00cb1085-fa0c-4a03-a446-05649f4e916e.jpeg"
+   ]
+  }
+ },
+ "w47_ha": {
+  "endpoint": "alibaba/wan-3.0/reference-to-video",
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a237ba-d719-7511-90d9-efb816b1cd25/27e216d5-3399-436e-990c-9d2e81ef5abd.mp4"
+  ],
+  "body": {
+   "prompt": "Realistic smartphone video in a small warehouse, natural window light, static camera on a tripod, the same framing as the reference image. The man speaks to the camera exactly the words of the provided audio, in Spanish, with his lips perfectly synced to every syllable, and keeps his lips completely closed during every silence. Natural expressive face, small natural head movements and blinks, relaxed hand gestures, like a real person from the company team explaining something. The white GEODA deodorant sticks are rigid solid objects: they keep exactly the same shape and label, never bend or deform. No text, no subtitles. At the very start his hands have just set the five sticks down in a row; then he looks at the camera with a confident smile and speaks, with an open hand gesture over the row.",
+   "image_urls": [
+    "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a2379a-4f13-76ee-8648-23ec46c4ed3c/8ec47dcd-aa3d-411e-8746-4f4d6493cab1.png"
+   ],
+   "audio_urls": [
+    "https://d3snorpfx4xhv8.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/d417ce66-4432-4813-94fa-96ac4ef90954.wav"
+   ],
+   "duration": 4,
+   "resolution": "720p"
+  }
+ },
+ "w47_ha2": {
+  "endpoint": "alibaba/wan-3.0/reference-to-video",
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a237cc-55db-757f-9701-50c6e53f18c7/2779f788-9076-493e-b174-05c3b7b65ec2.mp4"
+  ],
+  "body": {
+   "prompt": "Realistic smartphone video in a small warehouse, natural window light, static camera on a tripod, the same framing as the reference image. The man speaks to the camera exactly the words of the provided audio, in Spanish, with his lips perfectly synced to every syllable, and keeps his lips completely closed during every silence. Natural expressive face, small natural head movements and blinks, relaxed hand gestures, like a real person from the company team explaining something. The white GEODA deodorant sticks are rigid solid objects: they keep exactly the same shape and label, never bend or deform. No text, no subtitles. EXACTLY FIVE white GEODA sticks stand in one row on the table during the whole video (count them: one, two, three, four, five; never four, never six). At the very start his hands have just set the five sticks down in a row; then he looks at the camera with a confident smile and speaks, with an open hand gesture over the row.",
+   "image_urls": [
+    "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a2379a-4f13-76ee-8648-23ec46c4ed3c/8ec47dcd-aa3d-411e-8746-4f4d6493cab1.png"
+   ],
+   "audio_urls": [
+    "https://d3snorpfx4xhv8.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/d417ce66-4432-4813-94fa-96ac4ef90954.wav"
+   ],
+   "duration": 4,
+   "resolution": "720p"
+  }
+ },
+ "w47_hc": {
+  "endpoint": "alibaba/wan-3.0/reference-to-video",
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a237ba-d855-745d-bc64-5944de9382fd/1beb5d78-8462-42bb-9e5c-35d3478b3e72.mp4"
+  ],
+  "body": {
+   "prompt": "Realistic smartphone video in a small warehouse, natural window light, static camera on a tripod, the same framing as the reference image. The man speaks to the camera exactly the words of the provided audio, in Spanish, with his lips perfectly synced to every syllable, and keeps his lips completely closed during every silence. Natural expressive face, small natural head movements and blinks, relaxed hand gestures, like a real person from the company team explaining something. The white GEODA deodorant sticks are rigid solid objects: they keep exactly the same shape and label, never bend or deform. No text, no subtitles. He puts the stick with the red bow into the open box while he speaks, happy and festive, then looks at the camera.",
+   "image_urls": [
+    "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a23799-2df1-7017-bb58-583c380a9b03/ad240a23-f009-445f-8517-7d6662057611.png"
+   ],
+   "audio_urls": [
+    "https://d3snorpfx4xhv8.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/82e2212a-9474-4c6b-b71b-104fa2fa14db.wav"
+   ],
+   "duration": 3,
+   "resolution": "720p"
+  }
+ },
+ "w47_hd": {
+  "endpoint": "alibaba/wan-3.0/reference-to-video",
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a237ba-d979-72c7-812b-a3882babf380/b813f74a-9caf-4bc9-b02b-a87834075fd0.mp4"
+  ],
+  "body": {
+   "prompt": "Realistic smartphone video in a small warehouse, natural window light, static camera on a tripod, the same framing as the reference image. The man speaks to the camera exactly the words of the provided audio, in Spanish, with his lips perfectly synced to every syllable, and keeps his lips completely closed during every silence. Natural expressive face, small natural head movements and blinks, relaxed hand gestures, like a real person from the company team explaining something. The white GEODA deodorant sticks are rigid solid objects: they keep exactly the same shape and label, never bend or deform. No text, no subtitles. He keeps showing five fingers on the question, raises his eyebrows, then points at the row of five sticks with a friendly smile.",
+   "image_urls": [
+    "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a23799-2f31-7078-98bd-d9ee08f2b5a5/f4d8717d-3cc8-409a-a427-24392c337d49.png"
+   ],
+   "audio_urls": [
+    "https://d3snorpfx4xhv8.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/8cb59c63-e972-47d9-9b2a-3f6b86bc1140.wav"
+   ],
+   "duration": 3,
+   "resolution": "720p"
+  }
+ },
+ "w47_body": {
+  "endpoint": "alibaba/wan-3.0/reference-to-video",
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a237ba-dacb-76cb-a117-da189a035e1d/e9e3f2ed-37ee-4143-8789-b9fa792243c5.mp4"
+  ],
+  "body": {
+   "prompt": "Realistic smartphone video in a small warehouse, natural window light, static camera on a tripod, the same framing as the reference image. The man speaks to the camera exactly the words of the provided audio, in Spanish, with his lips perfectly synced to every syllable, and keeps his lips completely closed during every silence. Natural expressive face, small natural head movements and blinks, relaxed hand gestures, like a real person from the company team explaining something. The white GEODA deodorant sticks are rigid solid objects: they keep exactly the same shape and label, never bend or deform. No text, no subtitles. First sentence: he talks to the camera with conviction. Second sentence: he slides the sticks apart one by one on the table as if handing them out to each family member. Third sentence: he picks up one stick and holds it up next to his face. Last sentence: he opens both hands warmly toward the camera.",
+   "image_urls": [
+    "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a23799-305b-7b96-8de4-5e785761c944/e4423868-c796-4aee-9ee4-660e61c44d6a.png"
+   ],
+   "audio_urls": [
+    "https://d3snorpfx4xhv8.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/6d546ac8-cdde-4c74-837d-61ab232e73c0.wav"
+   ],
+   "duration": 13,
+   "resolution": "720p"
+  }
+ },
+ "w47_b1a": {
+  "endpoint": "alibaba/wan-3.0/reference-to-video",
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a237d6-da89-7cf5-8cca-c30e731081f8/be98da08-3374-4c7f-a064-ca875fe1f69f.mp4"
+  ],
+  "body": {
+   "prompt": "Realistic smartphone video in a small warehouse, natural window light, static camera on a tripod, the same framing as the reference image. The man speaks to the camera exactly the words of the provided audio, in Spanish, with his lips perfectly synced to every syllable, and keeps his lips completely closed during every silence. Natural expressive face, small natural head movements and blinks, relaxed hand gestures, like a real person from the company team explaining something. The white GEODA deodorant sticks are rigid solid objects: they keep exactly the same shape and label, never bend or deform. No text, no subtitles. He opens both hands warmly toward the camera while he speaks, then rests them on the table.",
+   "image_urls": [
+    "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a23799-305b-7b96-8de4-5e785761c944/e4423868-c796-4aee-9ee4-660e61c44d6a.png"
+   ],
+   "audio_urls": [
+    "https://d3snorpfx4xhv8.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/228045bf-a50a-4b34-b192-a5926bd30845.wav"
+   ],
+   "duration": 3,
+   "resolution": "720p"
+  }
+ },
+ "k47_mesa": {
+  "endpoint": "kling-video/v3.0/std/image-to-video",
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a237ba-dc19-7839-8331-e07f09cf11d3/a9060ff5-8fb7-4726-998c-81e2b93d3732.mp4"
+  ],
+  "body": {
+   "prompt": "Static camera on a tripod. Empty warehouse packing table, warm window light slowly shifts across the wooden table top, tiny dust particles float in the light, the background stays softly blurred. Nothing else changes, no people, no products, no text.",
+   "image_url": "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a23799-3176-7458-8141-a6800c26abb3/0f566eb9-7857-4ce2-9553-08c9b40ca7f5.png",
+   "duration": 5,
+   "sound": "off",
+   "cfg_scale": 0.6
+  }
+ },
+ "k47_cajas": {
+  "endpoint": "kling-video/v3.0/std/image-to-video",
+  "urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a237ba-dd59-76a7-8b1b-018001c78064/1a47b94c-bbd9-4f78-a90f-46001e3e58cd.mp4"
+  ],
+  "body": {
+   "prompt": "The hands fold the box flaps closed over the GEODA stick and seal the box with the tape dispenser in one smooth motion, then pat the closed box. The white GEODA stick keeps exactly the same shape and label. Natural light, subtle handheld camera, no text.",
+   "image_url": "https://d3u0tzju9qaucj.cloudfront.net/69681d2d-5b85-4720-aa21-b3d13867e79e/01a23799-32a0-7320-8314-5c7162053f4d/77635b90-ee20-4416-9e8c-1132d2fc34fc.png",
+   "duration": 5,
+   "sound": "off",
+   "cfg_scale": 0.6
+  }
+ }
+}
