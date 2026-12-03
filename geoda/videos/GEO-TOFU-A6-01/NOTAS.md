@@ -18,8 +18,15 @@
 - 4 versiones: HA (se huele el hombro, sorprendida) y HB (tacha un antitranspirante) con K5 Paga contraentrega; HC ("Dejé el
   antitranspirante en diciembre, con todas las fiestas encima", fiesta de Navidad) y HD ("Pensé que dejar el antitranspirante
   iba a ser fácil...", lo bota a la basura) con K2 Navidad (Black Friday terminó).
-- Duración: A 36,8 s · B 34,6 s · C 37,7 s · D 38,4 s (TOFU máx. 39). -14 LUFS.
+- Duración: A 36,8 s · B 34,6 s · C 37,7 s · D 38,4 s (v2: 37,5 s) (TOFU máx. 39). -14 LUFS.
 - Costo: 13 imágenes (US$0,69) + 13 clips Kling de 5 s (3 descartados: 2 por los labios en la puerta y el k61_cta original) (US$4,62) = US$5,30 (más US$0,05 de una imagen de prueba del saldo de la API). Voz gratis.
 
 Montaje: `python3 tools/assets.py fetch assets.json <trabajo>/hf`; rehacer `tmp/ha_tail.mp4` y `tmp/b7_real.mp4` (comandos en
 build.py); `python3 build.py` y `python3 pipeline/tools/loud14.py <mp4> <salida>`.
+
+## Hook D v2 (3-dic)
+- Pedido de Camilo: el hook D dice "Pensé que dejar el antitranspirante no iba a ser fácil." Título ('Pensé que dejarlo',
+  'no iba a ser fácil'). Voz regrabada con el mismo modelo y voz del video (gemini-3.1-flash-tts-preview, Achernar,
+  `vo/perfil_cta.txt`, `vo/frases_hd_v2.txt`): una toma limpia, verificada con STT palabra por palabra; `vo/HD_t.wav` (3,80 s).
+  La voz de la v1 queda en `vo/v1/HD_t.wav`. Mismos planos (bota el frasco a la basura). 37,5 s, -14 LUFS. Costo: US$0.
+- Entrega: `CTA_alternos/Transición de 14 días GEO TOFU-A6-01-Hook D-UGC v2.mp4` (reemplaza al Hook D v1).

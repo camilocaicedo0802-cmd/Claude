@@ -34,8 +34,9 @@ base = dict(
         # hooks nuevos para el CTA alterno (Navidad): escenas distintas al cuerpo y a los otros hooks (regla 42)
         'HC': dict(vo='HC', dur=vd('HC'), subs=False, hook_maxw=840, text=('Dejé el antitranspirante', 'en diciembre 😬'),
                    line='Dejé el antitranspirante en diciembre, con todas las fiestas encima.', sfx=[(0.1, f'{AU}/sfx_chime.wav', 0.25)]),
-        'HD': dict(vo='HD', dur=vd('HD'), subs=False, hook_maxw=840, text=('Pensé que dejarlo', 'iba a ser fácil'),
-                   line='Pensé que dejar el antitranspirante iba a ser fácil. La primera semana me sorprendió.', sfx=[(0.6, f'{AU}/sfx_thud.wav', 0.35)]),
+        # HD v2 (3-dic): frase pedida por Camilo; la voz v1 queda en vo/v1/HD_t.wav
+        'HD': dict(vo='HD', dur=vd('HD'), subs=False, hook_maxw=840, text=('Pensé que dejarlo', 'no iba a ser fácil'),
+                   line='Pensé que dejar el antitranspirante no iba a ser fácil.', sfx=[(0.6, f'{AU}/sfx_thud.wav', 0.35)]),
     },
     body=[
         dict(key='B1a', vo='B1a', dur=vd('B1a'), line='Yo quería dejar el antitranspirante:'),
@@ -94,7 +95,8 @@ def build_shots(cfg, hk):
     return sh
 
 if __name__ == '__main__':
-    plan = {'HA': ha, 'HB': base, 'HC': k2, 'HD': k2}
+    hd = copy.deepcopy(k2); hd['version'] = 2   # Hook D v2: nueva frase y título (la v1 de la voz queda en vo/v1/)
+    plan = {'HA': ha, 'HB': base, 'HC': k2, 'HD': hd}
     for hk in sys.argv[1:] or list(plan):
         cfg = plan[hk]; print(hk, 'dur %.1f' % (cfg['hooks'][hk]['dur'] + sum(r['dur'] for r in cfg['body'])))
         B.build(cfg, hk, build_shots(cfg, hk))
