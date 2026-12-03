@@ -1,0 +1,7 @@
+gemini-3.8-flash-tts (regla 47: todo el video con el mismo modelo). Cada frase verificada con STT aislado; las dudosas con pregunta cerrada.
+host.wav (Algenib, frases_host.txt, 26,8 s): HA 0.00-3.20 · HB 4.15-6.85 (se dejó por fuera una risa 'ja-ja' en 3.45-4.10) ·
+  B1 13.55-16.00 · B2 16.85-19.60 · B4 20.35-21.60 · B6 22.20-22.85 · B8 23.30-26.75. Su HC ('Cambiarte la piedra', faltaba la 'a') NO se usa.
+host_hc.wav (Algenib, frases_host_hc.txt): HC 0.00-4.80 (toma 1; en la toma 2 sonó 'Dejaré').
+guest.wav (Autonoe, frases_guest.txt, 44,7 s): HD 0.00-4.55 · B3a 5.28-7.00 · B3b 7.48-9.70 · B3c 11.05-15.30 · B5a 15.83-16.70 ·
+  B5b 18.03-21.25 · B7 22.60-26.10 · B9 27.23-32.50 · K5 33.43-37.10 · K2 37.92-44.60. 'Geoda' en tres sílabas (pregunta cerrada).
+cut_lines.py deja las pausas internas en 0,18 s -> *_t.wav. Para WAN 3.0 (mkwan.py) se usan host.wav/guest.wav con estos tramos.

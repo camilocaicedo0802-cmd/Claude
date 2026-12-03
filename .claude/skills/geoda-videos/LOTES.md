@@ -110,14 +110,14 @@ En los próximos ángulos: si hay pocos BOFU, agregar BOFU extra igual (guiones 
 | 1 | GEO-BOFU-A5-06 | UGC con avatar IA | 18 s | Black Friday | UGC: voz en off storytime, la avatar no mueve los labios (ref. `pipeline/build_a101_v2.py`). |
 | ✓ | GEO-TOFU-A6-01 (hecho; K5 + alterno Navidad; Valeria, voz Achernar) | UGC con avatar IA | 35-38 s | Paga contraentrega | UGC: voz en off storytime, la avatar no mueve los labios (ref. `pipeline/build_a101_v2.py`). |
 | 3 | GEO-TOFU-A6-02 | Claymation (stop-motion IA) | 27 s | Black Friday | Claymation: prompt base del brief (plastilina, 12 fps), ref. `pipeline/build_a103_v2.py`. |
-| 4 | GEO-MOFU-A6-03 | Diario de 14 días | 51 s | Combo 2x para regalar | Diario 14 días: la misma persona y la misma voz en los 14 días del video. |
-| 5 | GEO-MOFU-A6-04 | Podcast | 42 s | Paga contraentrega | Podcast: WAN 3.0 con audio nativo, una toma larga por persona y su plano solo cuando habla (ref. `pipeline/build_a105.py`; se puede reutilizar `kit/personajes/podcast/`). |
+| 4 | GEO-MOFU-A6-03 (en curso: voz y montaje listos, falta regenerar el día 12; ver NOTAS) | Diario de 14 días | 51 s | Combo 2x para regalar | Diario 14 días: la misma persona y la misma voz en los 14 días del video. |
+| 5 | GEO-MOFU-A6-04 (en curso: voces listas, host Algenib + invitada Autonoe; faltan tomas) | Podcast | 42 s | Paga contraentrega | Podcast: WAN 3.0 con audio nativo, una toma larga por persona y su plano solo cuando habla (ref. `pipeline/build_a105.py`; se puede reutilizar `kit/personajes/podcast/`). |
 - **Voces sugeridas:** Achernar (M) y Algenib (H)
 
 ## Lote 9
 | # | Video | Formato | Duración | CTA | Nota |
 |---|---|---|---|---|---|
-| 1 | GEO-BOFU-A6-05 | UGC con avatar IA | 21 s | Llévala hoy | UGC: voz en off storytime, la avatar no mueve los labios (ref. `pipeline/build_a101_v2.py`). |
+| 1 | GEO-BOFU-A6-05 (en curso: voz lista, Valeria/Achernar 3.8; faltan planos) | UGC con avatar IA | 21 s | Llévala hoy | UGC: voz en off storytime, la avatar no mueve los labios (ref. `pipeline/build_a101_v2.py`). |
 | 2 | GEO-BOFU-A6-06 | Founder | 21 s | Se agota rápido | Founder: el brief dice que NO se inventa. Pedir a Camilo el video real del fundador o su autorización para clonar avatar y voz; sin eso, dejarlo pendiente. |
 | 3 | GEO-TOFU-A7-01 | UGC con avatar IA | 24 s | Envío a toda Colombia | UGC: voz en off storytime, la avatar no mueve los labios (ref. `pipeline/build_a101_v2.py`). |
 | 4 | GEO-TOFU-A7-02 | Street interview | 27 s | Paga contraentrega | Street: WAN 3.0 con audio nativo y ruido de calle (ref. `pipeline/build_a104.py`; se puede reutilizar `kit/personajes/calle/`). |
