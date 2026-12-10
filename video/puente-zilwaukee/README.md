@@ -75,3 +75,19 @@ PY=python3 bash tools/terminar_zw.sh PID_RENDER Puente_Zilwaukee 31702
 ```
 
 El montaje elige los clips de cada tema entre los archivos que existen (`C()` en `tl_body.py`). Si falta un clip, cambia qué plano recibe cada uno: hay que cortar todos los de `data/cortes_video.txt` antes de revisar o renderizar.
+
+## Entrega (10 de diciembre de 2026)
+
+| Archivo | Tamaño | Duración | Fotogramas |
+| --- | --- | --- | --- |
+| `Puente_Zilwaukee_parte_1_de_4.mp4` | 312,0 MiB | 4:17,5 | 7726 |
+| `Puente_Zilwaukee_parte_2_de_4.mp4` | 310,6 MiB | 4:22,0 | 7860 |
+| `Puente_Zilwaukee_parte_3_de_4.mp4` | 312,1 MiB | 4:33,8 | 8215 |
+| `Puente_Zilwaukee_parte_4_de_4.mp4` | 309,1 MiB | 4:23,4 | 7901 |
+| `Puente_Zilwaukee_1080p_optimizado.mp4` | 328,4 MiB (344 MB) | 17:36,8 | 31702 |
+
+- Las 4 partes suman 31702 fotogramas, lo mismo que el archivo optimizado y la locución (1056,73 s).
+- 1920×1080 a 30 fps, H.264 + AAC. Voz integrada a −14,0 LUFS (LRA 2,4 LU).
+- Inicio y final de cada archivo decodificados sin errores.
+- PSNR del optimizado frente a cada parte (450 fotogramas del centro): 38,5 / 43,1 / 42,0 / 42,5 dB.
+- Render: 21:17–22:30 UTC con 4 procesos (≈9,5 fps). Partes y optimizado listos a las 23:08 UTC.
