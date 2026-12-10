@@ -62,6 +62,25 @@ tarjetas «CAPÍTULO N»: no repetir ese esquema.
   de los textos.
 - Un incendio dibujado (llamas que suben por el pozo) tapa los textos del centro: pon los textos a un lado.
 
+## Puente Zilwaukee (diciembre 2026)
+
+- Wikimedia bloqueó las descargas por su política de robots (no un 429 pasajero). No lo esquives: el video
+  salió de la NASA y del NPS, y las fotos del puente, de Flickr (CC BY 2.0) y de lo que ya se había bajado.
+- La biblioteca de la NASA (`images-api.nasa.gov`, `media_type=video`) es dominio público y tiene barcazas,
+  remolcadores, grúas, obras, quitanieves, trabajo nocturno y hasta un puente levadizo abriéndose (Florida).
+  El archivo bueno es el `~orig.mp4` del `asset/ID`. Prefijo `dv_` y nota «Imagen ilustrativa · NASA».
+  Revisa logotipos dentro del plano: un clip con la pancarta de Artemis se quitó.
+- Dos videos distintos de la API del NPS pueden ser el mismo archivo (`smi.mp4` y `smiaerial.mp4`): compara
+  duraciones antes de cortar, o el mismo plano sale dos veces con otro nombre.
+- Si una foto de Wikimedia no llegó a bajarse, el plano cae a la imagen de reserva pero conserva el rótulo y el
+  crédito de la que faltaba («otro puente» sobre una foto del puente real): al cambiar la imagen, cambia el rótulo.
+- Las notas «Imagen ilustrativa» que se añaden solas (`_notes`) tienen que ir antes de `_declutter`; si no, se
+  montan sobre el texto de abajo. No las pongas en tarjetas de pregunta, en el CTA ni sobre un cielo de estrellas.
+- `C(tema, k)` elige entre los clips que existen: si se revisa mientras siguen los cortes, cambia qué clip cae en
+  cada plano. Termina todos los cortes antes de revisar con `mids.py` y antes de renderizar.
+- Mira el fotograma del punto de inicio que eliges, no solo el primero del clip: un río al atardecer, empezado en
+  el segundo 4, mostraba a un campista junto a una fogata.
+
 ## Pedidos y comunicación
 
 - Ali escribe "okay, envíame el video cuando esté listo" y "¿ya está listo el video?" varias veces mientras
