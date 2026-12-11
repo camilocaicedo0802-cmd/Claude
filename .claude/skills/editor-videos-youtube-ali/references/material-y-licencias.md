@@ -50,7 +50,7 @@ clara, metraje de los videos de referencia, películas caseras sin licencia expl
 | Internet Archive | Películas PD | Elige el mp4/mpeg de más resolución; los mpeg anamórficos 352×480 se pasan a píxel cuadrado con `scale=trunc(ih*dar/2)*2:ih,setsar=1`. Clips siempre dentro de una sola escena (`scenes.sh`). |
 | NYC Open Data, Natural Earth, Mapzen | Calles, costas, límites, relieve | Libres; se citan en los créditos. |
 
-## Video (desde noviembre 2026 la mitad del episodio es video)
+## Video (donde corresponda con lo que dice la voz; ver la sección 0 de `montaje-y-retencion.md`)
 
 | Fuente | Condición | Cómo |
 | --- | --- | --- |
@@ -60,7 +60,7 @@ clara, metraje de los videos de referencia, películas caseras sin licencia expl
 | Servicio de Parques (nps.gov) | Videos de cada parque (historia de una obra, B-roll de otoño, tráfico, clima), obra federal; la página pide no dar por hecho el dominio público, así que se acreditan siempre a NPS y al parque. Se descartan los planos con entrevistas, rótulos, mapas y marcas comerciales. | `https://developer.nps.gov/api/v1/multimedia/videos?q=…&api_key=DEMO_KEY` da las URL de cada versión (1080p si existe). Hoja de fotogramas, `npscut.sh SRC NOMBRE INICIO DUR [k]` (recorta arriba y al centro para quitar los subtítulos quemados) y `select='gt(scene,0.25)'` para cortar dentro de un solo plano. |
 | NASA (images.nasa.gov) | Video y fotos de la NASA: dominio público (no aplica a logotipos ni a material de terceros indicado en la ficha). Barcazas, remolcadores, grúas, obras, fábricas, nieve, trabajo nocturno, un puente levadizo en Florida. Rotular «Imagen ilustrativa · NASA» y evitar planos con logotipos (NASA, Artemis) grandes. | `tools/nasa.py` busca fotos; para video, `https://images-api.nasa.gov/search?q=...&media_type=video`, y luego `asset/ID` da la lista de archivos: baja el `~orig.mp4` (o `~large.mp4` si el original es enorme). Corta con `dvcut.sh`. |
 | DVIDS (dvidshub.net) | Video del Departamento de Defensa: buzos, lanchas, sonar, maniobras. Solo si la página del video dice «PUBLIC DOMAIN». Muchos traen rótulos, entrevistas o el logo «AFN»/«OKINAWA» en una esquina: elegir tramos limpios en una hoja de fotogramas y recortar con zoom. Rotular «imagen ilustrativa» si no es la misión de la historia. | `tools/dvget.py` (comprueba PUBLIC DOMAIN y baja el mp4 de 1080p o el original), `vsheet.py` (hoja cada 2–4 s), `dvcut.sh ID INICIO DUR`. Buscar ids con `wmvid.py` en Commons (los títulos llevan el id entre paréntesis) y bajar de DVIDS: Commons da 429 enseguida. |
-| Recreaciones propias | Animaciones hechas con el motor (vehículos, trenes, gatos hidráulicos…), rotuladas «RECREACIÓN». | Suman movimiento, pero **no cuentan** como video para el 50 %: ese 50 % es de clips reales. |
+| Recreaciones propias | Animaciones hechas con el motor (vehículos, trenes, gatos hidráulicos…), rotuladas «RECREACIÓN». | Suman movimiento donde no hay material real; `mezcla_video.py` las cuenta aparte de los clips. |
 
 Nunca: los videos del protagonista o de terceros con derechos (por ejemplo, las grabaciones de 11foot8.com
 del Puente abrelatas), clips de YouTube, noticieros de televisión, Pixabay (pide clave y tiene protección

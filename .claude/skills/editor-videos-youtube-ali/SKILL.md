@@ -20,16 +20,17 @@ locución, y ffmpeg codifica la entrega. El motor, las herramientas y las fuente
 - **El encargo de siempre:** "edición parecida a la anterior, mismo proceso, baja las imágenes del stock,
   sin copyright, que retenga la atención del espectador, bájale un poco a la música y sonidos para que no
   opaque la voz del narrador". El video dura exactamente lo que dura la locución.
-- **Retención:** dinámico y fluido; los primeros 4–5 minutos, con más ritmo. Un cambio de plano cada
-  2,5–5 s, textos con palabras clave resaltadas y mapas o diagramas cada pocos planos.
-- **Ajustes pedidos para los videos nuevos (noviembre 2026, desde «Puente abrelatas»), obligatorios:**
-  1. **Los dos primeros minutos, mucho más dinámicos:** un corte cada 1,5–3 s, casi todo video en
-     movimiento, cifras y textos que golpean, efectos de sonido en los cortes. Nada de planos quietos largos.
-  2. **50 % fotos y 50 % video.** Las fotos de archivo están bien, pero la mitad de los planos (contados en
-     tiempo de pantalla, no solo en número) tienen que ser clips de video reales: stock libre (Mixkit
-     *videoFree*, Freepik gratis sin IA, gobierno de EE. UU.). Mapas, diagramas y recreaciones animadas
-     se cuentan aparte. Mídelo con `scripts/herramientas/mezcla_video.py` antes de renderizar y corrige si
-     el video queda por debajo del 45 % del tiempo de foto + video.
+- **Retención:** dinámico y fluido. Un cambio de plano cada 2,5–5 s (media de unos 4 s), textos con
+  palabras clave resaltadas y mapas o diagramas cada pocos planos.
+- **Ajustes vigentes (audios de diciembre 2026, desde «Wabash Tunnel»; mandan sobre los de noviembre):**
+  1. **Ritmo como antes; el extra, solo en la intro.** Los primeros 20–30 s van más rápidos (un corte cada
+     1,5–2,5 s, transiciones rápidas, golpes de sonido). Desde ahí, el ritmo de los episodios anteriores a
+     noviembre: un plano cada 2,5–5 s. Ya no se aceleran los dos primeros minutos.
+  2. **Lo que se ve tiene que ser lo que se dice.** Prefiere video, pero la relación con la voz manda. Si la
+     voz habla de un periódico, un documento, un contrato, un plano o una persona concreta, va la imagen de
+     ese papel o de esa persona, aunque sea fija, antes que un clip que no tenga tanto que ver. Pon video
+     donde corresponda de verdad. Ya no hay cuota de 50 % de video: `mezcla_video.py` da el dato, no el
+     objetivo.
   3. **Sin tarjetas de «Capítulo 1, Capítulo 2…».** Se pueden poner portadas (el título de la sección
      sobre un clip que sigue corriendo, sin número y sin fundido a negro), pero el video tiene que sentirse
      continuo. Los capítulos solo existen en la descripción de YouTube.
@@ -57,9 +58,10 @@ PID (`while kill -0 PID`), nunca con `pgrep -f` sobre un patrón que aparece en 
    en Laurel Hill), avisa a Ali y cúbrelo en pantalla. Detalle: `references/flujo-detallado.md`.
 3. **Material.** Busca en paralelo: Unsplash (con un subagente que usa el MCP de Unsplash), Library of
    Congress, Flickr con licencias libres, Wikimedia Commons (solo PD/CC0/CC BY) y datos abiertos para mapas.
-   **Video, tanto como foto** (ver los ajustes de noviembre 2026): Mixkit solo *videoFree*, Freepik con
-   `content_type=video`, `license=free` y `ai_generated=excluded` (MCP de Magnific, con atribución), y
-   recreaciones animadas propias. Prepara unos 120–160 clips por episodio.
+   **Video donde corresponda con la voz** (ver los ajustes vigentes): Mixkit solo *videoFree*, Freepik con
+   `content_type=video`, `license=free` y `ai_generated=excluded` (MCP de Magnific, con atribución),
+   gobierno de EE. UU. y recreaciones animadas propias. Antes, busca lo concreto: periódicos de la época
+   (Chronicling America), documentos, planos, retratos y fotos del lugar real.
    Revisa todo en hojas de contacto antes de elegir. Licencias y comprobaciones: `references/material-y-licencias.md`.
 4. **Mapas y diagramas.** Mapas base con relieve real (teselas Mapzen + Natural Earth; calles reales con
    datos abiertos cuando es una ciudad) y diagramas propios del episodio en un `gfxN.py` nuevo.

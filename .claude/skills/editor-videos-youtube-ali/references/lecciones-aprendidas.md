@@ -3,7 +3,22 @@
 Errores reales de los cinco episodios (Laurel Hill, I-80 Wyoming, Cumberland Gap, Donner Pass, Atlantic
 Avenue) y cómo se resolvieron. Agrupados por fase.
 
-## Pedido de noviembre 2026 (después de Columbia River Highway)
+## Audios de diciembre 2026 (antes de Wabash Tunnel) — corrigen el pedido de noviembre
+
+Dos notas de voz reenviadas por Ali («para este y los próximos videos sigue la instrucción que da el
+hombre»). Lo que pide, en resumen:
+
+- El ritmo de los cortes, como en los videos anteriores a noviembre. «Solamente dale ese extra en la intro,
+  los primeros 20–30 segundos nada más; lo demás déjalo como estaba antes.»
+- «Prefiero más video, pero sobre todo me importa que lo que se diga esté relacionado con lo que sale.» Si
+  hay que elegir entre una foto que describa exactamente lo que se habla y un video que no tenga tanto que
+  ver, va la foto. Ejemplo: si se habla de un periódico o un documento, una imagen del documento, aunque
+  sea estática.
+
+Cómo se aplica: sección 0 de `montaje-y-retencion.md`. En Zilwaukee (290 planos, 60 % de video) hubo
+muchos clips genéricos de NASA y NPS con «Imagen ilustrativa» para llegar al 50 %: ya no hace falta.
+
+## Pedido de noviembre 2026 (después de Columbia River Highway) — el ritmo y el 50 % ya no rigen
 
 Ali pidió, para todos los videos nuevos y que quede guardado en la skill:
 

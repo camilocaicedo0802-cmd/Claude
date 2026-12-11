@@ -10,19 +10,22 @@
 6. Reglas de diseño que salieron de las revisiones
 7. Estructuras usadas en cada episodio
 
-## 0. Ajustes de Ali para los videos nuevos (noviembre 2026) — mandan sobre todo lo demás
+## 0. Ajustes de Ali vigentes (diciembre 2026) — mandan sobre todo lo demás
 
-Pedidos al entregar Columbia River Highway, para aplicarlos desde «Puente abrelatas» en adelante:
+Pedidos en dos audios antes de «Wabash Tunnel», para ese video y los siguientes. Corrigen los de noviembre
+2026 (que habían acelerado los dos primeros minutos y fijado 50 % de video):
 
-- **Los dos primeros minutos, más dinámicos.** Corte cada 1,5–3 s (en vez de 2,5–5), casi todo video en
-  movimiento, transiciones rápidas (`whip`, `zoom`, `flash`, `glitch`), cifras que cuentan, golpes de sonido
-  en los cortes. Ningún plano quieto de más de 3 s antes del minuto 2.
-- **50 % fotos y 50 % video**, medido en tiempo de pantalla de todo el episodio. Las fotos de archivo
-  están bien, pero hace falta mucho más video: clips reales de stock libres (Mixkit *videoFree*, Freepik
-  gratis sin IA, metraje del gobierno de EE. UU.). Los mapas, diagramas y recreaciones animadas cuentan
-  aparte: el 50 % se mide entre el tiempo de foto y el tiempo de clip real. Los clips van con `V(id, …)` y se cortan dentro de una sola
-  escena. Antes de renderizar, `tools/mezcla_video.py` suma los segundos de cada tipo; si el video queda por
-  debajo del 45 %, cambia fotos por clips.
+- **Ritmo como antes; el extra, solo en la intro.** Los primeros 20–30 s llevan el ritmo alto: corte cada
+  1,5–2,5 s, transiciones rápidas (`whip`, `zoom`, `flash`, `glitch`), cifras que cuentan, golpes de sonido.
+  Desde ahí, el ritmo de los episodios hasta Columbia River Highway: un plano cada 2,5–5 s, media de unos 4 s
+  (unos 240–260 planos en 18 minutos).
+- **Lo que se ve tiene que ser lo que se dice.** Prefiere video, pero la relación con la voz manda. Entre un
+  clip que no tenga tanto que ver y una foto o imagen muy relacionada, va la foto. Si la voz habla de un
+  periódico, un documento, un contrato, un plano o una persona, se muestra ese papel o esa persona aunque
+  sea una imagen fija (con Ken Burns, recortes de titulares y subrayados). Clips solo donde casan con la
+  frase: la obra, el lugar real, la acción que se nombra. Ya no hay cuota del 50 % ni mínimo de 45 %:
+  `tools/mezcla_video.py` da el reparto como dato. Los clips genéricos con «Imagen ilustrativa» se reservan
+  para frases sin nada concreto que mostrar.
 - **Sin «Capítulo 1, Capítulo 2…».** No hay tarjetas de capítulo numeradas ni cortes a negro entre
   secciones. Cada sección puede abrir con una **portada**: el título de la sección (y los años si ayudan) en
   grande sobre un clip de video que sigue corriendo, con `portada(título, clip, años)`, 2–3 s y sin
@@ -52,8 +55,7 @@ imprime).
 
 ## 2. Ritmo y textos en pantalla
 
-- Un plano cada 2,5–5 s; en los dos primeros minutos, cada 1,5–3 s y casi todo video; hasta el minuto
-  4–5, más corto y con más transiciones que el resto.
+- Un plano cada 2,5–5 s (media de unos 4 s); solo los primeros 20–30 s, cada 1,5–2,5 s.
 - Cada plano empieza en una palabra de la locución: `add(w("palabra", segundo_aprox) - 0.2, …)`.
   `w()` busca la palabra cerca de ese segundo; si no la encuentra, lo avisa en `check.py` y usa el
   segundo aproximado.
