@@ -32,6 +32,12 @@ Pedidos en dos audios antes de «Wabash Tunnel», para ese video y los siguiente
   número. El video tiene que sentirse continuo; los capítulos solo existen en la descripción de YouTube
   (con los tiempos de las portadas).
 
+Cómo quedó en «Wabash Tunnel» (310 planos, intro con un corte cada 1,9 s, después 3,5 s de media; 15 % de
+video): fotos reales del lugar (la boca del túnel, los pilares, la estación de 1905), 12 periódicos reales de
+Chronicling America cuando la voz cita la prensa, retratos de quien se nombra (Gould, Carnegie, Morgan),
+tarjetas de texto para nombres sin foto (Henry Guessett, Frank Kosar, Katharine Kelleman) y clips de Mixkit
+solo para el tráfico, los túneles y el dinero. Revisa cada plano contra su frase de `words.json`.
+
 ## 1. Estructura del video
 
 Los guiones de Ali siguen siempre el mismo esquema, y el montaje lo acompaña:

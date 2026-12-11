@@ -25,6 +25,10 @@ clara, metraje de los videos de referencia, películas caseras sin licencia expl
   ítem (`<url>?fo=json`). La colección Vergara dice "Publication may be restricted": se quitó de Atlantic
   Avenue y se re-renderizó ese tramo. Carol M. Highsmith, Detroit Publishing, Bain, Harris & Ewing, HABS/HAER
   y todo lo anterior a 1930 son dominio público.
+- **Library of Congress, comprobación en lote:** `tools/locrights.py ID…` imprime el `rights_advisory` de
+  cada foto de `work/loc.json` (lento, en segundo plano). En Wabash Tunnel salieron 11 con «None», «not
+  evaluated» o «Publication may be restricted» (sobre todo retratos y fotos de prensa de los años 30–60): se
+  movieron a `assets/img/_restricted/` para que ningún plano las use por error.
 - **Películas de archivo (Prelinger / Internet Archive):** aunque estén marcadas como dominio público,
   pueden recibir reclamos automáticos de quien subió la misma película. Se usaron poco y recortadas en
   I-80, Cumberland y Donner; en Atlantic Avenue no se usaron. La película del NPS de 1979 sobre Cumberland
@@ -45,6 +49,7 @@ clara, metraje de los videos de referencia, películas caseras sin licencia expl
 | --- | --- | --- |
 | Unsplash (MCP) | Fotos de stock modernas de calidad (2400 px) | Hazlo con un subagente: devuelve solo un resumen y no llena el contexto. Unas 6 fotos por consulta, 40–50 consultas. |
 | Library of Congress | Grabados, fotos históricas, estereografías, Highsmith | La búsqueda es lenta y a veces da 429: déjala correr en segundo plano. Para Prints & Photographs, la miniatura es el `r.jpg` del almacén y la descarga es el maestro `u.tif` si pesa menos de 150 MB, si no `v.jpg`. |
+| Chronicling America (Library of Congress) | Páginas reales de periódicos de EE. UU. hasta 1963 (las anteriores a 1929, dominio público) | `tools/ca.py search` (consulta y fechas), `find` (busca palabras en el OCR de la página), `crop`/`auto` (recorta el titular y la noticia a `assets/img/ca_NOMBRE.jpg` y los registra en `work/ca.json` para los créditos); `tools/cacrop.py` para un recorte rápido desde el titular. Se citan «Chronicling America · Library of Congress» con periódico y fecha. Sirven cuando la voz cita la prensa de la época (Wabash: 12 periódicos de 1901–1908). |
 | Flickr | Fotos de visitantes y de instituciones (Flickr Commons) | `fl.py` filtra licencias 4 (CC BY 2.0), 7 (sin restricciones), 8 (gobierno EE. UU.), 9 (CC0), 10 (PDM), 11 (CC BY 4.0). Descarga con `FL_SLEEP=10` (si no, 429). No cambies el user-agent para esquivar bloqueos. Algunas fotos solo bajan a 800 px: úsalas enmarcadas (`fr()`). |
 | Wikimedia Commons | Algo de PD y CC BY | Casi todo es CC BY-SA (no sirve). Respeta su política de robots: tamaños estándar de miniatura (960, 1280, 1920…), `Retry-After`, como mucho 2 descargas a la vez. |
 | Internet Archive | Películas PD | Elige el mp4/mpeg de más resolución; los mpeg anamórficos 352×480 se pasan a píxel cuadrado con `scale=trunc(ih*dar/2)*2:ih,setsar=1`. Clips siempre dentro de una sola escena (`scenes.sh`). |
@@ -54,7 +59,7 @@ clara, metraje de los videos de referencia, películas caseras sin licencia expl
 
 | Fuente | Condición | Cómo |
 | --- | --- | --- |
-| Mixkit | Solo clips con *Stock Video Free License* (`data-license="videoFree"` en la página). Los *videoRestricted* (muchos de nieve, fuego, fogatas) no se usan. | `tools/mk.py search/sheet/get` (busca, hace hojas con las vistas previas de 360p, comprueba la licencia en la página y baja el 1080p); `tools/mklic.py` revisa licencias sin descargar. Una consulta por segundo. |
+| Mixkit | Solo clips con *Stock Video Free License* (`data-license="videoFree"` en la página). Los *videoRestricted* (muchos de nieve, fuego, fogatas) no se usan. | `tools/mk.py search/sheet/get` (busca, hace hojas con las vistas previas de 360p, comprueba la licencia en la página y baja el 1080p); `tools/mklic.py` revisa licencias sin descargar. Una consulta por segundo. En Wabash Tunnel 18 de los 31 clips elegidos en las hojas resultaron *videoRestricted*: pasa `mklic.py` por la lista de candidatos antes de hacer las hojas y elige el doble de lo que necesitas. Al reutilizar clips de otro episodio, copia también su registro a `work/mixkit.json` (si no, los créditos salen sin título). |
 | Freepik (MCP de Magnific) | `content_type=video`, `license=free`, `ai_generated=excluded`. Licencia gratuita de Freepik: **atribución obligatoria** al autor y a Freepik en la descripción y en los créditos. Nada premium ni generado con IA. | `stock_search` → revisar la vista previa → `stock_download` (con `max_bytes` para no bajar 4K) y comprobar con `stock_get` que `is_ai_generated` es falso. |
 | Gobierno de EE. UU. | Obras federales (DOT, FHWA, NTSB, Ejército en DVIDS, NPS): dominio público. Cuidado con la música de fondo y con material de terceros dentro del video. | Bajar el original y usar solo la imagen; la música propia del clip nunca. |
 | Servicio de Parques (nps.gov) | Videos de cada parque (historia de una obra, B-roll de otoño, tráfico, clima), obra federal; la página pide no dar por hecho el dominio público, así que se acreditan siempre a NPS y al parque. Se descartan los planos con entrevistas, rótulos, mapas y marcas comerciales. | `https://developer.nps.gov/api/v1/multimedia/videos?q=…&api_key=DEMO_KEY` da las URL de cada versión (1080p si existe). Hoja de fotogramas, `npscut.sh SRC NOMBRE INICIO DUR [k]` (recorta arriba y al centro para quitar los subtítulos quemados) y `select='gt(scene,0.25)'` para cortar dentro de un solo plano. |

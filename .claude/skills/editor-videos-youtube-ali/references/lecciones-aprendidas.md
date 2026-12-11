@@ -96,6 +96,29 @@ tarjetas «CAPÍTULO N»: no repetir ese esquema.
 - Mira el fotograma del punto de inicio que eliges, no solo el primero del clip: un río al atardecer, empezado en
   el segundo 4, mostraba a un campista junto a una fogata.
 
+## Wabash Tunnel (diciembre 2026) — primer video con la regla de relevancia
+
+- La revisión plano a plano con la regla nueva encontró 20 planos que no casaban con la voz, aunque estaban
+  bien hechos. Ejemplos: «Y aun así no lo podían cerrar» sobre un cartel de ROAD CLOSED; «casi nada que
+  transportar» sobre un patio de trenes lleno; «el sindicato pagó los entierros» sobre un edificio con
+  cúpula; un depósito de autobuses extranjeros (rótulos en otro idioma) para el túnel lleno de autobuses; una
+  barrera con letrero en coreano para las barreras de Pittsburgh. Se cambiaron por la imagen que dice lo
+  mismo que la voz o por una tarjeta de texto. Lee la frase de `words.json` de cada plano al revisar.
+- Periódicos reales (`NP`): `_declutter` sube el texto de abajo y lo dejaba encima de las letras del
+  periódico. Ahora el texto va arriba, sobre una banda oscura (`_band`), y el rótulo de abajo lleva un degradado
+  (`_band_low`) para leerse sobre el papel blanco.
+- Bebas Neue no tiene «→»: salía un recuadro (⊠). Usa palabras («DE FEBRERO A OCTUBRE…», «AHORA:»).
+- Un clip que empieza en el segundo 10 de uno de 13 se congela si el plano dura 4 s: `check.py` avisa ahora con
+  «CLIP CORTO». Pasó en una portada y en una pregunta.
+- Foto vertical (la boca real del túnel) con `m="down"`: solo se veía la carretera. Para fotos verticales,
+  `P(..., cam=((cx, cy, z), (cx, cy, z)))` apuntando a lo importante.
+- Un gráfico que solo muestra su título (una lista sin elementos todavía) es un plano vacío: tarjeta de texto.
+- El globo de comentarios (`G4.comments`) mide 1180 px: la primera línea, de 40 caracteres como mucho a 60 px;
+  si no, se sale. Parte la pregunta en dos líneas.
+- Logotipos y nombres: un remolcador con el nombre de la empresa, un banco (KeyBank) en la foto de oficinas, un
+  anuncio en un tranvía, un logotipo pequeño en el buje de un ventilador. Se cambiaron.
+- `mezcla_video.py` no contaba los `Clip` como video (daba 0 %): corregido.
+
 ## Pedidos y comunicación
 
 - Ali escribe "okay, envíame el video cuando esté listo" y "¿ya está listo el video?" varias veces mientras

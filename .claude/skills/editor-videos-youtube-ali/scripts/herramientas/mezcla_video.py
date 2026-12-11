@@ -11,7 +11,7 @@ sys.path.insert(0, '.')
 import render
 
 PHOTO = {"Still", "Framed"}
-VIDEO = {"Video"}
+VIDEO = {"Video", "Clip"}
 
 
 def kind(base):

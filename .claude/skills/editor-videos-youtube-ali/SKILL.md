@@ -125,8 +125,9 @@ fueron de revisión visual y son fáciles de repetir.
   `score.py`, `check.py`, `mids.py`, `sel.py`, `stills.py`, `words.py`, `thumbs.py` y `timeline.py` como
   ejemplo completo de un episodio (244 planos).
 - `scripts/herramientas/`: `nuevo_proyecto.sh`, `transcribe.py`, `udl.py` (descargas de Unsplash), `mk.py` y
-  `mklic.py` (Mixkit, solo *videoFree*), `mezcla_video.py` (reparto foto/video), `loc.py`
-  y `locq.py`, `fl.py` y `flsheet.py`, `wm.py`, `ia.py`, `usq.py`, `scenes.sh`, `filmsheet.py`,
+  `mklic.py` (Mixkit, solo *videoFree*), `mezcla_video.py` (reparto foto/video y ritmo), `loc.py`,
+  `locq.py` y `locrights.py` (derechos de cada foto de la LoC), `ca.py` y `cacrop.py` (periódicos de
+  Chronicling America), `fl.py` y `flsheet.py`, `wm.py`, `ia.py`, `usq.py`, `scenes.sh`, `filmsheet.py`,
   `fetch_tiles.py`, `natural_earth.py`, `stereo_crop.py`, `usados.py`, `creditos.py`.
 - `scripts/entrega/`: `split4.py`, `encode_optimizado.sh`, `encode_hevc.sh`, `terminar.sh`.
 - `assets/fonts/`: Bebas Neue, Playfair Display, Poppins, JetBrains Mono, Special Elite y Oswald
