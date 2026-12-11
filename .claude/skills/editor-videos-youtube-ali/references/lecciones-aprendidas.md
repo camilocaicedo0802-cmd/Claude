@@ -118,6 +118,10 @@ tarjetas «CAPÍTULO N»: no repetir ese esquema.
 - Logotipos y nombres: un remolcador con el nombre de la empresa, un banco (KeyBank) en la foto de oficinas, un
   anuncio en un tranvía, un logotipo pequeño en el buje de un ventilador. Se cambiaron.
 - `mezcla_video.py` no contaba los `Clip` como video (daba 0 %): corregido.
+- `render.py` tenía `--total` fijo con la duración del episodio anterior y el render salió 125 fotogramas más
+  largo que la voz (lo detectó la comprobación de fotogramas de `terminar`). Ahora `--total` toma
+  `timeline.TOTAL` por defecto, y `splice.py` acepta `SPLICE_FRAMES=N` para recortar un render ya hecho sin
+  repetirlo.
 
 ## Pedidos y comunicación
 

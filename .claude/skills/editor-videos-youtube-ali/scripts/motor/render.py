@@ -126,9 +126,12 @@ def main():
     ap.add_argument("--workers", type=int, default=4)
     ap.add_argument("--from", dest="t_from", type=float, default=0.0)
     ap.add_argument("--to", dest="t_to", type=float, default=None)
-    ap.add_argument("--total", type=float, default=1145.23)
+    ap.add_argument("--total", type=float, default=None)  # por defecto, timeline.TOTAL
     ap.add_argument("--preview", action="store_true")
     a = ap.parse_args()
+    if a.total is None:  # the length of the voice, so the render never runs past it
+        import timeline
+        a.total = timeline.TOTAL
     t_to = a.t_to if a.t_to is not None else a.total
     f0, f1 = int(round(a.t_from * FPS)), int(round(t_to * FPS))
     n = max(1, a.workers)

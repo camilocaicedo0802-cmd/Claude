@@ -56,7 +56,11 @@ def main():
                             "--from", f"{fa / FPS:.6f}", "--to", f"{fb / FPS:.6f}"], check=True)
         spans += [(master, cur, fa - cur), (seg, 0, fb - fa)]
         cur = fb
-    spans.append((master, cur, nframes(master) - cur))
+    # SPLICE_FRAMES caps the length (a render made with a longer --total ends after the voice)
+    total_frames = nframes(master)
+    if os.environ.get("SPLICE_FRAMES"):
+        total_frames = min(total_frames, int(os.environ["SPLICE_FRAMES"]))
+    spans.append((master, cur, total_frames - cur))
 
     jobs = []
     for src, first, n in spans:
