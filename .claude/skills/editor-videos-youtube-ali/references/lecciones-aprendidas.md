@@ -123,6 +123,42 @@ tarjetas «CAPÍTULO N»: no repetir ese esquema.
   `timeline.TOTAL` por defecto, y `splice.py` acepta `SPLICE_FRAMES=N` para recortar un render ya hecho sin
   repetirlo.
 
+## Highway 87 (diciembre 2026) — carretera de costa, huracanes y permisos
+
+- **El motor de `scripts/motor/` estaba atrasado** frente al del último episodio (faltaban `gfx7`–`gfx22`,
+  `Clip`, `mezcla_video.py`, el aviso de CLIP CORTO…). Para un episodio nuevo copia `edit/*.py` y
+  `work/tl_head.py` del **último proyecto entregado**, no de la skill, y cambia `TOTAL` en `tl_head.py`,
+  `audio.py` (y `SLOTS`).
+- **Mapas de costa con datos reales:** `tools/h8_lines.py` une los tramos TIGER/Line del Census Bureau (que
+  vienen desordenados y a trozos) en polilíneas ordenadas por cercanía de extremos → `assets/map/h8/lines.json`.
+  Filtra por caja de coordenadas, no por el mínimo de x (se perdía el tramo de Sabine Pass). Si una cadena se
+  rompe (la SH 73), pon 4–5 puntos a mano. Las trayectorias de huracanes salen de HURDAT2 (NOAA, dominio
+  público) → `tracks.json`; la capa nueva `hurricane` de `maps.py` dibuja la línea y un remolino que gira en
+  la cabeza. Corta la trayectoria en el punto de entrada a tierra (`lat1`), o la cabeza queda fuera del mapa.
+- **Marismas que salían como ruido** en el mapa base: `cv2.medianBlur` sobre la máscara de agua.
+- **Mapa demasiado cerca:** con el mapa base de más detalle (z14) los «dos caminos» se veían como uno y las
+  etiquetas de «el mar al sur» caían fuera. Para esquinas y bifurcaciones usa el de zoom medio (z12) y
+  comprueba con `sel.py maps` que cada etiqueta cae dentro del encuadre en el momento en que aparece.
+- **Etiquetas pegadas:** la etiqueta del huracán y el pin del pueblo donde toca tierra se montaban: quita el
+  pin (el rótulo del huracán ya lo nombra) o ponlo debajo (`side="b"`).
+- **Funciones de diagramas que dibujan sobre la imagen y devuelven `None`** (`G3.gauge`): envuélvelas
+  (`GAUGE` en `tl_body.py`), o `render` falla con «'NoneType' object has no attribute 'shape'».
+  `G3.document` espera `[(texto, tamaño)]` y unas 28 letras por línea a 50 px; `G4.calendar` espera
+  tarjetas de 5 campos con color. Renderiza todos los diagramas con `sel.py` antes de `mids.py`.
+- **El velocímetro** (`G3.gauge`) tenía la escala fija en 80 y un «+» delante: `vmax` y `plus=False`.
+- **Rotulo «UNA PERSONA ≈ 6 PIES» encima del nivel del agua** con 7 pies de marejada: va debajo del suelo.
+- Fotos de la Estación Espacial con una franja blanca abajo (el número de la foto): recórtala antes de usarla.
+- Fotos de Flickr con títulos genéricos («100_0206crop»): no afirmes en pantalla lo que la búsqueda supone
+  (que era la evacuación de Rita); rótulo prudente («Autopista de Texas · imagen ilustrativa»).
+- `fl.py get` se cae si un id de la lista no está en `flickr.json`: revisa la lista antes de descargar.
+- Wikimedia devolvió 429 a todas las miniaturas durante 40 minutos: no insistas, sigue con LoC, NASA, Flickr
+  y Unsplash. Las fotos de FEMA de Wikimedia quedaron sin usar.
+- Mixkit: `mklic.py` y `mk.py get` escriben el mismo registro; descarga desde una copia
+  (`cp mixkit.json mixkit_get.json`) para no pisar licencias. La descarga es lenta (≈ 30 s por clip).
+- Sin foto de una persona real (el comisionado del condado): tarjeta con su nombre y la cita, nunca la cara
+  de otra persona.
+- Placa histórica sin foto libre: recreación (`G23.marker`) con «RECREACIÓN».
+
 ## Pedidos y comunicación
 
 - Ali escribe "okay, envíame el video cuando esté listo" y "¿ya está listo el video?" varias veces mientras
