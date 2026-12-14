@@ -34,3 +34,17 @@ Diagramas de `gfx23.py`:
 - **Evacuación de Rita**, **placa histórica** (recreación) y **la mitad de las familias** que volvió en 2009.
 - **El dinero que pasa de largo:** Bolívar, la planta de gas y la playa, con 0 $ en las 20 millas.
 - **Dique**, **precio por milla**, **cargas de camión** de la playa nueva y **de quién era cada dólar**.
+
+## Entrega
+
+- **Duración:** 17:19 (31.161 fotogramas a 30 fps), igual que la locución. Voz a −14,0 LUFS integrados;
+  pista de música a −34,3 LUFS y efectos a −37,5 LUFS (medidos en los stems antes de normalizar).
+- **Ritmo:** 326 planos. En los primeros 30 s, 12 planos (uno cada 2,5 s); después, 3,2 s de media y 8,6 s
+  el más largo. Video 103 s, fotos 528 s y gráficos 408 s: el video es el 16 % de fotos y video, porque manda
+  lo que dice la voz (periódicos, mapas, documentos y fotos del lugar), no una cuota de video.
+- **4 partes en máxima calidad:** 303,5 · 297,4 · 301,7 · 299,1 MiB (H.264 CRF 20 + AAC), cortadas en
+  fotogramas clave para unirlas sin recodificar.
+- **Archivo único optimizado:** H.264 High 1080p a 2400 kb/s en 2 pasadas, hecho a partir de las partes.
+- **Revisión antes del render:** unos 20 planos cambiados (marcas, matrículas, nombres de barcos, imágenes que
+  no correspondían a la frase y repeticiones cercanas), 16 ids de Unsplash mal copiados y la cifra de Chantal
+  («HASTA 7 PIES»), que se corrigió volviendo a renderizar solo el segmento 270–360 s.

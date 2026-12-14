@@ -12,12 +12,21 @@ fi
 enc_one() {
   s=$1; b=$(basename $s .mp4); [ -f enc/$b.mp4 ] && return 0
   X="-c:v libx264 -preset slow -b:v 2400k -maxrate 7M -bufsize 14M -pix_fmt yuv420p -threads 2"
-  ffmpeg -v error -y -i $s $X -pass 1 -passlogfile p_$b -an -f null -
-  ffmpeg -v error -y -i $s $X -pass 2 -passlogfile p_$b -an enc/$b.tmp.mp4
-  mv enc/$b.tmp.mp4 enc/$b.mp4; rm -f p_$b*; echo "trozo $b ok"
+  # Una pasada 2 llegó a fallar (segfault, "Incomplete MB-tree stats file") y dejó un mp4 sin moov que se dio por bueno:
+  # ahora se comprueba que el trozo tenga los mismos fotogramas que la fuente y, si no, se repite una vez.
+  want=$(ffprobe -v error -select_streams v:0 -count_packets -show_entries stream=nb_read_packets -of csv=p=0 $s)
+  for try in 1 2; do
+    rm -f p_$b* enc/$b.tmp.mp4
+    ffmpeg -v error -y -i $s $X -pass 1 -passlogfile p_$b -an -f null - || continue
+    ffmpeg -v error -y -i $s $X -pass 2 -passlogfile p_$b -an enc/$b.tmp.mp4 || continue
+    got=$(ffprobe -v error -select_streams v:0 -count_packets -show_entries stream=nb_read_packets -of csv=p=0 enc/$b.tmp.mp4 2>/dev/null || true)
+    if [ "$got" = "$want" ]; then mv enc/$b.tmp.mp4 enc/$b.mp4; rm -f p_$b*; echo "trozo $b ok"; return 0; fi
+    echo "trozo $b mal ($got de $want fotogramas), intento $try"
+  done
+  return 1
 }
 export -f enc_one
-ls src/s_*.mp4 | xargs -P 2 -I{} bash -c 'enc_one {}'
+ls src/s_*.mp4 | xargs -P 2 -I{} bash -c 'enc_one {}' || { echo "FALLÓ un trozo"; exit 1; }
 ls enc/s_*.mp4 | grep -v tmp | sed "s/^/file '/;s/$/'/" > list.txt
 ffmpeg -v error -y -f concat -safe 0 -i list.txt -i "$F" -map 0:v -map 1:a -c copy -movflags +faststart "$O"
 echo DONE
