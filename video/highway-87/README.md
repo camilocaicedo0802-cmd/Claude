@@ -44,7 +44,8 @@ Diagramas de `gfx23.py`:
   lo que dice la voz (periódicos, mapas, documentos y fotos del lugar), no una cuota de video.
 - **4 partes en máxima calidad:** 303,5 · 297,4 · 301,7 · 299,1 MiB (H.264 CRF 20 + AAC), cortadas en
   fotogramas clave para unirlas sin recodificar.
-- **Archivo único optimizado:** H.264 High 1080p a 2400 kb/s en 2 pasadas, hecho a partir de las partes.
+- **Archivo único optimizado:** 339 MB, H.264 High 1080p a 2400 kb/s en 2 pasadas, hecho a partir de las partes
+  (PSNR frente a las partes: 42–46 dB).
 - **Revisión antes del render:** unos 20 planos cambiados (marcas, matrículas, nombres de barcos, imágenes que
   no correspondían a la frase y repeticiones cercanas), 16 ids de Unsplash mal copiados y la cifra de Chantal
   («HASTA 7 PIES»), que se corrigió volviendo a renderizar solo el segmento 270–360 s.
