@@ -159,6 +159,21 @@ tarjetas «CAPÍTULO N»: no repetir ese esquema.
   de otra persona.
 - Placa histórica sin foto libre: recreación (`G23.marker`) con «RECREACIÓN».
 
+- **Ids mal copiados en las listas de temas (`POOL`).** 16 ids de Unsplash tenían I/l/1, O/0 o q/a
+  cambiados. `_avail` los saltaba sin avisar: los temas quedaban con menos fotos (más repeticiones) y dos
+  planos con `U("…")` mostraban otra imagen. Antes de la primera revisión, lista los ids de `tl_body.py`
+  que no existen en `assets/img` y corrígelos contra los archivos. Al corregirlos cambian los índices de
+  cada tema: vuelve a sacar las hojas de `mids.py` y revísalas otra vez.
+- **Pies de foto de lugar:** una foto de conchas de Cayo Costa (Florida) salía como «Conchas en la costa de
+  Texas». Lee el título de Flickr antes de escribir el lugar; si es de otro sitio, «· imagen ilustrativa».
+- **Revisión plano a plano de este episodio (unos 20 cambios):** parrilla FORD, matrículas (una extranjera),
+  un camión de panadería australiana como «correos de Texas», un barco «MAZATLAN» y un petrolero con el
+  nombre de la naviera, una señal ROAD CLOSED bajo «…y nunca se cierra», un camino de desierto para «la
+  carretera de la playa», una cafetería vacía para «se llenó», la marca JLG/GRADALL en una grúa, y la misma
+  foto tres veces en pocos minutos. Revisa también repeticiones cercanas, no solo errores de tema.
+- `usados.py` contaba 0 películas porque los clips son de la clase `Clip`, no `Video`: ya cuenta las dos.
+  Si los créditos no tienen la sección de Mixkit, revisa `work/used.json`.
+
 ## Pedidos y comunicación
 
 - Ali escribe "okay, envíame el video cuando esté listo" y "¿ya está listo el video?" varias veces mientras

@@ -12,7 +12,7 @@ imgs, vids = set(), set()
 
 def walk(b):
     if hasattr(b, "path") and isinstance(getattr(b, "path"), str):
-        (vids if type(b).__name__ == "Video" else imgs).add(os.path.basename(b.path))
+        (vids if type(b).__name__ in ("Video", "Clip") else imgs).add(os.path.basename(b.path))
     for k in ("bases", "parts"):
         for x in getattr(b, k, []) or []:
             walk(x[1] if isinstance(x, tuple) else x)
