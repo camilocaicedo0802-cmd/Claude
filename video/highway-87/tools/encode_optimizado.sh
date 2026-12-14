@@ -11,7 +11,7 @@ if [ ! -f src/.done ]; then
 fi
 enc_one() {
   s=$1; b=$(basename $s .mp4); [ -f enc/$b.mp4 ] && return 0
-  X="-c:v libx264 -preset slow -b:v 2400k -maxrate 7M -bufsize 14M -pix_fmt yuv420p -threads 2"
+  X="-c:v libx264 -preset slow -b:v 2400k -maxrate 7M -bufsize 14M -pix_fmt yuv420p -threads 2 -fps_mode passthrough"
   # Una pasada 2 llegó a fallar (segfault, "Incomplete MB-tree stats file") y dejó un mp4 sin moov que se dio por bueno:
   # ahora se comprueba que el trozo tenga los mismos fotogramas que la fuente y, si no, se repite una vez.
   want=$(ffprobe -v error -select_streams v:0 -count_packets -show_entries stream=nb_read_packets -of csv=p=0 $s)

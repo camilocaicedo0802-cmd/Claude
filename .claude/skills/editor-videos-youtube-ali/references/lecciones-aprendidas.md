@@ -179,10 +179,13 @@ tarjetas «CAPÍTULO N»: no repetir ese esquema.
 - **Arreglo después de lanzar el render:** no hace falta repetirlo entero. `render.py` reanuda y se salta los
   `seg_NNN.mp4` que ya existen: al terminar, borra solo el segmento afectado (tiempo ÷ 90 s) y vuelve a lanzar
   `render.py`; después, `terminar`. Unos 14 minutos en vez de 45.
-- **La pasada 2 de un trozo del archivo optimizado falló (segfault, «Incomplete MB-tree stats file»)** y dejó
-  un mp4 sin `moov` que el script dio por bueno; el `concat` final falló. `encode_optimizado.sh` ya comprueba
-  los fotogramas de cada trozo y repite una vez. Si vuelve a pasar: borra `enc/s_NNN.mp4` y vuelve a lanzar
-  el script; los trozos buenos se conservan.
+- **La pasada 2 del trozo de la parte 1 del archivo optimizado falló dos veces (segfault, «Incomplete MB-tree
+  stats file»)** y dejó un mp4 sin `moov` que el script dio por bueno; el `concat` final falló. Causa: la
+  parte 1 empieza en 0,066 s (retardo de los B-frames). La pasada 1 (salida `null`) no rellena ese hueco, pero
+  la 2 (salida mp4, fotogramas constantes) duplica 2 fotogramas, y entonces las estadísticas no cuadran.
+  `encode_optimizado.sh` ya usa `-fps_mode passthrough` en las dos pasadas, comprueba los fotogramas de cada
+  trozo y repite una vez. Para rehacer un trozo: borra `enc/s_NNN.mp4` y vuelve a lanzar el script; los trozos
+  buenos se conservan.
 - **`$!` de `setsid nohup … &` puede ser el PID de `setsid` y no el del script** (setsid se bifurca y sale al
   instante): un `while kill -0 $!` terminó enseguida. Comprueba el PID real con `ps` antes de esperarlo.
 
