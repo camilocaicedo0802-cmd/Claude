@@ -1,0 +1,370 @@
+<class 'list'> 369
+    0.0 Imagina un muro pintado de negro a golpe de choques. No de un choque ni de dos.
+    5.1 De tantos que ya nadie lleva la cuenta.
+    7.4 Está en una curva de la Highway 17,
+    9.8 en las montañas entre Santa Cruz y Silicon Valley, en California.
+   13.7 Lo más raro es que muchas de esas marcas no las dejaron turistas perdidos,
+   17.8 sino gente que baja esa curva cada mañana para ir a trabajar.
+   21.4 Los de aquí hasta le pusieron nombre.
+   23.4 Valley Surprise, la sorpresa del valle.
+   26.4 Según ellos, ahí chocan los turistas del valle que vienen a la playa
+   29.8 y no conocen la curva.
+   31.5 El problema es que esos turistas vienen en verano
+   33.8 y los choques se amontonan en invierno, con lluvia,
+   36.7 cuando la playa está vacía.
+   38.7 En 2019, hubo más de 800 choques en esta carretera de solo 26 millas,
+   44.0 más de dos al día.
+   45.4 Todos le echan la culpa al de afuera,
+   47.3 pero en invierno, el de afuera casi no viene.
+   50.8 ¿Cómo se juntan tantos choques en tan pocas millas?
+   53.9 ¿Y por qué esta curva castiga justo a los que podrían bajarla con los ojos cerrados?
+   58.6 Para entender cómo se juntan tantos choques en tan pocas millas,
+   62.5 primero hay que subirse a ella.
+   64.2 Desde la playa de Santa Cruz, la Highway 17 trepa hasta una cima
+   68.2 y luego se deja caer hacia el valle.
+   70.6 En el otro extremo está Los Gatos,
+   73.0 un pueblo de casas caras donde empieza el valle.
+   76.1 Entre los dos hay 26 millas y ninguna va en línea recta.
+   80.2 Por el medio corre un muro de concreto que separa los dos sentidos
+   83.5 y a la derecha, en muchos tramos, apenas hay orilla.
+   86.8 Tiene el tráfico de una autopista grande y el ancho de una carretera vieja
+   91.0 y en las curvas, ese ancho se queda corto.
+   94.0 La curva más famosa está justo después de la cima, bajando hacia el valle.
+   98.1 Es larga, va cuesta abajo y se cierra poco a poco.
+  101.5 Y para colmo, la carretera está inclinada hacia el lado equivocado.
+  105.2 En vez de ayudar a tomar la curva,
+  107.0 empuja el carro hacia afuera.
+  108.6 El que entra rápido, lo descubre tarde.
+  111.2 Por eso el muro de ese tramo tiene la cara de adentro raspada y negra,
+  114.9 como el borde de una banqueta donde todos se estacionan mal.
+  118.4 En Santa Cruz, llaman Valleys a la gente del valle de Santa Clara,
+  122.0 y no con cariño.
+  123.3 Por eso la curva sería su sorpresa,
+  125.3 la de los que suben a la playa el fin de semana y se confían de regreso.
+  128.9 Es una explicación cómoda.
+  130.8 Deja la culpa al otro lado de la montaña.
+  133.2 Los que la cruzan a diario se conocen tanto la carretera
+  135.8 que hasta tienen su propia comunidad.
+  138.1 Se avisan de cada choque en un grupo de Facebook.
+  140.7 También tienen su propio lema.
+  142.0 Lo resumen en tres letras en inglés,
+  144.4 I, F, D,
+  145.8 que sin la palabrota quieren decir todos los días.
+  149.1 Todos los días hay un choque y todos los días hay una fila.
+  152.6 Hay quien ya lo vende estampado en camisetas.
+  155.0 Eso sí, casi todos están convencidos de que el próximo no van a ser ellos.
+  159.5 Para ellos, la curva peligrosa es la que uno no conoce.
+  163.3 Lo curioso es que esta carretera ni siquiera se hizo para ellos.
+  167.9 Se hizo para ir a la playa.
+  169.5 Antes de ella, cruzar al otro lado era cosa de paciencia.
+  173.1 La carretera vieja, terminada en 1921,
+  176.3 era una cinta de concreto llena de curvas,
+  178.5 con un límite de 20 millas por hora.
+  180.9 Había hasta policías de velocidad para hacerlo cumplir.
+  183.8 Ni con eso.
+  184.9 Muchos se salían en las curvas ciegas y acababan la adera abajo.
+  188.5 Tantos que la gente empezó a llamarla la carretera embrujada.
+  192.3 Y había quien juraba ver fantasmas donde alguien se había matado.
+  195.2 En 1931, empezaron las obras de una carretera nueva.
+  199.7 Y tardaron nueve años.
+  201.3 Cortaron laderas y enderezaron lo que pudieron.
+  204.0 En un solo tramo de unas siete millas,
+  206.5 quitaron más de cuatro de cada cinco curvas.
+  209.0 Cuando por fin quedó lista, en 1940, la vendieron como lo que era.
+  214.0 El camino rápido del valle a la arena.
+  216.3 Una carretera de hielera y toalla
+  218.0 para familias que salían el domingo temprano
+  220.4 y volvían quemadas por el sol.
+  222.6 Ese mismo año, las tormentas acabaron con el tren que cruzaba la sierra.
+  226.7 Y el tren ya no volvió.
+  228.3 Desde entonces, para cruzar estas montañas solo queda la carretera.
+  232.5 Un tramo de la carretera vieja sigue hoy bajo el agua de una presa.
+  236.2 Al pie de la sierra.
+  237.5 Y en los años secos todavía asoma.
+  240.3 Claro que la 17 de 1940 también tenía su trampa.
+  244.8 En muchos tramos tenía tres carriles.
+  247.1 Uno para cada sentido y uno en medio para rebasar.
+  250.7 Compartido.
+  251.2 Si dos carros que venían de frente decidían rebasar a la vez,
+  254.6 se encontraban en el carril del medio.
+  256.8 Bastaba con que dos conductores impacientes
+  259.0 vieran el mismo hueco en el mismo segundo.
+  261.5 Lo llamaron el carril suicida.
+  263.8 A la carretera le quedó un apodo que todavía se oye.
+  266.9 Blood Alley, el callejón de la sangre.
+  269.6 Con los años, el carril del medio desapareció.
+  272.5 En su lugar levantaron el muro de concreto que hoy corre por la sierra.
+  276.9 Funcionó porque dos carros ya no se pueden encontrar de frente.
+  279.8 El problema es que el muro arregló una cosa y echó a perder otra.
+  284.4 La carretera se quedó sin margen.
+  286.5 Para ver lo que eso significa, hay que manejarla una mañana de invierno.
+  290.9 Antes de esa mañana, si te suscribes, te ahorras la sorpresa del valle.
+  295.3 El botón está justo debajo del video.
+  298.2 Es un martes de enero.
+  299.6 Son las 20 para las 7 y llueve desde anoche.
+  302.8 Vas manejando hacia San José, como cada mañana,
+  305.6 con el café en el portavasos y la cabeza ya en el trabajo.
+  308.5 El limpia para brisas va a tope y apenas ves las rayas del carril.
+  312.9 Pasas la cima y en la curva larga, las luces de freno se encienden de golpe.
+  317.7 A tu izquierda, el muro va tan pegado que lo oyes.
+  320.8 El carro de adelante entra un poco rápido, rosa el muro y rebota hacia tu carril.
+  326.1 Frenas y las llantas resbalan un segundo que se hace eterno.
+  330.1 Esta vez no pasa nada, pero el carril se cierra,
+  333.0 la fila crece detrás de ti y ya sabes que vas a llegar tarde.
+  336.1 En el grupo de Facebook, alguien escribe tres letras, I, F, D.
+  341.4 En una autopista normal, la orilla funciona como un colchón para los errores.
+  345.7 En la 17, el colchón es de concreto.
+  348.6 Ese muro salva de los choques de frente, pero cobra cada descuido.
+  352.7 Y el golpe casi nunca se queda en un carro,
+  355.1 porque el que rebota cruza los carriles por donde viene todo el tráfico de atrás.
+  359.6 Es como jugar pinball con una tonelada y media de metal.
+  362.9 Detrás del primer choque suele venir otro.
+  365.1 Los bomberos del condado lo tienen identificado.
+  368.1 Los que se acercan a un accidente, miran el accidente en vez de la carretera.
+  372.3 Y acaban chocando ellos.
+  374.0 Por eso aquí, hasta el trabajo de la Patrulla de Caminos, la C, HP, es arriesgado.
+  379.3 Con curvas ciegas y casi sin orilla,
+  381.7 parar a alguien para multarlo es meterse en medio del peligro.
+  385.3 Donde la montaña lo permite, Caltrans,
+  387.8 el departamento de carreteras de California, ha ido ganando unos pies de orilla.
+  391.7 Donde no lo permite, no hay nada que ganar.
+  395.3 Esa mañana de enero no tiene nada de especial.
+  398.1 En la Highway 17 pasa un día así y otro también.
+  401.8 En 2019 hubo 839 choques y enero fue el peor mes en heridos.
+  407.6 En los meses de lluvia, la Patrulla llegó a contar casi 4 choques al día.
+  412.1 Y ese año llovió muchísimo, sobre todo en enero, febrero y diciembre.
+  417.0 La primera lluvia del invierno deja el pavimento como enjabonado,
+  420.5 porque saca a la superficie el aceite de todo el verano.
+  424.0 Y cuando llueve fuerte de verdad, la montaña también se mueve.
+  427.6 El lodo y las piedras bajan de las laderas y se comen carriles enteros.
+  432.6 Ninguno de esos meses es de playa.
+  434.6 Nadie sube a tomar el sol en febrero con un aguacero encima.
+  437.7 La cuenta la sube el martes de lluvia camino al trabajo y no el domingo de playa.
+  442.3 Para ver quién va en esos carros, hay que mirar al otro lado de la sierra.
+  446.2 Desde los años 60, el valle de Santa Clara cambió los huertos de ciruelos
+  450.4 por fábricas de chips y oficinas.
+  452.7 Los trabajos estaban en el valle y las casas con vista al mar, en Santa Cruz.
+  457.5 Entre las dos cosas había una sola carretera.
+  460.3 Para 1989, uno de cada cinco trabajadores del Condado de Santa Cruz
+  465.0 la cruzaba para ir a trabajar.
+  467.2 En solo diez años, el tráfico diario había subido más de la mitad.
+  471.0 Para mucha gente, cruzar la sierra se volvió parte del día,
+  474.0 como lavarse los dientes, salir de casa con el cielo oscuro,
+  477.7 subir, bajar y estacionarse en el valle.
+  480.5 Por la tarde, lo mismo al revés, con el sol de frente en las curvas.
+  484.8 Cinco días por semana, 50 semanas al año.
+  488.2 Hubo un vecino que llegó a montar una cámara en un cobertizo de su patio,
+  492.0 junto a una curva para que todos pudieran ver el tráfico antes de salir de casa.
+  496.2 De esa cámara nació una página de internet dedicada a la 17.
+  500.3 Hida y vuelta son unas 500 veces al año por la misma curva.
+  504.2 En diez años, 5,000.
+  505.9 La primera vez se baja agarrado al volante.
+  508.4 La número 5,000, cambiando la estación de radio.
+  511.3 Un martes de octubre de 1989, se vio cuánto dependía todo de la 17.
+  516.5 A las 5 y 4 de la tarde, el terremoto de Loma Prieta sacudió la región,
+  521.1 con el epicentro aquí mismo, en estas montañas.
+  524.2 Cuatro derrumbes enormes taparon la carretera,
+  526.7 y la Highway 17 se cerró por completo.
+  528.9 Mientras tanto, la patrulla llevaba caravanas de carros compartidos por la carretera 9,
+  534.1 otra carretera de montaña todavía más estrecha.
+  537.2 Seis días después, la volvieron a abrir, pero con reglas de tiempos de guerra.
+  541.6 Solo pasaban carros con tres personas o más,
+  544.3 en convoyes lentos escoltados por la patrulla de caminos.
+  547.6 Los camiones, solo de noche.
+  549.5 Hubo quien salía de casa de madrugada para no perder su convoy.
+  552.9 El viaje de 40 minutos pasó a durar hasta cuatro horas.
+  556.3 De esos días nació un autobús.
+  558.0 El Highway 17 Express, que todavía hoy sube y baja la sierra.
+  562.7 Al mes, la carretera volvió a la normalidad,
+  565.4 y muchos de los que habían empezado a compartir carro por obligación
+  568.5 volvieron enseguida a cruzar solos.
+  570.9 En cuanto la montaña les devolvió la carretera, volvieron a lo de siempre.
+  574.9 Hoy la cruzan más de 65.000 vehículos al día.
+  578.4 La carretera de la hielera y la toalla se convirtió en la del termo y el gafete.
+  582.8 Aquí está la respuesta a la primera pregunta del principio.
+  586.0 ¿Cómo se juntan tantos choques en tan pocas millas?
+  589.5 Porque esta carretera hace el trabajo de una gran autopista
+  592.3 con el cuerpo de una carretera de los años 30.
+  595.3 Tiene el tráfico de una interestatal y curvas pensadas para ir a la playa.
+  599.6 Tiene un muro que no deja margen,
+  601.4 y la lluvia más fuerte de la zona cae en plena temporada de trabajo.
+  605.4 Con 65.000 carros encima, los choques caben de sobra.
+  609.5 Ahora bien, si la carretera es igual de traicionera para todos,
+  612.6 el de afuera debería llevarse la peor parte,
+  615.6 y las pistas apuntan a los de casa.
+  618.1 Hubo incluso un año en que la carretera se quedó de golpe sin muchos de ellos.
+  621.9 Ya llegaremos ahí.
+  623.8 La primera pista está en una curva donde los vecinos tenían su propia puerta.
+  628.3 Se llama Laurel Curve y está del lado de Santa Cruz, al sur de la cima.
+  632.9 Durante años, el muro del medio tenía ahí un hueco.
+  636.3 Lo dejaron abierto a propósito para que la gente que vive en la sierra
+  639.8 pudiera dar vuelta a la izquierda, cruzar la autopista y meterse en Laurel Road.
+  645.0 Era una comodidad para unos pocos,
+  647.2 en una carretera por la que pasan decenas de miles de carros.
+  650.5 Aquel hueco salió caro.
+  652.2 Entre 2004 y 2010,
+  654.1 uno de cada cuatro choques del lado de Santa Cruz pasó en esa curva.
+  658.2 La patrulla de caminos decía que los choques con heridos eran horribles,
+  662.1 porque muchos eran de frente.
+  663.9 Los carros que se iban de lado,
+  665.7 encontraban el hueco y pasaban al otro sentido.
+  668.3 Una mañana de marzo de 2012, con lluvia,
+  671.4 un carro que bajaba hacia Santa Cruz entró en la curva más rápido de la cuenta
+  675.3 y perdió el control.
+  676.9 Cruzó por el hueco y se estrelló de frente contra una camioneta que subía.
+  681.0 En la camioneta iban dos adultos y un niño de cinco años,
+  684.6 y los tres acabaron en el hospital.
+  687.0 El hombre que manejaba el primer carro murió allí mismo
+  689.5 y la 17 se quedó cerrada hacia el norte durante horas.
+  693.3 Esta vez, el que murió sí era de afuera.
+  695.7 Venía de Brentwood, al otro lado de la bahía,
+  698.8 pero el hueco lo habían abierto para la comodidad de los de adentro.
+  702.2 Esta vez nadie esperó otro estudio.
+  704.4 A la semana siguiente, Caltrans tapó el hueco con una barrera de concreto.
+  708.6 Después cubrió la curva con un asfalto que agarra más en mojado,
+  711.8 y los choques bajaron.
+  713.5 Lo llamativo es quienes protestaron.
+  715.7 Más de 100 familias de Laurel Road.
+  718.2 Ahora tenían que dar vueltas en U más adelante
+  720.4 y perdían media hora en cada viaje a la escuela o al trabajo.
+  724.0 Hubo hasta una reunión en la cima con el supervisor del condado
+  727.6 para ver si se podía volver atrás.
+  729.7 El hueco no volvió.
+  731.5 Pero la protesta dejó algo claro.
+  733.7 Para muchos, media hora más de camino pesaba más que el riesgo.
+  737.2 En 2023, debajo de esa misma curva,
+  740.1 abrieron un túnel para que los pumas cruzaran sin pisar el asfalto.
+  743.6 Los pumas tuvieron su paso.
+  745.3 Los conductores se quedaron con la misma montaña y la misma prisa.
+  749.7 Durante un tiempo, pareció que la prisa también tenía arreglo.
+  752.8 A finales de los 90, el Estado declaró la 17 zona de alto riesgo de choques.
+  757.9 En 1999, nació un programa para domarla.
+  761.5 Safe on Seventeen.
+  762.8 Más patrullas, más muros, pavimento especial y multas.
+  767.3 Parte de esas patrullas extra la paga cada dueño de carro del condado de Santa Cruz,
+  771.7 con un dólar al año en el registro de su carro.
+  774.4 Funcionó.
+  775.0 Los choques con heridos o muertos bajaron de unos 250 al año a unos 165.
+  780.9 Pero los choques no se quedaron ahí.
+  783.4 Con los años volvieron a subir.
+  785.3 Como si los conductores se acostumbraran a las patrullas.
+  788.3 La noche que mejor lo explica es la última de 2005.
+  792.2 Esa noche de fin de año, el teniente Michael Walker,
+  795.1 de la Patrulla de Caminos, no tenía por qué estar en la carretera.
+  798.8 Llevaba solo siete meses en Santa Cruz.
+  801.4 Era supervisor y sus compañeros decían que nunca mandaba a nadie a hacer algo
+  805.7 que no hiciera él.
+  806.6 Esa noche mandó a varios de sus agentes a pasar el año nuevo con su familia
+  810.9 y salió él a patrullar.
+  812.9 Entre semana vivía en una casa rodante cerca de su puesto
+  815.6 y los fines de semana volvía con su esposa y sus dos hijas.
+  819.9 Poco antes de las 10 de la noche llovía con fuerza.
+  822.6 Un carro había quedado atascado en el lodo junto a la 17,
+  825.9 cerca de Glenwood Drive.
+  827.7 Walker y un sargento pararon allí
+  829.2 y un camión de Caltrans se colocó detrás para proteger la zona.
+  832.6 El teniente estaba en el pavimento,
+  835.0 poniendo bengalas para avisar a los que bajaban.
+  837.6 La luz roja temblaba sobre el asfalto mojado
+  839.8 y desde la cima seguían llegando faros, uno detrás de otro.
+  843.7 Era la última noche del año
+  845.0 y muchos de los que bajaban iban a una cena o volvían de una.
+  849.0 Entonces un Audi perdió el control en el pavimento mojado.
+  852.5 Golpió el muro del medio y después el camión
+  854.9 que salió empujado contra Walker.
+  857.5 Murió esa noche en el hospital, con 47 años y 24 de servicio.
+  862.0 Uno de sus hermanos también llevaba el uniforme de la patrulla.
+  866.1 El trabajador de Caltrans quedó con las piernas rotas.
+  869.3 El conductor del Audi también murió.
+  871.6 Tenía 31 años y era vecino de Boulder Creek,
+  874.8 un pueblo de estas mismas montañas.
+  877.0 Esa carretera era la de su casa.
+  879.2 En 2008, ese tramo de la 17 pasó a llevar su nombre.
+  883.3 Cada fin de año, la oficina de la patrulla en el condado
+  886.5 baja la bandera a media hasta.
+  888.6 El letrero verde sigue ahí, junto a la carretera.
+  891.3 Miles de personas pasan junto a él cada mañana y nadie lo lee.
+  895.6 Ahí está el misterio de verdad.
+  897.4 Si los de casa conocen cada curva,
+  899.4 ¿por qué los números siguen apuntando a ellos?
+  902.3 Lo primero que uno sospecharía es la montaña.
+  905.2 Y la montaña sigue igual de brava.
+  907.3 En febrero de 2023,
+  909.1 cayeron unas nueve pulgadas de nieve cerca de los gatos.
+  912.2 Y la 17 se cerró.
+  913.9 Ese mismo año, las grúas de servicio que recorren la carretera
+  917.2 siguieron sacando carros de las orillas casi a diario.
+  920.0 Pero los informes de cada año no hablan de nieve.
+  923.4 Hablan de otra cosa.
+  925.0 En 2025, el mes con más heridos fue en marzo.
+  928.4 No julio ni agosto.
+  929.9 Dos de cada tres choques pasaron del lado de Santa Clara,
+  933.0 el tramo que cruzan cada mañana los que van a trabajar al valle.
+  936.3 Y las causas se repiten año tras año.
+  939.0 Velocidad, ir pegado al de adelante,
+  941.4 cambios de carril sin cuidado y distracciones.
+  944.0 Ninguna de esas causas suena a turista perdido.
+  946.7 Suenan a alguien con prisa por un camino que cree conocer.
+  949.2 Claro que en esta carretera
+  951.0 hay muchos más carros de casa que de afuera.
+  953.3 Así que es lógico que choquen más.
+  955.4 Para saber si el problema es conocerla,
+  957.6 habría que sacar de golpe a los de casa y dejar a los de afuera.
+  961.0 Nadie en su sano juicio haría ese experimento.
+  964.2 Ahora ponte en el lugar de alguien que lleva diez años cruzándola.
+  967.6 Ya no miras los letreros, porque te lo sabes.
+  970.6 Sabes dónde está cada bache,
+  972.5 en qué curva se va la señal del celular
+  974.3 y en cuál hay que frenar un poquito.
+  976.6 Conoces hasta a los de los otros carros.
+  978.4 El de la camioneta roja que siempre va pegado,
+  981.2 el que rebasa en la curva larga.
+  983.1 Bajas la Valley Surprise con una mano,
+  985.2 mientras buscas una canción.
+  986.8 Y nunca te ha pasado nada todavía.
+  989.7 En 2019, 279 choques dejaron heridos o muertos.
+  994.4 Fue el récord del programa
+  995.6 y eso que ese año la patrulla reforzó la carretera
+  998.5 con cientos de horas extra.
+ 1000.5 Al año siguiente, sin que nadie lo planeara,
+ 1003.2 la prueba que ningún ingeniero se habría atrevido a hacer
+ 1005.7 se hizo sola.
+ 1007.4 Antes de la respuesta,
+ 1008.8 si llegaste hasta aquí sin rozar el muro, suscríbete.
+ 1012.0 El botón está justo debajo del video.
+ 1014.8 Queda la gran pregunta del principio.
+ 1016.9 ¿Por qué esta curva se ensaña
+ 1018.2 con los que podrían bajarla con los ojos cerrados?
+ 1021.0 En 2020 llegó la pandemia
+ 1022.6 y muchos de los que cruzaban cada mañana
+ 1024.8 se pusieron a trabajar desde casa.
+ 1027.0 La carretera no cambió en nada.
+ 1028.9 Cuando reabrieron las playas,
+ 1030.6 los de afuera volvieron a subir.
+ 1032.3 Los que faltaban eran los de casa.
+ 1034.3 Y los choques con heridos o muertos
+ 1036.1 bajaron de 279 a 143, casi la mitad.
+ 1041.0 Claro que ese año hubo menos carros en general,
+ 1043.7 pero es la pista más clara que ha dado esta carretera.
+ 1046.6 Cuando los de casa volvieron,
+ 1048.3 los choques volvieron a subir.
+ 1050.2 En Nueva Zelanda pusieron a varias personas
+ 1052.5 a repetir la misma ruta en un simulador durante semanas.
+ 1056.4 Acabaron manejando en piloto automático
+ 1058.3 sin ver lo que cambiaba a su alrededor.
+ 1060.9 Conocer el camino en vez de cuidarte
+ 1063.0 te hace mirar menos.
+ 1064.3 El de afuera baja la Valley Surprise con miedo.
+ 1067.9 El de casa la baja con la cabeza en otra parte.
+ 1071.2 Cambia el nombre y es tu carretera.
+ 1073.5 La 5, la 10, la 35, la 95.
+ 1077.6 La salida que tomas sin mirar,
+ 1079.5 el semáforo que ya sabes cuánto dura.
+ 1081.7 En esta montaña, la curva peligrosa
+ 1083.7 no es la que no conoces.
+ 1085.3 Es la que ya dejaste de mirar.
+ 1087.2 Y tú, ¿quién crees que es más peligroso
+ 1089.4 en una carretera así?
+ 1090.8 ¿El que no la conoce
+ 1092.0 o el que se la sabe de memoria?
+ 1093.4 Te leo en los comentarios.

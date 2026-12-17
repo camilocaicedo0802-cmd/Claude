@@ -189,6 +189,36 @@ tarjetas «CAPÍTULO N»: no repetir ese esquema.
 - **`$!` de `setsid nohup … &` puede ser el PID de `setsid` y no el del script** (setsid se bifurca y sale al
   instante): un `while kill -0 $!` terminó enseguida. Comprueba el PID real con `ps` antes de esperarlo.
 
+## Highway 17 (diciembre 2026) — carretera de montaña, choques y recreaciones
+
+- **El motor dibuja en RGB.** Varios colores de `gfx24.py` se escribieron como BGR (luces de freno, bengalas,
+  chispas, punto REC, bandera) y salían azules. En las pruebas, `cv2.imwrite` necesita `cv2.cvtColor(im,
+  cv2.COLOR_RGB2BGR)`; si no, la hoja de prueba engaña al revés.
+- **Bebas no tiene flechas** («→», «←»): salen como cajas. Escribe el sentido con palabras.
+- **`C(tema, k)` filtra lo que no existe** y el índice se corre en silencio: un id de Unsplash que falta hace
+  que `k` caiga en otra foto (a veces repetida). `check.py` solo revisa nombres literales: lista también los
+  faltantes de `POOL` con `_avail` antes de revisar.
+- **Al cambiar fotos, mira el índice real del pool**, no el orden de la hoja de contacto: armé una hoja que
+  empezaba en el índice 7 y puse tres fotos equivocadas.
+- **Revisa el autor de Unsplash** en `work/unsplash.json` antes del render: salieron una foto de
+  «Microsoft Copilot» (probablemente hecha con IA) y dos de una marca («GB The Green Brand», montajes de producto).
+  Fotos sin registro de autor en `unsplash.json` no se pueden acreditar: no las uses.
+- **Marcas que se cuelan**: logotipo de Logitech en una cámara web, Blaupunkt en un radio, Banana Republic en
+  una vitrina, notificaciones de WhatsApp y Twitter en un celular, un banco mexicano en un clip nocturno de
+  Mixkit, el logo de Logitech G en un volante de simulador, Apple Park desde el aire, carteles de «Los Angeles» y
+  «Estes Park» (otro lugar). Patrulla británica en una foto de choques: el país también cuenta.
+- **Mixkit no tiene clips gratis de lluvia ni limpiaparabrisas** (todos `videoRestricted`): lluvia con fotos.
+- **Flickr «owner no size»**: el dueño bloqueó las descargas grandes; usa otra fuente (aquí, las fotos del
+  USGS del terremoto de 1989, serie DDS-29, dominio público).
+- **Mapas con dos lugares lejanos** (Brentwood–Laurel Curve): con `h7_reg` a zoom 1 no caben y el plano
+  quedaba con una línea suelta. Paneo de un extremo al otro con los pines apareciendo a su tiempo.
+- **Persona real sin foto libre** (el teniente Walker): tarjeta con el nombre, recreación de la noche y letrero
+  del memorial como RECREACIÓN; nunca la cara de otra persona.
+- **Música en silencio**: `audio.py` lee `work/music.json`; si no existe, la música queda a −70 LUFS sin avisar.
+  Escríbelo siempre (huecos y ganancias del episodio anterior) y mide los stems antes del render final.
+- **Reiniciar un render recién lanzado** cuesta poco: mata el grupo (`kill -TERM -PGID`), luego los ffmpeg que
+  queden por PID, y borra `out/chunks` antes de lanzar otra vez.
+
 ## Pedidos y comunicación
 
 - Ali escribe "okay, envíame el video cuando esté listo" y "¿ya está listo el video?" varias veces mientras
