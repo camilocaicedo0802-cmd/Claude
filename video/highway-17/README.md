@@ -41,8 +41,11 @@ Diagramas de `gfx24.py` (todos rotulados ESQUEMA o RECREACIÓN):
 
 ## Entrega
 
+- **Archivos:** 4 partes en máxima calidad de 334,6, 332,5, 327,5 y 330,7 MiB (8.235 + 8.247 + 8.196 + 8.181
+  fotogramas) y el archivo único optimizado H.264 1080p de 340 MiB, con 35–46 dB de PSNR frente a las partes.
+  Decodifican sin errores al principio y al final.
 - **Duración:** 18:15 (32.859 fotogramas a 30 fps), igual que la locución. Pista de música a −34,2 LUFS y efectos
-  a −36,5 LUFS (medidos en los stems antes de normalizar); voz a −14 LUFS en el archivo final.
+  a −36,5 LUFS (medidos en los stems antes de normalizar); voz a −14,0 LUFS en el archivo final.
 - **Ritmo:** 352 planos. En los primeros 30 s, 14 planos (uno cada 2,1 s); después, 3,2 s de media y 8,1 s el más
   largo. Video 92 s, fotos 612 s y gráficos 392 s: el video es el 13 % de fotos y video, porque manda lo que dice
   la voz (fotos reales de la 17 del USGS, mapas, diagramas y fotos del lugar), no una cuota de video.

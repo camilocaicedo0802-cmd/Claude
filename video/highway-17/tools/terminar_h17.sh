@@ -7,11 +7,19 @@ PID=$1; NOMBRE=$2; FRAMES=$3; shift 3
 while kill -0 "$PID" 2>/dev/null; do sleep 30; done
 while pgrep -f "^python3 edit/audio.py" >/dev/null; do sleep 10; done
 grep -q "wrote out/mix.wav" work/audio.log
-grep -q "wrote out/video_noaudio.txt" work/render.log
-n=0; for c in $(sed -n "s/^file '\(.*\)'$/\1/p" out/video_noaudio.txt); do
-  k=$(ffprobe -v error -select_streams v:0 -show_entries stream=nb_frames -of csv=p=0 "$c"); n=$((n + k)); done
+if grep -q "wrote out/video_noaudio.txt" work/render.log; then
+  MASTER=out/video_noaudio.txt
+  n=0; for c in $(sed -n "s/^file '\(.*\)'$/\1/p" out/video_noaudio.txt); do
+    k=$(ffprobe -v error -select_streams v:0 -show_entries stream=nb_frames -of csv=p=0 "$c"); n=$((n + k)); done
+else
+  grep -q "wrote out/video_noaudio.mp4" work/render.log
+  MASTER=out/video_noaudio.mp4
+  n=$(ffprobe -v error -select_streams v:0 -count_packets -show_entries stream=nb_read_packets -of csv=p=0 "$MASTER")
+fi
 echo "fotogramas $n"; [ "$n" -eq "$FRAMES" ]
-RM_CHUNKS=1 ${PY:-python} edit/splice.py out/video_noaudio.txt out/mix.wav "out/${NOMBRE}_final.mp4" "$@"
+[ "$MASTER" = out/video_noaudio.mp4 ] && rm -rf out/chunks   # the concatenated master holds every chunk
+RM_CHUNKS=1 ${PY:-python} edit/splice.py "$MASTER" out/mix.wav "out/${NOMBRE}_final.mp4" "$@"
+rm -f out/video_noaudio.mp4
 rm -rf out/splice out/chunks
 echo SPLICE_DONE
 mkdir -p out/parts

@@ -218,6 +218,13 @@ tarjetas «CAPÍTULO N»: no repetir ese esquema.
   Escríbelo siempre (huecos y ganancias del episodio anterior) y mide los stems antes del render final.
 - **Reiniciar un render recién lanzado** cuesta poco: mata el grupo (`kill -TERM -PGID`), luego los ffmpeg que
   queden por PID, y borra `out/chunks` antes de lanzar otra vez.
+- **`terminar` salió sin hacer nada**: esperaba `wrote out/video_noaudio.txt` (lista de trozos), pero este
+  `render.py` unió los trozos en `out/video_noaudio.mp4`. `terminar_h17.sh` acepta ahora los dos casos (cuenta
+  los fotogramas del mp4 con `-count_packets` y borra `out/chunks` solo después de comprobarlos). Si
+  `terminar.log` queda vacío tras el render, revisa la última línea de `render.log`.
+- **PSNR falso de 24 dB en la parte 1**: la parte 1 empieza en `start_time` 0,066 s y comparar con `-ss` desfasa
+  2 fotogramas. Compara por número de fotograma (`trim=start_frame=…`) en las dos entradas: dio 35–42 dB. Con
+  dos 1080p a la vez, pon `-threads 2` a cada entrada o el sistema mata el proceso por memoria.
 
 ## Pedidos y comunicación
 
