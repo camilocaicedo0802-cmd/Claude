@@ -21,7 +21,7 @@ Los dos van en H.264 + AAC 48 kHz, a −14 LUFS y 30 fps.
 
 Las pantallas son **recreaciones animadas** de cabanypanama.com hechas a partir de las imágenes oficiales del cliente. No son grabaciones de la página, que tiene una verificación anti-bots. Los datos que se escriben son de ejemplo:
 
-- **Parte 1 (cabaña):** Juan Pérez, juan@correo.com, 6838-1222; Cabaña Brisas del Volcán, en Volcán, Chiriquí; hasta 8 personas; B/. 120.00 la noche; días disponibles desde el 4 de enero de 2027.
+- **Parte 1 (cabaña):** Juan Pérez, juan@correo.com, 6838-1222; la cabaña verde **Punto A** (nombre real), en Volcán, Chiriquí (ubicación de ejemplo); hasta 8 personas; B/. 120.00 la noche; días disponibles desde el 4 de enero de 2027.
 - **Parte 2 (negocio):** Carlos Méndez, carlos@toursvolcan.com; Tours Volcán Panamá, en Boquete, Chiriquí; operador, guía y transportista; documentos RUC, licencia ATP y seguro vigente.
 
 ## Capítulos

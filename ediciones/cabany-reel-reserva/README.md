@@ -12,9 +12,9 @@ Video vertical (1080×1920, 30 fps, 38.7 s). Es un tutorial de cómo reservar en
 
 ## Datos de ejemplo
 
-El cliente pidió usar datos de ejemplo porque el nombre y el precio reales de la cabaña verde no estaban disponibles:
+La cabaña verde se llama **Punto A** (nombre real, corregido por el cliente). El resto son datos de ejemplo, porque el precio y los datos reales no estaban disponibles:
 
-- **Cabaña:** Cabaña Mirador Verde, en Boquete, Chiriquí.
+- **Cabaña:** Punto A, en Boquete, Chiriquí (la ubicación es de ejemplo).
 - **Precio:** $120 la noche; 2 noches (19 al 21 de diciembre de 2026) dan un total de $240.00.
 - **Huéspedes:** 2 adultos.
 - **Datos del cliente y la tarjeta:** Juan Pérez, juan@correo.com, +507 6123-4567, tarjeta 4821 5530 1290 7743.
@@ -27,6 +27,7 @@ Las pantallas de la web, el pago y Yappy son **recreaciones** al estilo de caban
 - **Modelo:** Google Gemini TTS (`gemini-3.8-flash-tts`), voz masculina **Puck**, en español latino.
 - **Estilo:** locutor joven, enérgico y cercano. Pronuncia "Cabany" como "Kabáni" y "Yappy" como "Yapi".
 - **Edición:** se acortaron los silencios de más de 0.3 s y se aceleró un 7 % sin cambiar el tono.
+- **Corrección del nombre:** la frase "la cabaña Punto A, a solo diez minutos del parque de Boquete" se generó de nuevo con la misma voz y se empalmó en su lugar, ajustada a la misma duración, así que el resto de la voz y del video conserva sus tiempos.
 
 ## Estructura
 
@@ -36,8 +37,8 @@ Las pantallas de la web, el pago y Yappy son **recreaciones** al estilo de caban
 | 0:02 | Te enseño cómo… paso a paso, hasta el pago | Comedor de la cabaña con las píldoras de Tarjeta Visa y Yappy |
 | 0:05 | Entra a cabanypanama.com | El teléfono 3D entra volando y se escribe la URL |
 | 0:07 | Elige tu destino, tus fechas y cuántas personas van | Buscador: se resalta y llena cada campo, con chips de Boquete, 19–21 dic y 2 personas; luego clic en Buscar |
-| 0:10 | Mira esta belleza… | Resultados: la Cabaña Mirador Verde se resalta y se marca con corazón |
-| 0:11 | La Cabaña Mirador Verde, a 10 min del parque de Boquete | Toma de la fachada con título y píldora |
+| 0:10 | Mira esta belleza… | Resultados: Punto A se resalta y se marca con corazón |
+| 0:11 | La cabaña Punto A, a 10 min del parque de Boquete | Toma de la fachada con título y píldora |
 | 0:14 | Desliza las fotos | Ficha de la cabaña con el carrusel deslizándose |
 | 0:15 | Cocina, habitaciones, balcón con vista | Tomas reales de la cocina, la habitación y el balcón, cada una con su píldora |
 | 0:20 | Fecha de llegada, salida y huéspedes | Calendario con toques en el 19 y el 21, Adultos a 2, total que sube hasta $240 y "Sin sorpresas" |

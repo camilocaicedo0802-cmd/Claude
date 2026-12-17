@@ -7,7 +7,7 @@ import ui5 as U
 from ui5 import Canvas, icon, S, G_DARK, G_MID, G_LIGHT, G_LINE, GREY, GREY_L, BG
 
 U.GRID[:] = [('IMG_3244.jpg', 'Luxury Canyon Suites', 'Alto Boquete', '$150'), ('IMG_3414.jpg', 'Suite Jacuzzi', 'Alto Boquete', '$180'),
-             ('caba_a_alpina.webp', 'Cabaña Brisas del Volcán', 'Volcán, Chiriquí', 'B/. 120'), ('IMG_3058.jpg', 'Villa Piscina', 'Boquete', '$95')]
+             ('caba_a_alpina.webp', 'Punto A', 'Volcán, Chiriquí', 'B/. 120'), ('IMG_3058.jpg', 'Villa Piscina', 'Boquete', '$95')]
 
 PW, PH = 1200, 760          # logical panel size
 SB = 232                    # sidebar width
@@ -15,7 +15,7 @@ TOP = 48 + 64               # chrome + main title bar
 MENU = [('home', 'Inicio'), ('plus', 'Publicar propiedad'), ('home', 'Mis propiedades'), ('cal', 'Reservas'),
         ('mail', 'Mensajes'), ('user', 'Mi cuenta'), ('phone', 'Soporte')]
 MENU_Y0, MENU_DY = 178, 50
-NAME = 'Cabaña Brisas del Volcán'
+NAME = 'Punto A'
 LOC = 'Volcán, Chiriquí'
 DESC = ['Acogedora cabaña en Tierras Altas, ideal', 'para familias y grupos. Rodeada de naturaleza', 'y con una hermosa vista.']
 CAP = 'Hasta 8 personas'

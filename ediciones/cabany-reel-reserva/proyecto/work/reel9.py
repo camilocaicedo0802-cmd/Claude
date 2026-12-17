@@ -255,7 +255,7 @@ def sc_phone_a(t):
 def sc_name(t):
     c = grade(footage(t, 'ext', T_(34), 1.6, 1.0, 1.02, 1.16, 3.4, fy=0.45), top=0.55, bot=0.4)
     text_at(c, t, 'Cabaña', 'wb', 380, T_(35), T_(46) - 0.02, 84)
-    text_at(c, t, 'Mirador Verde', 'big', 530, T_(36), T_(46) - 0.02, 130)
+    text_at(c, t, 'Punto A', 'big', 530, T_(36), T_(46) - 0.02, 130)
     pop_item(c, t, T_(38), pill('A 10 min del parque de Boquete', '📍', 40, 'lime'), 540, 1660)
     pop_item(c, t, T_(34) + 0.3, pill('Nuevo en Cabany', '✨', 34, 'white'), 540, 230, s=1.0, float_amp=3)
     return c

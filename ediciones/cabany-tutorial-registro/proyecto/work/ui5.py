@@ -223,7 +223,7 @@ def panel_card(n_photos, loc_n, cap_on, n_serv, price_n, n_avail, focus, pressed
             c.rr((x0, y0, x0 + tw, y1), 12, outline=G_LINE + (255,), width=1.5)
     y = 162 + tw + 26
     label(y, 'Nombre de la cabaña *'); box(y + 14, y + 58, False)
-    c.text((40, y + 36), 'Cabaña Brisas del Volcán', 600, 15, INK + (255,), 'lm')
+    c.text((40, y + 36), 'Punto A', 600, 15, INK + (255,), 'lm')
     y += 82
     label(y, 'Ubicación *'); box(y + 14, y + 58, focus == 'loc')
     icon(c, 'pin', 44, y + 36, 16, (GREEN if loc_n else GREY_L) + (255,), 2)
@@ -293,7 +293,7 @@ def review_card(n_ok, pressed, sent):
     c.text((28, 44), 'Revisión final', 800, 22, INK + (255,), 'lm')
     c.rr((28, 76, W_ - 28, 230), 18, fill=BG + (255,))
     c.photo('caba_a_alpina.webp', (40, 88, 190, 218), 14)
-    c.text((206, 104), 'Cabaña Brisas del Volcán', 800, 15, INK + (255,), 'lm')
+    c.text((206, 104), 'Punto A', 800, 15, INK + (255,), 'lm')
     icon(c, 'pin', 212, 128, 12, GREY + (255,), 1.6); c.text((224, 128), 'Volcán, Chiriquí', 500, 12, GREY + (255,), 'lm')
     for k, (ic, s) in enumerate([('users', 'Capacidad: 8 personas'), ('home', 'Habitaciones: 3 · Baños: 2'), ('tag', 'B/. 120.00 por noche')]):
         icon(c, ic, 212, 158 + k * 24, 12, GREEN + (255,), 1.6); c.text((228, 158 + k * 24), s, 600, 12, INK + (255,), 'lm')
@@ -343,7 +343,7 @@ def status_card(phase, spin):
         c.text((W_ / 2, 178), '¡Propiedad aprobada!', 800, 25, INK + (255,), 'mm')
         c.rr((40, 214, W_ - 40, 330), 22, fill=rgb('F3FBF1') + (255,), outline=G_MID + (255,), width=2)
         c.photo('caba_a_alpina.webp', (56, 228, 150, 316), 14)
-        c.text((166, 250), 'Cabaña Brisas del Volcán', 800, 14, INK + (255,), 'lm')
+        c.text((166, 250), 'Punto A', 800, 14, INK + (255,), 'lm')
         c.rr((166, 268, 290, 294), 13, fill=G_MID + (255,)); c.text((228, 281), 'PUBLICADA', 800, 11, WHITE + (255,), 'mm')
         c.text((166, 310), 'Visible en cabanypanama.com', 500, 11, GREY + (255,), 'lm')
         c.text((W_ / 2, 372), 'Ya puedes recibir reservas.', 600, 13, GREEN + (255,), 'mm')
@@ -404,7 +404,7 @@ def booking_card(stage):
     c = Canvas(W_, H_, radius=28)
     c.photo('caba_a_alpina.webp', (20, 20, 140, 140), 16)
     c.text((158, 40), 'Nueva reserva', 800, 17, INK + (255,), 'lm')
-    c.text((158, 66), 'Cabaña Brisas del Volcán', 600, 13, GREY + (255,), 'lm')
+    c.text((158, 66), 'Punto A', 600, 13, GREY + (255,), 'lm')
     c.text((158, 90), '3 noches · 4 huéspedes', 600, 13, GREY + (255,), 'lm')
     c.text((158, 122), 'B/. 360.00', 800, 20, INK + (255,), 'lm')
     if stage:
@@ -433,7 +433,7 @@ def shadowed(im, blur=30, alpha=0.35, off=(0, 24), pad=70):
 
 
 GRID = [('caba_a_mariposa.webp', 'Cabaña Mariposa', 'Volcán', '$120'), ('villa_diana.webp', 'Villa Diana', 'Boquete', '$30'),
-        ('caba_a_alpina.webp', 'Cabaña Brisas del Volcán', 'Volcán, Chiriquí', 'B/. 120'), ('harmony_gates.webp', 'Harmony Gates', 'Volcán', '$25')]
+        ('caba_a_alpina.webp', 'Punto A', 'Volcán, Chiriquí', 'B/. 120'), ('harmony_gates.webp', 'Harmony Gates', 'Volcán', '$25')]
 @functools.lru_cache(maxsize=4)
 def listing_grid(show_new):
     W_, H_ = 500, 640

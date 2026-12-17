@@ -517,7 +517,7 @@ def s5(t):
         if t >= T_(246):
             p = prog(t, T_(246), T_(246) + 0.4)
             nx, ny = (ZONE[0], 150) if HZ else (540, 700)
-            paste(c, notif_arr('¡Nueva reserva!', 'Cabaña Brisas del Volcán · 2 noches'), nx, ny + 50 * (1 - e_back(p, 1.6)),
+            paste(c, notif_arr('¡Nueva reserva!', 'Punto A · 2 noches'), nx, ny + 50 * (1 - e_back(p, 1.6)),
                   (0.8 if HZ else 1.0) * (0.7 + 0.3 * e_back(p, 2)), 0, clamp(p * 4))
     header(c, t, 1, 5, 5, t_in, T_(250), 'Espera la', 'verificación')
     checklist(c, t, [(T_(222), T_(227), '🔍', 'El equipo revisa tu información'), (T_(228), t_ok + 0.1, '🔔', 'Te notificamos la aprobación'),

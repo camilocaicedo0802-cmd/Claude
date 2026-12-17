@@ -203,13 +203,13 @@ def s_home(filled, hl, pressed, typed=99):
         c.rr((x, py, x + w, py + 32), 16, fill=(GREEN if k == 0 else WHITE) + (255,), outline=None if k == 0 else G_LINE + (255,), width=1)
         c.text((x + w / 2, py + 16), lab, 700, 12, (WHITE if k == 0 else INK) + (255,), 'mm')
     c.text((16, py + 58), 'Populares en Tierras Altas', 800, 15, INK + (255,), 'lm')
-    for k, (img, nm, pr) in enumerate([('verde_ext.jpg', 'Cabaña Mirador Verde', '$120'), ('IMG_3244.jpg', 'Luxury Canyon Suites', '$150')]):
+    for k, (img, nm, pr) in enumerate([('verde_ext.jpg', 'Punto A', '$120'), ('IMG_3244.jpg', 'Luxury Canyon Suites', '$150')]):
         x = 16 + k * 186
         c.photo(img, (x, py + 76, x + 172, py + 160), 12, 0.5, 0.45)
     bottom_nav(c, 0)
     return c.done()
 
-RESULTS = [('verde_ext.jpg', 'Cabaña Mirador Verde', 'Boquete, Chiriquí', '$120', True, 0.5, 0.42),
+RESULTS = [('verde_ext.jpg', 'Punto A', 'Boquete, Chiriquí', '$120', True, 0.5, 0.42),
            ('IMG_3244.jpg', 'Luxury Canyon Suites', 'Alto Boquete', '$150', False, 0.5, 0.6),
            ('IMG_3047.jpg', 'Luxury Canyon Suites · Jacuzzi', 'Alto Boquete', '$150', False, 0.5, 0.5)]
 @functools.lru_cache(maxsize=40)
@@ -268,7 +268,7 @@ def s_listing(idx_q, n_amen, hl_amen, scroll_q, btn_pressed):
         x = SW / 2 - (len(PHOTOS) - 1) * 7 + k * 14
         page.ellipse((x - 3.2, ph_h - 22, x + 3.2, ph_h - 15.6), fill=(WHITE + (255,)) if k == cur - 1 else (255, 255, 255, 130))
     y = ph_h + 22
-    page.text((20, y + 4), 'Cabaña Mirador Verde', 800, 22, INK + (255,), 'lm')
+    page.text((20, y + 4), 'Punto A', 800, 22, INK + (255,), 'lm')
     new_badge(page, 20, y + 26)
     icon(page, 'pin', 98, y + 36, 11, GREY + (255,), 1.5); page.text((108, y + 36), 'Boquete, Chiriquí', 600, 12, GREY + (255,), 'lm')
     page.rr((20, y + 58, SW - 20, y + 96), 12, fill=G_LIGHT + (255,))
@@ -362,7 +362,7 @@ def s_checkout(n_data, sel, n_card, n_phone, pay_state, spin_q, scroll_q):
     y += 44
     page.rr((16, y, SW - 16, y + 104), 18, fill=WHITE + (255,), outline=G_LINE + (255,), width=1)
     page.photo('verde_ext.jpg', (28, y + 12, 108, y + 92), 12, 0.5, 0.42)
-    page.text((122, y + 26), 'Cabaña Mirador Verde', 800, 14, INK + (255,), 'lm')
+    page.text((122, y + 26), 'Punto A', 800, 14, INK + (255,), 'lm')
     page.text((122, y + 48), '19 – 21 dic · 2 noches', 600, 12, GREY + (255,), 'lm')
     page.text((122, y + 68), '2 huéspedes', 600, 12, GREY + (255,), 'lm')
     page.text((SW - 30, y + 88), 'Total  $240.00', 800, 13, GREEN + (255,), 'rm')
@@ -450,7 +450,7 @@ def s_success(p_q, method):
     y = 432
     c.rr((20, y, SW - 20, y + 210), 18, fill=BG + (255,), outline=G_LINE + (255,), width=1)
     c.photo('verde_ext.jpg', (34, y + 14, 110, y + 90), 12, 0.5, 0.42)
-    c.text((124, y + 36), 'Cabaña Mirador Verde', 800, 14, INK + (255,), 'lm')
+    c.text((124, y + 36), 'Punto A', 800, 14, INK + (255,), 'lm')
     c.text((124, y + 60), 'Boquete, Chiriquí', 600, 12, GREY + (255,), 'lm')
     rows = [('Fechas', '19 – 21 dic 2026'), ('Huéspedes', '2 adultos'), ('Pagado con', 'Yappy' if method == 1 else 'Tarjeta Visa'), ('Total', '$240.00 USD')]
     for k, (a, b) in enumerate(rows):
@@ -484,5 +484,5 @@ def confirm_notif():
     d.text((S(78), S(26)), 'Cabany', font=mf(800, 13), fill=INK + (255,), anchor='lm')
     d.text((S(w - 16), S(26)), 'ahora', font=mf(500, 11), fill=GREY + (255,), anchor='rm')
     d.text((S(78), S(46)), '¡Tu reserva está confirmada!', font=mf(700, 12.5), fill=INK + (255,), anchor='lm')
-    d.text((S(78), S(64)), 'Cabaña Mirador Verde · 19–21 dic', font=mf(500, 11), fill=GREY + (255,), anchor='lm')
+    d.text((S(78), S(64)), 'Punto A · 19–21 dic', font=mf(500, 11), fill=GREY + (255,), anchor='lm')
     return im
