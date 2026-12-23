@@ -45,4 +45,22 @@ Diagramas de `gfx25.py` (todos rotulados ESQUEMA o RECREACIÓN):
 
 ## Entrega
 
-(se completa al terminar)
+- **Archivos:** 4 partes en máxima calidad de 348,5, 348,7, 346,1 y 346,2 MiB (8.518 + 8.606 + 8.502 + 8.609
+  fotogramas) y el archivo único optimizado H.264 1080p de 356 MiB, con 40–44 dB de PSNR frente a las partes.
+  Decodifican sin errores al principio y al final.
+- **Duración:** 19:01 (34.235 fotogramas a 30 fps), igual que la locución. Pista de música a −34,2 LUFS y efectos
+  a −36,0 LUFS (medidos en los stems antes de normalizar); voz a −14,1 LUFS en el archivo final.
+- **Ritmo:** 335 planos. En los primeros 30 s, 15 planos (uno cada 2,0 s); después, 3,5 s de media y 9,2 s el más
+  largo. Video 17 s, fotos 534 s y gráficos 590 s: el video es solo el 3 % de fotos y video, porque para 1885 casi no
+  hay video libre que corresponda a lo que dice la voz (clips del Servicio de Parques: la Jupiter, la 119 y un fogón);
+  mandan las fotos de época de la Library of Congress y de SMU, los periódicos de 1885, los mapas y los diagramas.
+- **Revisión antes del render:** las 10 hojas de `mids2.py` (fotograma y palabras dichas en cada plano) y unos 25
+  planos cambiados: un río azul para «arroyo café», una caja fuerte con teclado, un pilar de piedra para «apoyos de
+  madera», botas con marca, arena de playa, una obra aérea para «un hombre cavando», tres rachas de tarjetas de texto
+  seguidas, títulos que tocaban el marco de la foto, la tarjeta del nombre de Roach encima del pie de foto, el pin
+  de Handley fuera de la vía, el mapa de Denton (encuadre, título y ruta punteada incompleta) y «DEBAJO: NADA»
+  fuera de cuadro.
+- **Personas reales:** Lyman Roach, Habeck y Charles Stockman aparecen solo con su nombre, recreaciones y fotos
+  rotuladas «Imagen ilustrativa»; nunca el nombre de uno sobre la cara de otra persona.
+- **Música:** banda sonora original de `score.py` (9 piezas); se ofreció cambiarla por 9 pistas de la Biblioteca de
+  audio de YouTube.
