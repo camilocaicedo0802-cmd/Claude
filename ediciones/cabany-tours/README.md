@@ -18,4 +18,4 @@ Cuatro reels verticales (1080×1920, 30 fps) de los tours que se reservan en cab
 - **Música:** licencia gratuita Mixkit Stock Music Free License. Las pistas sueltas no se guardan aquí; se bajan de mixkit.co con el número entre paréntesis.
 - **Efectos:** biblioteca `recursos/sfx/cliente/`. El agua, el viento y los pájaros están sintetizados porque no hay en la biblioteca.
 - **Pantallas del celular:** recreaciones, no grabaciones de la página. No muestran precios.
-- **Tomas:** las de Gualaca y varias del Barú y del río vienen de videos de otros creadores u operadores (Gualaca: Antonioclicks y Luisitotravel). Hay que confirmar el permiso antes de publicar. Se borraron los textos que traían encima.
+- **Tomas:** las de Gualaca y varias del Barú y del río vienen de videos de otros creadores u operadores (Gualaca: Antonioclicks y Luisitotravel). El cliente confirmó el 2026-12-23 que tiene permiso para usarlas. Se borraron los textos que traían encima.
