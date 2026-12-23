@@ -24,6 +24,9 @@ del entorno virtual (`venv/bin/python`). Todo lo largo va en segundo plano con
 python3 -m venv venv && venv/bin/pip install numpy scipy pillow opencv-python-headless faster-whisper
 bash SKILL/scripts/herramientas/nuevo_proyecto.sh $P voz.mp3 guion.pdf
 ```
+- **Motor más reciente:** `scripts/motor/` es la versión de Atlantic Avenue. Para un episodio nuevo copia
+  `edit/*.py`, `tools/*` y `work/tl_head.py` del último proyecto entregado (o de `video/<último episodio>/` del
+  repositorio; hoy `video/tunel-eisenhower/`, con `gfx26.py`), y cambia `TOTAL` en `audio.py`.
 - La locución llega como `*.mp3.mpeg`: se copia tal cual como `work/voz.mp3`.
 - `work/guion.txt` sale de `pdftotext -layout`. Léelo entero: de ahí salen los capítulos, los nombres
   propios para la transcripción y la lista de imágenes que hacen falta.

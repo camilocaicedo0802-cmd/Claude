@@ -255,6 +255,31 @@ tarjetas «CAPÍTULO N»: no repetir ese esquema.
 - **Poco video disponible para el siglo XIX**: sin cuota, el video quedó en un 3 % del tiempo de fotos y video
   (clips del Servicio de Parques: Jupiter, la 119 y un fogón). Manda lo que dice la voz; díselo a Ali en la entrega.
 
+## Túnel Eisenhower (diciembre 2026) — túnel de montaña, obra y regla de las cisternas
+
+- **`Darken(k)`: `k` es la luz que queda, no la que se quita.** `Darken(0.62)` deja el 62 %; `Darken(0.1)` dejó el
+  primer plano del video casi negro. Para «oscurecer un poco», 0.7–0.8.
+- **La geografía también cuenta como relevancia.** En las hojas salieron herraduras en un desierto, calles con
+  palmeras, obras con techos rojos de otro continente y un patio de aeropuerto para «un ejército» de obreros. Para
+  Colorado: nieve, pinos y roca; mejor una foto de época de la Library of Congress (una cuadrilla de túnel de 1904
+  para «1.140 personas») que una foto moderna de otro país.
+- **Marcas en camiones y máquinas**: el emblema de Chevrolet, la parrilla de Peterbilt, «CAT» en una perforadora,
+  «SOUTHERN STAR» en una cisterna, colas de aviones y un letrero de empresa en el camión de la pregunta final. En
+  clips del Servicio de Parques (la topadora con «CATERPILLAR»), cambia el `start` a un tramo sin el letrero en vez
+  de descartar el clip.
+- **Repeticiones**: la misma mascarilla de mina salió en dos secciones y la misma cueva iluminada dos veces. Al
+  revisar las hojas, apunta los ids que se repiten.
+- **Tarjeta de nombre sobre una foto con una persona** (William Loveland sobre un tren con un hombre al lado): la
+  foto real va antes, sin nombre, y la tarjeta (`NAME`) sobre vías vacías. Lo mismo para Shumate: túnel sin siluetas.
+- **Pies de foto largos se cortan a la derecha** (unos 60 caracteres en mayúsculas): acórtalos.
+- **Diagramas con varios modos que comparten posición de etiquetas** (`profile` modo `closed`): el rótulo general
+  y el del modo se pisaban. Revisa cada modo en las hojas, no solo uno.
+- **Efectos por encima de lo pedido**: con camas de viento y motor en casi todos los diagramas y clips, el stem de
+  efectos dio −30,5 LUFS. Bajé la ganancia de `sfx` de −9,5 a −14,5 dB y quedó en −35,4. Mide los stems después de
+  cada mezcla.
+- **Herramientas de la carpeta temporal que apuntan al proyecto anterior** (`one.py` con `/home/user/vc/edit`):
+  revisa la ruta antes de usarlas en un episodio nuevo.
+
 ## Pedidos y comunicación
 
 - Ali escribe "okay, envíame el video cuando esté listo" y "¿ya está listo el video?" varias veces mientras
