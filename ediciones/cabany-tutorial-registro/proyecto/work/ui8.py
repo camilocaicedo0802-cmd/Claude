@@ -7,7 +7,7 @@ import ui5 as U
 from ui5 import Canvas, icon, S, G_DARK, G_MID, G_LIGHT, G_LINE, GREY, GREY_L, BG
 
 U.GRID[:] = [('IMG_3244.jpg', 'Luxury Canyon Suites', 'Alto Boquete', '$150'), ('IMG_3414.jpg', 'Suite Jacuzzi', 'Alto Boquete', '$180'),
-             ('caba_a_alpina.webp', 'Punto A', 'Volcán, Chiriquí', 'B/. 120'), ('IMG_3058.jpg', 'Villa Piscina', 'Boquete', '$95')]
+             ('caba_a_alpina.webp', 'Punto A', 'Boquete, Chiriquí', 'B/. 120'), ('IMG_3058.jpg', 'Villa Piscina', 'Boquete', '$95')]
 
 PW, PH = 1200, 760          # logical panel size
 SB = 232                    # sidebar width
@@ -16,8 +16,8 @@ MENU = [('home', 'Inicio'), ('plus', 'Publicar propiedad'), ('home', 'Mis propie
         ('mail', 'Mensajes'), ('user', 'Mi cuenta'), ('phone', 'Soporte')]
 MENU_Y0, MENU_DY = 178, 50
 NAME = 'Punto A'
-LOC = 'Volcán, Chiriquí'
-DESC = ['Acogedora cabaña en Tierras Altas, ideal', 'para familias y grupos. Rodeada de naturaleza', 'y con una hermosa vista.']
+LOC = 'Boquete, Chiriquí'
+DESC = ['Acogedora cabaña en Boquete, ideal', 'para familias y grupos. Rodeada de naturaleza', 'y con una hermosa vista.']
 CAP = 'Hasta 8 personas'
 PRICE = 'B/. 120.00'
 SERV = ['Wi-Fi', 'Cocina equipada', 'Estacionamiento', 'Piscina', 'Jardín / Áreas verdes', 'Jacuzzi', 'Pet friendly']
@@ -122,7 +122,7 @@ def _form(name_n, loc_n, desc_n, cap_on, price_n, n_serv, n_photos, n_avail, foc
     if focus == 'name' and name_n < len(NAME): caret(L + 16 + (c.tlen(s, 600, 15) if name_n else 0) + 2, y + 26, y + 50)
     icon(c, 'pin', mid + 34, y + 38, 16, (GREEN if loc_n else GREY_L) + (255,), 2)
     s = LOC[:loc_n]
-    c.text((mid + 52, y + 38), s if loc_n else 'Ej. Volcán, Chiriquí', 600 if loc_n else 500, 15, (INK if loc_n else GREY_L) + (255,), 'lm')
+    c.text((mid + 52, y + 38), s if loc_n else 'Ciudad, provincia', 600 if loc_n else 500, 15, (INK if loc_n else GREY_L) + (255,), 'lm')
     if focus == 'loc' and loc_n < len(LOC): caret(mid + 52 + (c.tlen(s, 600, 15) if loc_n else 0) + 2, y + 26, y + 50)
     # description
     y = 126

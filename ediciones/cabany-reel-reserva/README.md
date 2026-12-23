@@ -14,7 +14,7 @@ Video vertical (1080×1920, 30 fps, 38.7 s). Es un tutorial de cómo reservar en
 
 La cabaña verde se llama **Punto A** (nombre real, corregido por el cliente). El resto son datos de ejemplo, porque el precio y los datos reales no estaban disponibles:
 
-- **Cabaña:** Punto A, en Boquete, Chiriquí (la ubicación es de ejemplo).
+- **Cabaña:** Punto A, en Boquete, Chiriquí (ubicación confirmada por el cliente; los "10 min del parque" siguen siendo un dato de ejemplo).
 - **Precio:** $120 la noche; 2 noches (19 al 21 de diciembre de 2026) dan un total de $240.00.
 - **Huéspedes:** 2 adultos.
 - **Datos del cliente y la tarjeta:** Juan Pérez, juan@correo.com, +507 6123-4567, tarjeta 4821 5530 1290 7743.

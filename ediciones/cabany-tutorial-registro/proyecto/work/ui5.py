@@ -195,7 +195,7 @@ def form_card(typed, active, pressed, done):
 # ------------------------------------------------------------------ 3. publish panel
 PHOTOS = ['caba_a_alpina.webp', 'lcs_3.webp', 'lcs_4.webp', 'lcs_2.webp']
 SERVICES = ['Wi-Fi', 'Piscina', 'Cocina equipada', 'Estacionamiento', 'Jardín', 'Pet friendly']
-LOC = 'Volcán, Chiriquí'; CAP = 'Hasta 8 personas'; PRICE = 'B/. 120.00'
+LOC = 'Boquete, Chiriquí'; CAP = 'Hasta 8 personas'; PRICE = 'B/. 120.00'
 AVAIL = [(r, c_) for r in range(5) for c_ in range(7) if 1 <= r * 7 + c_ - 1 <= 30]
 
 @functools.lru_cache(maxsize=128)
@@ -228,7 +228,7 @@ def panel_card(n_photos, loc_n, cap_on, n_serv, price_n, n_avail, focus, pressed
     label(y, 'Ubicación *'); box(y + 14, y + 58, focus == 'loc')
     icon(c, 'pin', 44, y + 36, 16, (GREEN if loc_n else GREY_L) + (255,), 2)
     s = LOC[:loc_n]
-    c.text((62, y + 36), s if loc_n else 'Ej. Volcán, Chiriquí', 600 if loc_n else 500, 15, (INK if loc_n else GREY_L) + (255,), 'lm')
+    c.text((62, y + 36), s if loc_n else 'Ciudad, provincia', 600 if loc_n else 500, 15, (INK if loc_n else GREY_L) + (255,), 'lm')
     if focus == 'loc' and loc_n < len(LOC):
         x = 62 + (c.tlen(s, 600, 15) if loc_n else 0) + 2; c.line([(x, y + 24), (x, y + 48)], GREEN + (255,), 2)
     y += 82
@@ -294,7 +294,7 @@ def review_card(n_ok, pressed, sent):
     c.rr((28, 76, W_ - 28, 230), 18, fill=BG + (255,))
     c.photo('caba_a_alpina.webp', (40, 88, 190, 218), 14)
     c.text((206, 104), 'Punto A', 800, 15, INK + (255,), 'lm')
-    icon(c, 'pin', 212, 128, 12, GREY + (255,), 1.6); c.text((224, 128), 'Volcán, Chiriquí', 500, 12, GREY + (255,), 'lm')
+    icon(c, 'pin', 212, 128, 12, GREY + (255,), 1.6); c.text((224, 128), 'Boquete, Chiriquí', 500, 12, GREY + (255,), 'lm')
     for k, (ic, s) in enumerate([('users', 'Capacidad: 8 personas'), ('home', 'Habitaciones: 3 · Baños: 2'), ('tag', 'B/. 120.00 por noche')]):
         icon(c, ic, 212, 158 + k * 24, 12, GREEN + (255,), 1.6); c.text((228, 158 + k * 24), s, 600, 12, INK + (255,), 'lm')
     c.text((28, 266), 'Datos de la solicitud', 700, 14, INK + (255,), 'lm')
@@ -433,7 +433,7 @@ def shadowed(im, blur=30, alpha=0.35, off=(0, 24), pad=70):
 
 
 GRID = [('caba_a_mariposa.webp', 'Cabaña Mariposa', 'Volcán', '$120'), ('villa_diana.webp', 'Villa Diana', 'Boquete', '$30'),
-        ('caba_a_alpina.webp', 'Punto A', 'Volcán, Chiriquí', 'B/. 120'), ('harmony_gates.webp', 'Harmony Gates', 'Volcán', '$25')]
+        ('caba_a_alpina.webp', 'Punto A', 'Boquete, Chiriquí', 'B/. 120'), ('harmony_gates.webp', 'Harmony Gates', 'Volcán', '$25')]
 @functools.lru_cache(maxsize=4)
 def listing_grid(show_new):
     W_, H_ = 500, 640
