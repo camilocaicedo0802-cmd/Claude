@@ -70,7 +70,7 @@ PID (`while kill -0 PID`), nunca con `pgrep -f` sobre un patrón que aparece en 
    `w("palabra", segundo_aprox)`. Estructura fija: gancho → dos preguntas → título → secciones abiertas con
    una portada sin número sobre video (`portada()`, nunca «CAPÍTULO N») →
    CTA de suscripción donde lo pida el guion → conclusión que responde las preguntas → CTA de comentarios.
-   Valida con `check.py`, revisa todos los planos con `mids.py` y corrige antes de renderizar.
+   Valida con `check.py`, revisa todos los planos con `mids2.py` (fotograma central y palabras dichas) y corrige antes de renderizar.
 6. **Música y audio.** Pide a Ali 9 pistas de la Biblioteca de audio de YouTube (una por capítulo) en cuanto
    empiece el proyecto; si no llegan, compone una banda sonora original con `score.py`. Mezcla con
    `audio.py`: música baja y con ducking bajo la voz, efectos sintetizados aún más bajos.
@@ -122,7 +122,7 @@ fueron de revisión visual y son fáciles de repetir.
 
 - `scripts/motor/`: el motor completo de la última versión (Atlantic Avenue). `engine.py`, `gfx.py`–`gfx6.py`
   (bases, overlays y diagramas de todos los episodios), `maps.py`, `render.py`, `splice.py`, `audio.py`,
-  `score.py`, `check.py`, `mids.py`, `sel.py`, `stills.py`, `words.py`, `thumbs.py` y `timeline.py` como
+  `score.py`, `check.py`, `mids.py`, `mids2.py`, `sel.py`, `stills.py`, `words.py`, `thumbs.py` y `timeline.py` como
   ejemplo completo de un episodio (244 planos).
 - `scripts/herramientas/`: `nuevo_proyecto.sh`, `transcribe.py`, `udl.py` (descargas de Unsplash), `mk.py` y
   `mklic.py` (Mixkit, solo *videoFree*), `mezcla_video.py` (reparto foto/video y ritmo), `loc.py`,

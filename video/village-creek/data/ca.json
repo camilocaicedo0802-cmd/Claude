@@ -1,0 +1,35 @@
+{
+ "ca_nyt_18850316": {
+  "title": "Image 1 of New-York tribune (New York [N.Y.]), March 16, 1885",
+  "date": "1885-03-16",
+  "url": "http://www.loc.gov/resource/sn83030214/1885-03-16/ed-1/?sp=1",
+  "box": [
+   4048,
+   1457,
+   5049,
+   2191
+  ]
+ },
+ "ca_sun_18850317": {
+  "title": "Image 1 of The sun (New York [N.Y.]), March 17, 1885",
+  "date": "1885-03-17",
+  "url": "http://www.loc.gov/resource/sn83030272/1885-03-17/ed-1/?sp=1",
+  "box": [
+   2370,
+   4640,
+   3090,
+   5520
+  ]
+ },
+ "ca_sun_18850313": {
+  "title": "Image 1 of The sun (New York [N.Y.]), March 13, 1885",
+  "date": "1885-03-13",
+  "url": "http://www.loc.gov/resource/sn83030272/1885-03-13/ed-1/?sp=1",
+  "box": [
+   1638,
+   4978,
+   2390,
+   6525
+  ]
+ }
+}

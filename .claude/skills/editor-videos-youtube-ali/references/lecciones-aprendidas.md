@@ -226,6 +226,32 @@ tarjetas «CAPÍTULO N»: no repetir ese esquema.
   2 fotogramas. Compara por número de fotograma (`trim=start_frame=…`) en las dos entradas: dio 35–42 dB. Con
   dos 1080p a la vez, pon `-threads 2` a cada entrada o el sistema mata el proceso por memoria.
 
+## Locomotora de Village Creek (diciembre 2026) — locomotora hundida, rescate y búsquedas
+
+- **Revisión con las palabras dichas en cada plano.** `edit/mids2.py OUT lo hi` arma hojas de 6×6 a 480×270 con
+  las palabras que dice la voz durante cada plano (de `work/words.json`). Así salieron los desajustes que la hoja
+  sin texto no muestra: un río azul cuando la voz dice «arroyo café», una caja fuerte con teclado digital (en
+  1885), un pilar de piedra para «apoyos de madera», arena de playa para la gente en el agua, una obra aérea para
+  «un hombre cavando», botas con marca visible y tres o cuatro tarjetas de texto seguidas.
+- **No encadenes más de 2 tarjetas de texto**: con 3 o 4 seguidas el video se para. Alterna con una foto o un
+  diagrama aunque sea de 2,5 s.
+- **Rutas punteadas (`dash`) con pocos puntos se dibujan mal**: `maps.py` alterna trazo y hueco por vértice
+  (`(cum // dash) % 2`), así que una ruta de 2–3 puntos pierde tramos enteros (faltaba media vuelta por Denton).
+  Densifica la polilínea antes (`_dense(pts, 80)` en `tl_body.py`).
+- **Título encima de una foto enmarcada (`Framed`)**: el título tocaba el borde del marco. El post-proceso
+  `_room` achica el marco (`box=(0.76, 0.68)`, `cy=0.51`) cuando hay un `BigText` con `y < 0.12`.
+- **`LowerThird` choca con el pie de foto** (los dos van abajo): sube el pie a `y=0.07` o el texto de la tarjeta
+  de nombre a `y=0.1`.
+- **Nunca el nombre de una persona sobre la cara de otra**: para el maquinista Roach, cabina de la época sin
+  personas y pie «Imagen ilustrativa».
+- **Escenas con `t0` grande**: en `G25.section` modo `tilt`, `t0=9` escondía también el título; para esos planos
+  se usó el modo `today`.
+- **Pines fuera de la vía**: la coordenada «oficial» de Handley quedaba lejos del riel en `vc_reg`; usa un
+  punto de la propia vía (`TP[_h]`) para que el pin caiga encima.
+- **Textos de diagramas que se salen por abajo** («DEBAJO: NADA»): limita `y` a `H - 190`.
+- **Poco video disponible para el siglo XIX**: sin cuota, el video quedó en un 3 % del tiempo de fotos y video
+  (clips del Servicio de Parques: Jupiter, la 119 y un fogón). Manda lo que dice la voz; díselo a Ali en la entrega.
+
 ## Pedidos y comunicación
 
 - Ali escribe "okay, envíame el video cuando esté listo" y "¿ya está listo el video?" varias veces mientras

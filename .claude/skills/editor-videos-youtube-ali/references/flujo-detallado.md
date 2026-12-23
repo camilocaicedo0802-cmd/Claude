@@ -111,6 +111,7 @@ fotogramas sueltos en una hoja antes de meterlo en la línea de tiempo (ver `mon
 cd edit
 $PY check.py            # planos, anclas perdidas ([anchor] … not found), archivos faltantes
 $PY mids.py ../work/mids  # un fotograma por plano, hojas de 48 → work/mids/mid_*.jpg (≈1,5 min)
+$PY mids2.py ../work/mids2 0 400  # igual, 36 por hoja a 480×270 y con las palabras que dice la voz en cada plano: úsala para la regla de relevancia
 $PY sel.py ../work/x.jpg 385,520,756 0.5   # planos concretos (tiempos) en el punto 0.5 de su duración
 ```
 - Corrige todo lo que se vea mal antes de renderizar: un render cuesta una hora.
