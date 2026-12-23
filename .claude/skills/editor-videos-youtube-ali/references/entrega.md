@@ -43,6 +43,17 @@ cada uno y `psnr` entre los dos PNG (> 30 dB; en la intro rápida sale 37–42 d
 dos videos a la vez: el filtro guarda en memoria los fotogramas de un lado mientras el otro avanza y el proceso muere
 por falta de memoria (pasó en Puente abrelatas).
 
+**Archivo entero en unos 5 minutos (túnel Eisenhower):** une las partes con el demuxer `concat` y empareja los
+fotogramas por número con `setpts=N/30/TB` en los dos lados; `framestep=5` mide uno de cada cinco:
+```bash
+printf "file '%s'\n" $P/out/parts/*.mp4 > parts.txt
+ffmpeg -nostats -i OPTIMIZADO -f concat -safe 0 -i parts.txt -lavfi \
+  "[0:v]setpts=N/30/TB,framestep=5[a];[1:v]setpts=N/30/TB,framestep=5[b];[a][b]psnr" -f null - 2>&1 | grep average
+```
+Sin `setpts`, `psnr` empareja por tiempo y da un falso 7–26 dB en todo el archivo. Las partes no empiezan en los
+`cuts` que imprime `split4.py`, sino en la suma de los fotogramas de las anteriores (`nb_frames` / 30): con los
+`cuts` se comparan escenas distintas.
+
 ## Descripción para YouTube (`entrega/descripcion_youtube.txt`)
 
 ```

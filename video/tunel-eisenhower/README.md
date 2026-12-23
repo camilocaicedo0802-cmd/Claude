@@ -47,7 +47,10 @@ Diagramas de `gfx26.py` (todos rotulados ESQUEMA o RECREACIÓN):
 
 ## Entrega
 
-- **Duración:** 17:51 (32.119 fotogramas a 30 fps), igual que la locución. Pista de música a −33,9 LUFS y efectos
+- **Archivos:** 4 partes en máxima calidad de 328,4, 327,9, 330,0 y 324,9 MiB (8.034 + 8.017 + 8.130 + 7.937
+  fotogramas) y el archivo único optimizado H.264 1080p de 333 MiB, con 40,6 dB de PSNR medio frente a las partes
+  (mínimo 32,2). Decodifican sin errores al principio y al final; voz a −14,0 LUFS en el archivo final.
+- **Duración:** 17:51 (32.118 fotogramas a 30 fps), igual que la locución. Pista de música a −33,9 LUFS y efectos
   a −35,4 LUFS (medidos en los stems antes de normalizar).
 - **Ritmo:** 305 planos. En los primeros 30 s, 15 planos (uno cada 2,0 s); después, 3,6 s de media y 7,9 s el más
   largo. Fotos 689 s, video 47 s y gráficos 336 s: el video es un 6 % de fotos y video. Del túnel casi no hay video
