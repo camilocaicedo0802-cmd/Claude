@@ -250,7 +250,8 @@ tarjetas «CAPÍTULO N»: no repetir ese esquema.
   punto de la propia vía (`TP[_h]`) para que el pin caiga encima.
 - **Textos de diagramas que se salen por abajo** («DEBAJO: NADA»): limita `y` a `H - 190`.
 - **`terminar` paró en «fotogramas 34235»**: le pasé `FRAMES = int(TOTAL × 30)` (34234), pero `render.py`
-  redondea hacia arriba. Pásale siempre `ceil(TOTAL × 30)`. Para relanzarlo con el render ya terminado, usa un
+  redondea al entero más cercano (`round(TOTAL × 30)`; en el túnel Eisenhower, 32.118,07 dio 32.118 y `ceil` falló).
+  Pásale siempre `round(TOTAL × 30)`. Para relanzarlo con el render ya terminado, usa un
   PID que no exista (999999), nunca `1`: `kill -0 1` siempre funciona y la espera no acaba.
 - **Poco video disponible para el siglo XIX**: sin cuota, el video quedó en un 3 % del tiempo de fotos y video
   (clips del Servicio de Parques: Jupiter, la 119 y un fogón). Manda lo que dice la voz; díselo a Ali en la entrega.
