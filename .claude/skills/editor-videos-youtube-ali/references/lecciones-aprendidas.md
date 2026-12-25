@@ -281,6 +281,33 @@ tarjetas «CAPÍTULO N»: no repetir ese esquema.
 - **Herramientas de la carpeta temporal que apuntan al proyecto anterior** (`one.py` con `/home/user/vc/edit`):
   revisa la ruta antes de usarlas en un episodio nuevo.
 
+## Beartooth Highway (diciembre 2026) — motos, una muerte real reciente y carretera de montaña
+
+- **Muerte real y reciente**: no se nombra a la víctima, no se muestra ninguna cara y el choque no se dramatiza. Los
+  planos del 30 de julio son la carretera vacía, letreros, una línea de tiempo rotulada y el dato de que la causa no
+  se conoce. La miniatura habla de la cifra («7 choques en un mes»), no de la muerte. Coteja horas y cifras con la
+  prensa local antes de montar.
+- **Ritmo desde el primer borrador**: el montaje salió con 414 planos (2,9 s de media) y hubo que fundir unos 50 para
+  llegar a 3,3 s. Cuenta los planos al terminar de escribir: `(TOTAL − 30) / 3.5` es el tope razonable.
+- **Títulos blancos sobre nieve o cielo**: la pasada `_topshade`/`_shade` de `tl_body_a.py` pone una banda oscura
+  suave detrás del título de arriba cuando la foto o el clip es claro y no tiene `Darken`. Cópiala.
+- **`extra` va encima del título**: en `D/NP/Vt/B/PF…` los overlays de `extra` se dibujan después del texto, así que un
+  `Darken` ahí también apaga el título. Para oscurecer, usa `add(...)` con el `Darken` primero.
+- **Título rojo sobre roca o bosque oscuros**: no se lee; amarillo o blanco.
+- **`dash` de las rutas es un número** (píxeles), no una tupla: con tupla el mapa falla al dibujar
+  («operands could not be broadcast»).
+- **Diagramas con varios modos**: un parámetro puede valer solo en un modo (`pinky(sub=)` solo en `cold`). Míralo en la
+  hoja: el texto que falta no da error.
+- **Cascos y espaldas que llenan el cuadro** en clips de moto: elige el tramo en que se ve la carretera. Placas legibles
+  en una foto CC BY: difumínalas y dilo en los créditos («placas difuminadas»).
+- **Fotos HAER/HABS sin la búsqueda de loc.gov** (daba 503): las imágenes se bajan directo del servidor de teselas,
+  `https://tile.loc.gov/storage-services/service/pnp/habshaer/<st>/<st0500>/<item>/photos/<n>pr.jpg`; los pies de foto y
+  el informe, en `.../master/pnp/habshaer/.../data/<item>cap.pdf` y `<item>data.pdf`. Recorta el borde negro del escaneo.
+- **Mixkit**: un solo proceso de descarga y despacio; con varios a la vez el sitio empieza a rechazar.
+- **`locrights.py` tarda** (loc.gov lento): lánzalo en segundo plano al elegir las fotos, no justo antes del render.
+- **Efectos**: con pocos diagramas ruidosos, `sfx` a −14,5 dB dio −41,4 LUFS; a −9,0 dB quedó en −36,8. La ganancia
+  depende del episodio: mide el stem y ajústala.
+
 ## Pedidos y comunicación
 
 - Ali escribe "okay, envíame el video cuando esté listo" y "¿ya está listo el video?" varias veces mientras

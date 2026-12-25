@@ -26,7 +26,7 @@ bash SKILL/scripts/herramientas/nuevo_proyecto.sh $P voz.mp3 guion.pdf
 ```
 - **Motor más reciente:** `scripts/motor/` es la versión de Atlantic Avenue. Para un episodio nuevo copia
   `edit/*.py`, `tools/*` y `work/tl_head.py` del último proyecto entregado (o de `video/<último episodio>/` del
-  repositorio; hoy `video/tunel-eisenhower/`, con `gfx26.py`), y cambia `TOTAL` en `audio.py`.
+  repositorio; hoy `video/beartooth-highway/`, con `gfx27.py`), y cambia `TOTAL` en `audio.py`.
 - La locución llega como `*.mp3.mpeg`: se copia tal cual como `work/voz.mp3`.
 - `work/guion.txt` sale de `pdftotext -layout`. Léelo entero: de ahí salen los capítulos, los nombres
   propios para la transcripción y la lista de imágenes que hacen falta.

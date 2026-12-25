@@ -1,0 +1,53 @@
+nps E8E155D6 plow1 10 6
+nps E8E155D6 plow2 20 5
+nps E8E155D6 plow3 30 6
+nps E8E155D6 plow4 40 5
+nps E8E155D6 snowmob 25 4
+nps E8E155D6 blower1 55 6
+nps E8E155D6 blower2 85 4
+nps 02B9C94E tioga1 6 6
+nps 02B9C94E tioga2 28 6
+nps 02B9C94E tioga3 48 6
+nps 02B9C94E tioga4 68 6
+nps FB7E8699 olm1 12 7
+nps FB7E8699 olm2 24 7
+nps FB7E8699 olm3 75 7
+nps 628C2FD2 brmotos 14 8
+nps 628C2FD2 brrider 35 8
+nps 8E66DB80 tundra1 99 8
+nps 8E66DB80 tundra2 110 8
+nps 8E66DB80 tundra3 132 8
+nps 8E66DB80 tundra4 146 8
+nps 8E66DB80 ridge 163 8
+nps 8E66DB80 valley 53 7
+nps 8E66DB80 cirque1 176 8
+nps 8E66DB80 cirque2 188 8
+nps 038AD561 old1 42 6
+nps 038AD561 old2 53 6
+nps 038AD561 old3 64 6
+nps 038AD561 old4 86 6
+nps 038AD561 old5 108 6
+nps 038AD561 old6 119 6
+nps 038AD561 old7 163 6
+nps 038AD561 old8 196 6
+nps 038AD561 old9 218 6
+nps 038AD561 old10 229 6
+nps 489F5A62 blower3 0 10 1.0
+nps BE96132C blower4 0 10 1.0
+nps BE96132C blower5 14 10 1.0
+nps 64ED0D56 plow5 0 10 1.0
+nps 64ED0D56 plow6 12 10 1.0
+nps 5C046576 dozers 0 7 1.0
+nps 5AF7A6EC ropes1 19 3 1.0
+nps 5AF7A6EC ropes2 48 4 1.0
+nps 35E1B33D rain1 0 10 1.0
+nps EF079902 flor1 27 5 0.74
+nps EF079902 flor2 33 5 0.74
+nps EF079902 flor3 64 5 0.74
+nps EF079902 flor4 76 5 0.74
+nps EF079902 flroad 87 6 0.74
+nps 7F6D42C8 rain_doz1 18 6 1.0
+nps 7F6D42C8 rain_doz2 44 8 1.0
+nps 7F6D42C8 rain_blow1 78 8 1.0
+nps 7F6D42C8 rain_blow2 95 5 1.0
+nps 7F6D42C8 rain_blow3 105 6 1.0
