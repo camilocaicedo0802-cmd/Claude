@@ -49,3 +49,10 @@ Diagramas de `gfx27.py` (todos rotulados ESQUEMA o RECREACIÓN):
   recortadas y viradas. En una foto CC BY se difuminaron las placas.
 - **Revisión antes del render:** se vieron los 414 planos del primer montaje en 12 hojas. Se fundieron unos 50 planos
   demasiado cortos, se cambiaron los que no correspondían con la voz y se volvieron a ver los planos corregidos.
+
+## Entrega
+
+- **Archivos:** 4 partes en máxima calidad de 366,3, 363,9, 364,2 y 362,0 MiB (8.973 + 8.910 + 8.936 + 8.844
+  fotogramas) y el archivo único optimizado H.264 1080p de 370 MiB, con 41,1 dB de PSNR medio frente a las partes
+  (mínimo 33,6). Decodifican sin errores al principio y al final; voz a −14,0 LUFS en el archivo final.
+- **Duración:** 19:49 (35.663 fotogramas a 30 fps), igual que la locución.
